@@ -1,0 +1,58 @@
+{
+  "primary_content": "Evergreen 30316 Engineering Portfolio 2026.pdf, pages 2–5 and 7 (2026–27 season)",
+  "portrait_source": "engineering-portfolio/portfolio-html/page-02.html, embedded labeled roster image",
+  "portrait_method": "Photo regions extracted from the printed name-labeled roster. The newer PDF supplies current focus areas and coach/mentor grouping.",
+  "group_photos": {
+    "team-together.webp": "engineering-portfolio/our team/Team Photos/team_1.JPG",
+    "students-together.webp": "engineering-portfolio/our team/Team Photos/team_6.JPG",
+    "kids-day-team.webp": "engineering-portfolio/reach/PNNL Kids Day 2026/1000008134.jpg",
+    "kids-day-robot.webp": "engineering-portfolio/reach/PNNL Kids Day 2026/1000011434(1).jpg"
+  },
+  "optimization": "Original group photos resized, converted to WebP, and saved without EXIF metadata. Source files were not modified.",
+  "student_focus_areas": {
+    "Aadhya": [
+      "Strategy",
+      "Hardware",
+      "Drive team"
+    ],
+    "Adi": [
+      "Strategy",
+      "Software",
+      "Drive team"
+    ],
+    "Bianca": [
+      "Software"
+    ],
+    "Easton": [
+      "3D design",
+      "Hardware"
+    ],
+    "Isaac": [
+      "Hardware",
+      "Drive team",
+      "Strategy"
+    ],
+    "Krithi": [
+      "Software"
+    ],
+    "Leo": [
+      "Software",
+      "Strategy"
+    ],
+    "Lucy": [
+      "3D design",
+      "Hardware",
+      "Drive team"
+    ],
+    "Sam": [
+      "3D design",
+      "Hardware",
+      "Drive team"
+    ],
+    "Sami": [
+      "Hardware",
+      "Drive team",
+      "Strategy"
+    ]
+  }
+}

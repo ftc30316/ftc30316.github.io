@@ -7,114 +7,14 @@
   <meta name="description" content="Meet Evergreen Dynamics, community-based FIRST Tech Challenge team 30316 in Richland, Washington. Established in 2025. Innovation never wilts.">
   <title>Evergreen Dynamics | FTC Team 30316</title>
   <link rel="icon" href="evergreen-dynamics-logo.png" type="image/png">
-  <style>
-    :root { color-scheme: light; --pine: #092e23; --green: #155c42; --gold: #f3c554; --ink: #17372b; --muted: #5b6d63; --line: #dae3dc; --paper: #f5f7f3; }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body { margin: 0; color: var(--ink); background: var(--paper); font: 1rem/1.6 Inter, "Segoe UI", system-ui, sans-serif; }
-    a { color: inherit; }
-    a:focus-visible { outline: 3px solid #bc8613; outline-offset: 5px; }
-    .wrap { width: min(1160px, calc(100% - 64px)); margin-inline: auto; }
-    .skip { position: absolute; top: -100px; left: 20px; z-index: 10; padding: 10px 18px; background: white; }
-    .skip:focus { top: 12px; }
-    header { background: var(--pine); color: white; border-bottom: 1px solid #ffffff20; }
-    .header-inner { min-height: 92px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-    .brand { display: flex; align-items: center; gap: 13px; text-decoration: none; }
-    .brand img { width: 57px; height: 57px; object-fit: contain; }
-    .brand-name { font-size: .875rem; font-weight: 800; letter-spacing: .15em; line-height: 1.5; }
-    .brand-name span { display: block; font-size: .75rem; font-weight: 500; letter-spacing: .3em; color: #c3d7c9; }
-    nav { display: flex; align-items: center; gap: 27px; font-size: .875rem; }
-    nav a { text-decoration: none; padding-block: 10px; }
-    nav a:hover { color: var(--gold); }
-    nav .tool-link { border: 1px solid #ffffff50; border-radius: 6px; padding: 9px 16px; }
-    .hero { background: var(--pine); color: white; overflow: hidden; position: relative; }
-    .hero::before { content: ""; position: absolute; inset: 0; background-image: linear-gradient(#ffffff05 1px, transparent 1px), linear-gradient(90deg, #ffffff05 1px, transparent 1px); background-size: 56px 56px; pointer-events: none; }
-    .hero-inner { position: relative; display: grid; grid-template-columns: 1.3fr .7fr; gap: 64px; align-items: center; padding-block: 58px; }
-    .eyebrow { color: var(--green); font: 700 .8125rem/1.5 ui-monospace, monospace; letter-spacing: .13em; text-transform: uppercase; margin: 0 0 16px; }
-    .hero .eyebrow { color: var(--gold); }
-    h1 { font-size: clamp(3rem, 5.5vw, 4.75rem); line-height: 1.04; letter-spacing: -.055em; font-weight: 750; margin: 0 0 24px; }
-    h1 span { color: var(--gold); }
-    .hero-copy { color: #c0d3c7; font-size: 1.0625rem; max-width: 460px; margin: 0; }
-    .actions { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 28px; }
-    .button { display: inline-flex; justify-content: center; align-items: center; min-height: 46px; background: var(--gold); color: var(--pine); border: 1px solid var(--gold); padding: 11px 21px; font-size: .9375rem; font-weight: 700; border-radius: 6px; text-decoration: none; }
-    .button:hover { background: #ffdc80; border-color: #ffdc80; }
-    .secondary { color: #e3ebe4; text-decoration: underline; text-underline-offset: 5px; padding: 10px 4px; font-size: .9375rem; }
-    .hero-badge { justify-self: center; position: relative; width: min(100%, 290px); aspect-ratio: 1; margin: 24px; }
-    .hero-badge::before, .hero-badge::after { content: ""; position: absolute; inset: -18px; border: 1px solid #d9bd6338; border-radius: 50%; }
-    .hero-badge::after { inset: -38px; border-style: dashed; border-color: #d9bd6322; }
-    .hero-badge img { display: block; width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 14px 24px #001c1766); }
-    .instagram { background: var(--pine); color: white; border-radius: 10px; padding: 36px; margin-bottom: 24px; display: flex; justify-content: space-between; align-items: center; gap: 32px; }
-    .instagram .eyebrow { color: var(--gold); margin-bottom: 10px; }
-    .instagram h3 { font-size: 1.625rem; letter-spacing: -.035em; line-height: 1.25; margin: 0 0 12px; }
-    .instagram p { color: #c0d3c7; max-width: 620px; margin: 0; }
-    .instagram .button { flex-shrink: 0; }
-    .instagram-icon { width: 20px; height: 20px; margin-right: 9px; flex-shrink: 0; }
-    .identity { border-top: 1px solid #ffffff20; }
-    .identity-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 15px; padding-block: 17px; font: .8125rem/1.6 ui-monospace, monospace; color: #c0d3c7; }
-    .identity strong { color: var(--gold); font-weight: 600; }
-    section[id] { scroll-margin-top: 28px; }
-    .story { padding-block: 70px; display: grid; grid-template-columns: .85fr 1.15fr; gap: 64px; align-items: start; }
-    h2 { font-size: clamp(2rem, 3.2vw, 2.75rem); line-height: 1.15; letter-spacing: -.045em; margin: 0 0 22px; }
-    p { margin: 0 0 18px; }
-    .story-copy { color: var(--muted); font-size: 1.0625rem; }
-    .story-copy strong { color: var(--ink); }
-    .story-copy p:last-child { margin-bottom: 0; }
-    .approach { background: #eaf0e8; border-block: 1px solid var(--line); padding-block: 58px; }
-    .section-intro { display: flex; justify-content: space-between; align-items: end; gap: 32px; margin-bottom: 28px; }
-    .section-intro h2 { margin-bottom: 0; }
-    .section-intro > p { color: var(--muted); max-width: 410px; margin: 0; }
-    .roles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid #c8d5c9; }
-    .role { padding: 25px 28px 25px 0; border-bottom: 1px solid #c8d5c9; }
-    .role h3 { font-size: 1.1875rem; letter-spacing: -.025em; margin: 0 0 7px; }
-    .role p { color: var(--muted); font-size: .9375rem; margin: 0; max-width: 300px; }
-    .connections { padding-block: 64px; }
-    .toolbox { background: var(--pine); border-radius: 10px; color: white; padding: 32px 36px; display: flex; align-items: center; justify-content: space-between; gap: 32px; margin-top: 24px; }
-    .toolbox .eyebrow { color: var(--gold); margin-bottom: 8px; }
-    .toolbox h3 { font-size: 1.5rem; letter-spacing: -.03em; margin: 0 0 8px; }
-    .toolbox p { color: #c0d3c7; max-width: 630px; margin: 0; }
-    .toolbox .button { flex-shrink: 0; }
-    footer { border-top: 1px solid var(--line); }
-    .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding-block: 26px; color: var(--muted); font-size: .8125rem; }
-    .footer-inner strong { color: var(--ink); letter-spacing: .06em; }
-    .footer-inner a { text-underline-offset: 4px; }
-    @media (max-width: 950px) { .hero-inner { gap: 30px; grid-template-columns: 1fr 1fr; } h1 { font-size: 3.5rem; } .story { gap: 40px; } nav { gap: 20px; } }
-    @media (max-width: 740px) {
-      .wrap { width: calc(100% - 36px); }
-      .header-inner { min-height: 78px; gap: 12px; }
-      .brand img { width: 44px; height: 44px; }
-      .brand-name { font-size: .75rem; }
-      .brand-name span { font-size: .625rem; }
-      nav { gap: 13px; }
-      nav .about-link, nav .community-link { display: none; }
-      nav .tool-link { padding: 8px 12px; }
-      .hero-inner { grid-template-columns: 1fr; padding-block: 36px; gap: 30px; }
-      h1 { font-size: clamp(3rem, 10vw, 4rem); }
-      .hero-copy { max-width: none; font-size: 1rem; }
-        .hero-badge { width: 170px; margin: 12px 24px 20px; }
-      .hero-badge::before { inset: -12px; }
-      .hero-badge::after { inset: -25px; }
-      .instagram { flex-direction: column; align-items: flex-start; padding: 28px 25px; gap: 24px; }
-      .identity-inner { gap: 6px 20px; font-size: .75rem; }
-      .story { grid-template-columns: 1fr; gap: 10px; padding-block: 44px; }
-      .story-copy { font-size: 1rem; }
-      .approach { padding-block: 40px; }
-      .section-intro { display: block; }
-      .section-intro > p { margin-top: 18px; max-width: none; }
-      .roles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .role { padding: 22px 18px 22px 0; }
-      .connections { padding-block: 44px; }
-      .toolbox { flex-direction: column; align-items: flex-start; gap: 22px; padding: 28px 25px; }
-      .footer-inner { align-items: flex-start; flex-direction: column; gap: 8px; }
-    }
-    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-  </style>
+  <link rel="stylesheet" href="assets/site.css">
 </head>
 <body id="top">
   <a class="skip" href="#about">Skip to team introduction</a>
   <header>
     <div class="wrap header-inner">
       <a class="brand" href="index.html" aria-label="Evergreen Dynamics home" aria-current="page"><img src="evergreen-dynamics-logo.png" alt="" width="57" height="57"><div class="brand-name">EVERGREEN<span>DYNAMICS</span></div></a>
-      <nav aria-label="Main navigation"><a class="about-link" href="#about">Our team</a><a class="community-link" href="#connect">Follow along</a><a class="tool-link" href="tools.html">Team toolbox</a></nav>
+      <nav aria-label="Main navigation"><a class="about-link" href="about.html">Our team</a><a class="community-link" href="#connect">Follow along</a><a class="tool-link" href="tools.html">Team toolbox</a></nav>
     </div>
   </header>
   <main>
@@ -123,16 +23,16 @@
         <div>
           <p class="eyebrow">Meet FTC team 30316</p>
           <h1 id="hero-title">Innovation<br>never <span>wilts.</span></h1>
-          <p class="hero-copy">We're Evergreen Dynamics, a community-based FIRST Tech Challenge robotics team in Richland, Washington. Since our rookie season in 2025, we've been building robots, learning together, and growing as a team.</p>
-          <div class="actions"><a class="button" href="https://www.instagram.com/evergreendynamics/">Follow us on Instagram</a><a class="secondary" href="#about">Get to know us</a></div>
+          <p class="hero-copy">We're Evergreen Dynamics, a community-based FIRST Tech Challenge robotics team in Richland, Washington. Ten students, backed by dedicated coaches and mentors, designing robots and opening doors to STEM. Established in 2025. Still growing together.</p>
+          <div class="actions"><a class="button" href="https://www.instagram.com/evergreendynamics/">Follow us on Instagram</a><a class="secondary" href="about.html">Meet the Evergreens</a></div>
         </div>
-        <div class="hero-badge"><img src="evergreen-dynamics-logo.png" alt="Evergreen Dynamics FTC 30316 team badge" width="290" height="290" fetchpriority="high"></div>
+        <figure class="hero-photo"><img src="assets/team/team-together.webp" alt="Evergreen Dynamics students, coaches, and mentors together outdoors in their green team shirts" width="1600" height="1067" fetchpriority="high"><figcaption>10 students. One team. A community behind us.</figcaption></figure>
       </div>
       <div class="identity"><div class="wrap identity-inner"><span><strong>FIRST</strong> Tech Challenge</span><span><strong>Richland, Washington</strong></span><span>Community-based · Established <strong>2025</strong></span></div></div>
     </section>
     <section class="wrap story" id="about" aria-labelledby="about-title">
       <div><p class="eyebrow">Our team</p><h2 id="about-title">Growing together.<br>Building what comes next.</h2></div>
-      <div class="story-copy"><p><strong>Evergreen Dynamics is a community-based robotics team in Richland, Washington.</strong> We compete as team 30316 in FIRST Tech Challenge, bringing together students with different interests through a shared challenge: design, build, and program a competition robot.</p><p>We established the team in 2025, our rookie season. Our experience in FIRST LEGO League helped lay the groundwork for this next chapter. Today, strategy, design, building, code, outreach, and driving all contribute to what we create together.</p><p>We value clear communication and collaboration, both within our team and with the teams we share the field with. The goal is to keep improving, support one another, and make room for the next idea.</p></div>
+      <div class="story-copy"><p><strong>Evergreen Dynamics is a community-based robotics team in Richland, Washington.</strong> We compete as team 30316 in FIRST Tech Challenge, bringing together students with different interests through a shared challenge: design, build, and program a competition robot.</p><p>We established the team in 2025, our rookie season. Our experience in FIRST LEGO League helped lay the groundwork for this next chapter. Today, strategy, design, building, code, outreach, and driving all contribute to what we create together.</p><p>In our second season, four new members are learning alongside returning teammates. Students own focus areas, veterans support rookies, and everyone contributes to outreach and our engineering portfolio.</p><a class="text-link" href="about.html">Meet our students, coaches & mentors</a></div>
     </section>
     <section class="approach" aria-labelledby="approach-title">
       <div class="wrap">
@@ -147,12 +47,20 @@
         </div>
       </div>
     </section>
+    <section class="wrap community-section" aria-labelledby="community-title">
+      <div class="section-intro"><div><p class="eyebrow">Robotics beyond the field</p><h2 id="community-title">Sharing what we've learned.</h2></div><p>From helping a new FLL team find its footing to handing a child the robot controls, we want more people to see a place for themselves in STEM.</p></div>
+      <div class="community-grid">
+        <article class="community-card"><img src="assets/team/kids-day-robot.webp" alt="Children and Evergreen Dynamics volunteers using robot controls at PNNL Take Your Kids to Work Day" width="750" height="1000" loading="lazy"><div class="copy"><p class="eyebrow">Hands-on discovery</p><h3>A first turn at the controls.</h3><p>At PNNL Take Your Kids to Work Day, families explored robotics through a drive-a-robot obstacle course. We also bring hands-on FIRST experiences to libraries and the Benton-Franklin County Fair.</p></div></article>
+        <article class="community-card"><img src="assets/team/kids-day-team.webp" alt="Evergreen Dynamics team volunteers together outside at PNNL Kids Day" width="1000" height="750" loading="lazy"><div class="copy"><p class="eyebrow">Growing the FIRST community</p><h3>Learning it. Sharing it.</h3><p>We mentor FIRST LEGO League teams, share practical advice through Coaches Connect, and started the Agnesi League Hub so local teams can exchange dates, resources, and outreach ideas.</p></div></article>
+      </div>
+      <div class="community-note"><strong>Selected as #FIRSTLikeAGirl ambassadors.</strong> We're helping more girls see themselves in robotics, leadership, and STEM.</div>
+    </section>
     <section class="wrap connections" id="connect" aria-labelledby="connect-title">
       <div class="section-intro"><div><p class="eyebrow">Follow our journey</p><h2 id="connect-title">See what we're building next.</h2></div><p>Students, families, sponsors, and fellow teams—you're invited to follow along.</p></div>
       <article class="instagram"><div><p class="eyebrow">@evergreendynamics</p><h3>Stay connected on Instagram.</h3><p>Get to know Evergreen Dynamics beyond this page. Follow our team as we build, learn, and take on the next challenge together.</p></div><a class="button" href="https://www.instagram.com/evergreendynamics/"><svg class="instagram-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg>Follow us on Instagram</a></article>
       <aside class="toolbox" aria-labelledby="toolbox-title"><div><p class="eyebrow">For our team & fellow builders</p><h3 id="toolbox-title">The Evergreen toolbox</h3><p>Find the team dashboard, competition packing list, interview practice questions, and Agnesi Hub.</p></div><a class="button" href="tools.html">Open tools & resources</a></aside>
     </section>
   </main>
-  <footer><div class="wrap footer-inner"><span><strong>EVERGREEN DYNAMICS</strong> · FTC #30316</span><a href="https://www.instagram.com/evergreendynamics/">Instagram · @evergreendynamics</a><a href="tools.html">Tools & resources</a></div></footer>
+  <footer><div class="wrap footer-inner"><span><strong>EVERGREEN DYNAMICS</strong> · FTC #30316</span><a href="https://www.instagram.com/evergreendynamics/">Instagram · @evergreendynamics</a><a href="about.html">About our team</a><a href="tools.html">Tools & resources</a></div></footer>
 </body>
 </html>

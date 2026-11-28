@@ -1,0 +1,101 @@
+{
+  "content_source": "Evergreen 30316 Engineering Portfolio 2026.pdf, pages 4–5; event folders from engineering-portfolio",
+  "photos": {
+    "kids-day-hero": {
+      "source": "reach/PNNL Kids Day 2026/IMG_5519.heic",
+      "width": 1600,
+      "height": 1200
+    },
+    "kids-day-controls": {
+      "source": "reach/PNNL Kids Day 2026/IMG_1302.heic",
+      "width": 1200,
+      "height": 900
+    },
+    "kids-day-demonstration": {
+      "source": "reach/PNNL Kids Day 2026/IMG_1982(1).jpeg",
+      "width": 1200,
+      "height": 900
+    },
+    "kids-day-volunteers": {
+      "source": "reach/PNNL Kids Day 2026/IMG_5345.HEIC",
+      "width": 1200,
+      "height": 900
+    },
+    "kids-day-tour": {
+      "source": "reach/PNNL Kids Day 2026/IMG_6173.HEIC",
+      "width": 900,
+      "height": 1200
+    },
+    "fll-launch-gathering": {
+      "source": "connect/Launch Party/IMG_8490.HEIC",
+      "width": 900,
+      "height": 1200
+    },
+    "fll-launch-robot": {
+      "source": "connect/Launch Party/IMG_8494.HEIC",
+      "width": 900,
+      "height": 1200
+    },
+    "fll-launch-building": {
+      "source": "connect/Launch Party/IMG_8496.HEIC",
+      "width": 900,
+      "height": 1200
+    },
+    "fll-launch-teamwork": {
+      "source": "connect/Launch Party/IMG_8500.HEIC",
+      "width": 900,
+      "height": 1200
+    },
+    "coaches-connect": {
+      "source": "connect/Coaches Connect/IMG_3324.jpg",
+      "width": 1200,
+      "height": 1200
+    },
+    "pendleton-judges": {
+      "source": "connect/Pendleton HS Emcee_Judging/IMG_4851.HEIC",
+      "width": 1200,
+      "height": 900
+    },
+    "pendleton-emcee": {
+      "source": "connect/Pendleton HS Emcee_Judging/IMG_4870.PNG",
+      "width": 900,
+      "height": 1200
+    },
+    "pendleton-volunteers": {
+      "source": "connect/Pendleton HS Emcee_Judging/IMG_4869.PNG",
+      "width": 1200,
+      "height": 900
+    },
+    "ftc-launch-collaboration": {
+      "source": "connect/Launch Event/PXL_20260912_154642751.TS-000.jpg",
+      "width": 901,
+      "height": 1200
+    },
+    "ftc-launch-conversations": {
+      "source": "connect/Launch Event/PXL_20260912_154942378.TS-000.MP.jpg",
+      "width": 901,
+      "height": 1200
+    },
+    "ftc-launch-gathering": {
+      "source": "connect/Launch Event/PXL_20260912_161226821.MP.jpg",
+      "width": 901,
+      "height": 1200
+    },
+    "county-fair": {
+      "source": "Evergreen 30316 Engineering Portfolio 2026.pdf, page 4, labeled photo",
+      "width": 1101,
+      "height": 409
+    },
+    "fll-mentoring": {
+      "source": "Evergreen 30316 Engineering Portfolio 2026.pdf, page 5, labeled photo",
+      "width": 1070,
+      "height": 452
+    },
+    "kennewick-library": {
+      "source": "Evergreen 30316 Engineering Portfolio 2026.pdf, page 5, labeled photo",
+      "width": 701,
+      "height": 449
+    }
+  },
+  "processing": "EXIF orientation applied; web-sized WebP copies without EXIF metadata. Original sources are unchanged."
+}

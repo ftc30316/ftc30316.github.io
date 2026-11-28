@@ -177,3 +177,77 @@ nav a[aria-current="page"] { color: var(--gold); }
   .team-values { padding-block: 28px 40px; }
 }
 @media (max-width: 420px) { .adult-grid { grid-template-columns: 1fr; } .adult-grid .person { display: grid; grid-template-columns: 80px 1fr; gap: 16px; } .adult-grid .person > img { width: 80px; height: 80px; } .adult-grid .person-copy { padding: 0; } }
+
+/* Community & Outreach */
+.community-more { margin: 24px 0 0; }
+.outreach-hero .hero-inner { grid-template-columns: .85fr 1.15fr; }
+.outreach-hero .outreach-photo { background: transparent; border: 0; }
+.outreach-hero .outreach-photo img { border: 1px solid #ffffff30; border-radius: 10px; }
+.outreach-hero .outreach-photo figcaption { color: #c0d3c7; padding: 12px 0 0; font-size: .8125rem; }
+.outreach-intro { padding-block: 58px 40px; }
+.outreach-impact { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); background: white; border: 1px solid var(--line); border-radius: 10px; }
+.outreach-impact > div { padding: 24px 28px; }
+.outreach-impact > div + div { border-left: 1px solid var(--line); }
+.outreach-impact strong { display: block; font-size: 2.5rem; letter-spacing: -.04em; line-height: 1.2; color: var(--green); }
+.outreach-impact span { font-size: .9375rem; color: var(--muted); display: block; margin-top: 7px; }
+.photo-hint { margin: 18px 0 0; color: var(--muted); font-size: .875rem; }
+.outreach-band { background: #eaf0e8; border-block: 1px solid var(--line); }
+.outreach-event { display: grid; grid-template-columns: .8fr 1.2fr; gap: 48px; align-items: start; padding-block: 58px; }
+.event-intro p:not(.eyebrow) { color: var(--muted); }
+.event-intro .event-context { font: .8125rem/1.6 ui-monospace,monospace; margin-top: 24px; }
+.event-intro .text-link { display: inline-block; margin-top: 8px; }
+.outreach-gallery { columns: 3; column-gap: 18px; }
+.event-photos .outreach-gallery { columns: 2; }
+.outreach-photo { break-inside: avoid; margin: 0 0 18px; background: white; border: 1px solid var(--line); border-radius: 9px; overflow: hidden; }
+.outreach-photo a { display: block; cursor: zoom-in; }
+.outreach-photo a:focus-visible { outline-offset: -4px; }
+.outreach-photo img { display: block; width: 100%; height: auto; }
+.outreach-photo figcaption { padding: 13px 16px; color: var(--muted); font-size: .875rem; line-height: 1.5; }
+.outreach-event-wide { padding-block: 58px; }
+.outreach-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.outreach-pair h3 { font-size: 1.375rem; margin: 0 0 12px; letter-spacing: -.025em; }
+.outreach-pair article > p { color: var(--muted); }
+.outreach-pair .outreach-photo { margin-bottom: 0; }
+.coaches-event { grid-template-columns: 1.1fr .65fr; gap: 70px; }
+.coaches-event > .outreach-photo { max-width: 430px; justify-self: end; }
+.first-programs { padding-block: 52px; }
+.first-program-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+.first-program-grid h3 { font-size: 1.375rem; margin: 0 0 12px; }
+.first-program-grid p { margin: 0; color: var(--muted); }
+.outreach-follow { padding-block: 48px; }
+.outreach-follow .instagram { margin: 0; }
+.photo-viewer { width: min(1100px,calc(100% - 32px)); max-height: calc(100dvh - 32px); padding: 20px; border: 1px solid #49695b; border-radius: 12px; background: var(--pine); color: white; }
+.photo-viewer::backdrop { background: #00150feb; }
+.photo-viewer img { display: block; width: 100%; height: min(65dvh,700px); object-fit: contain; margin-top: 15px; }
+.viewer-toolbar,.viewer-navigation { display: flex; justify-content: space-between; gap: 14px; align-items: center; }
+.viewer-toolbar span { font: .875rem/1.6 ui-monospace,monospace; color: #c0d3c7; }
+.photo-viewer button { font: 600 .875rem/1.4 Inter,"Segoe UI",system-ui,sans-serif; min-height: 44px; padding: 9px 16px; cursor: pointer; border: 1px solid #ffffff50; border-radius: 6px; background: transparent; color: white; }
+.photo-viewer button:hover:not(:disabled) { background: #ffffff18; }
+.photo-viewer button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.photo-viewer button:disabled { opacity: .4; cursor: default; }
+#viewer-close { background: var(--gold); color: var(--pine); border-color: var(--gold); }
+#viewer-caption { margin-block: 16px; font-size: 1rem; }
+@media(max-width:950px) { .outreach-event { gap: 30px; grid-template-columns: .85fr 1.15fr; } .coaches-event { gap: 40px; } }
+@media(max-width:740px) {
+  .header-inner .community-link { display: inline-block; }
+  .outreach-hero .hero-inner { grid-template-columns: 1fr; }
+  .outreach-intro,.outreach-event-wide { padding-block: 36px; }
+  .outreach-impact > div { padding: 18px 14px; }
+  .outreach-impact strong { font-size: 2rem; }
+  .outreach-impact span { font-size: .875rem; }
+  .outreach-event,.coaches-event { grid-template-columns: 1fr; gap: 24px; padding-block: 36px; }
+  .outreach-gallery { columns: 2; }
+  .outreach-pair,.first-program-grid { grid-template-columns: 1fr; gap: 26px; }
+  .coaches-event > .outreach-photo { justify-self: center; max-width: 100%; }
+  .first-programs,.outreach-follow { padding-block: 36px; }
+  .photo-viewer { padding: 14px; }
+  .photo-viewer img { height: 55dvh; }
+}
+@media(max-width:460px) {
+  .outreach-impact { grid-template-columns: 1fr; }
+  .outreach-impact > div { display: flex; gap: 20px; align-items: center; }
+  .outreach-impact > div + div { border-left: 0; border-top: 1px solid var(--line); }
+  .outreach-impact strong { min-width: 70px; }
+  .outreach-impact span { margin: 0; }
+  .outreach-gallery,.event-photos .outreach-gallery { columns: 1; }
+}

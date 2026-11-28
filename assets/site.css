@@ -251,3 +251,61 @@ nav a[aria-current="page"] { color: var(--gold); }
   .outreach-impact span { margin: 0; }
   .outreach-gallery,.event-photos .outreach-gallery { columns: 1; }
 }
+
+/* Robot showcase */
+.footer-inner { flex-wrap: wrap; }
+.robot-photo { margin: 0; background: white; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.robot-photo img { display: block; width: 100%; height: auto; }
+.robot-photo figcaption { padding: 12px 16px; font-size: .875rem; color: var(--muted); line-height: 1.5; }
+.robot-hero .robot-photo { background: transparent; border: 0; }
+.robot-hero .robot-photo img { border: 1px solid #ffffff30; border-radius: 10px; }
+.robot-hero .robot-photo figcaption { color: #c0d3c7; padding: 12px 0 0; }
+.robot-preview { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; padding-block: 56px; border-bottom: 1px solid var(--line); }
+.robot-preview p { color: var(--muted); }
+.robot-preview .text-link { display: inline-block; margin-top: 6px; }
+.robot-overview { padding-block: 56px 40px; }
+.robot-flow { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); border: 1px solid var(--line); border-radius: 10px; background: white; overflow: hidden; }
+.robot-flow article { padding: 26px; }
+.robot-flow article + article { border-left: 1px solid var(--line); }
+.flow-label { font: 600 .8125rem/1.5 ui-monospace,monospace; color: var(--green); text-transform: uppercase; letter-spacing: .06em; }
+.robot-flow h3 { margin: 10px 0; font-size: 1.5rem; letter-spacing: -.035em; }
+.robot-flow p { color: var(--muted); font-size: .9375rem; margin: 0; }
+.robot-band { background: #eaf0e8; border-block: 1px solid var(--line); }
+.robot-section { padding-block: 56px; }
+.mechanism-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 22px; margin-top: 28px; }
+.mechanism-grid > article { background: white; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.mechanism-grid .robot-photo { border: 0; border-radius: 0; }
+.mechanism-grid .robot-photo img { aspect-ratio: 3/2; object-fit: cover; }
+.mechanism-grid .robot-photo figcaption { border-bottom: 1px solid var(--line); font-size: .8125rem; }
+.mechanism-copy { padding: 22px; }
+.mechanism-copy h3,.prototype-grid h3,.robot-lessons h3 { margin: 0 0 12px; font-size: 1.25rem; letter-spacing: -.025em; }
+.mechanism-copy p { margin: 0 0 14px; font-size: .9375rem; color: var(--muted); }
+.mechanism-copy p:last-child { margin: 0; }
+.robot-drive { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+.robot-drive p { color: var(--muted); }
+.robot-context { font-size: .875rem; }
+.prototype-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
+.prototype-grid h3 { margin-top: 20px; }
+.prototype-grid p { color: var(--muted); }
+.prototype-grid .robot-photo img { aspect-ratio: 1.9; object-fit: cover; }
+.robot-lessons { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 26px; border-top: 1px solid #c8d5c9; padding-top: 26px; margin-top: 12px; }
+.robot-lessons h3 { font-size: 1.0625rem; }
+.robot-lessons p { font-size: .9375rem; color: var(--muted); margin: 0; }
+.robot-field-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 22px; }
+.robot-field-grid .robot-photo { align-self: start; }
+.robot-follow { padding-bottom: 48px; }
+.robot-follow > p { margin-bottom: 0; }
+@media(max-width:740px) {
+  .robot-preview,.robot-drive { grid-template-columns: 1fr; gap: 26px; }
+  .robot-preview,.robot-overview,.robot-section { padding-block: 36px; }
+  .mechanism-grid { grid-template-columns: 1fr; gap: 20px; }
+  .robot-flow { grid-template-columns: 1fr; }
+  .robot-flow article { padding: 22px; }
+  .robot-flow article + article { border-left: 0; border-top: 1px solid var(--line); }
+  .prototype-grid,.robot-lessons { grid-template-columns: 1fr; gap: 22px; }
+  .robot-field-grid { grid-template-columns: 1fr; }
+  .robot-field-grid .robot-photo img { max-height: 440px; object-fit: contain; background: #edf3ec; }
+  .robot-follow { padding-bottom: 36px; }
+}
+
+@media(max-width:740px) { .header-inner nav { gap: 12px; } }

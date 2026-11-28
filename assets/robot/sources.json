@@ -1,0 +1,55 @@
+{
+  "photos": {
+    "intake-detail": {
+      "width": 1231,
+      "height": 808,
+      "source": "2026\u201327 mechanical-design reference, page 12, photograph region only"
+    },
+    "drive-pod": {
+      "width": 510,
+      "height": 388,
+      "source": "2026\u201327 mechanical-design reference, page 11, photograph region only"
+    },
+    "transfer-detail": {
+      "width": 512,
+      "height": 388,
+      "source": "2026\u201327 mechanical-design reference, page 11, photograph region only"
+    },
+    "first-prototype": {
+      "width": 712,
+      "height": 334,
+      "source": "2026\u201327 mechanical-design reference, page 12, photograph region only"
+    },
+    "printed-intake": {
+      "width": 717,
+      "height": 334,
+      "source": "2026\u201327 mechanical-design reference, page 12, photograph region only"
+    },
+    "shooter-detail": {
+      "width": 739,
+      "height": 385,
+      "source": "2026\u201327 mechanical-design reference, page 8, photograph region only"
+    },
+    "students-building": {
+      "width": 741,
+      "height": 385,
+      "source": "2026\u201327 mechanical-design reference, page 8, photograph region only"
+    },
+    "robot-in-pit": {
+      "width": 507,
+      "height": 568,
+      "source": "2026\u201327 mechanical-design reference, page 10, photograph region only"
+    },
+    "match-preparation": {
+      "width": 507,
+      "height": 568,
+      "source": "2026\u201327 mechanical-design reference, page 10, photograph region only"
+    },
+    "mini-field": {
+      "width": 900,
+      "height": 1200,
+      "source": "engineering-portfolio/design/Mini Field/IMG_9769.jpeg"
+    }
+  },
+  "processing": "Photo regions only; web-sized WebP without EXIF metadata. Original sources are unchanged."
+}

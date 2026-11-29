@@ -1,0 +1,170 @@
+{
+  "descriptions": [
+    "engineering-portfolio/robot/1.0/robot 1.0.md",
+    "engineering-portfolio/robot/2.0/robot 2.0.md",
+    "engineering-portfolio/robot/3.0/robot 3.0.md"
+  ],
+  "photos": {
+    "v1-img-1766": {
+      "width": 1600,
+      "height": 1200,
+      "source": "engineering-portfolio/robot/1.0/IMG_1766.HEIC",
+      "version": "1.0",
+      "thumbnail_width": 640,
+      "thumbnail_height": 480
+    },
+    "v2-img-2004": {
+      "width": 1600,
+      "height": 1200,
+      "source": "engineering-portfolio/robot/2.0/IMG_2004.HEIC",
+      "version": "2.0",
+      "thumbnail_width": 640,
+      "thumbnail_height": 480
+    },
+    "v2-img-2005": {
+      "width": 1600,
+      "height": 1200,
+      "source": "engineering-portfolio/robot/2.0/IMG_2005.HEIC",
+      "version": "2.0",
+      "thumbnail_width": 640,
+      "thumbnail_height": 480
+    },
+    "v2-img-2009": {
+      "width": 1600,
+      "height": 1200,
+      "source": "engineering-portfolio/robot/2.0/IMG_2009.HEIC",
+      "version": "2.0",
+      "thumbnail_width": 640,
+      "thumbnail_height": 480
+    },
+    "v2-img-2012": {
+      "width": 1600,
+      "height": 1200,
+      "source": "engineering-portfolio/robot/2.0/IMG_2012.HEIC",
+      "version": "2.0",
+      "thumbnail_width": 640,
+      "thumbnail_height": 480
+    },
+    "v2-img-2013": {
+      "width": 1600,
+      "height": 1200,
+      "source": "engineering-portfolio/robot/2.0/IMG_2013.HEIC",
+      "version": "2.0",
+      "thumbnail_width": 640,
+      "thumbnail_height": 480
+    },
+    "v2-img-2014": {
+      "width": 1600,
+      "height": 1200,
+      "source": "engineering-portfolio/robot/2.0/IMG_2014.HEIC",
+      "version": "2.0",
+      "thumbnail_width": 640,
+      "thumbnail_height": 480
+    },
+    "v2-img-2070": {
+      "width": 1200,
+      "height": 1600,
+      "source": "engineering-portfolio/robot/2.0/IMG_2070.HEIC",
+      "version": "2.0",
+      "thumbnail_width": 480,
+      "thumbnail_height": 640
+    },
+    "v2-img-2162": {
+      "width": 1600,
+      "height": 1200,
+      "source": "engineering-portfolio/robot/2.0/IMG_2162.HEIC",
+      "version": "2.0",
+      "thumbnail_width": 640,
+      "thumbnail_height": 480
+    },
+    "v3-img-2271": {
+      "width": 1600,
+      "height": 1200,
+      "source": "engineering-portfolio/robot/3.0/IMG_2271.HEIC",
+      "version": "3.0",
+      "thumbnail_width": 640,
+      "thumbnail_height": 480
+    },
+    "v3-img-2294": {
+      "width": 1600,
+      "height": 1200,
+      "source": "engineering-portfolio/robot/3.0/IMG_2294.HEIC",
+      "version": "3.0",
+      "thumbnail_width": 640,
+      "thumbnail_height": 480
+    },
+    "v3-img-2296": {
+      "width": 1600,
+      "height": 1200,
+      "source": "engineering-portfolio/robot/3.0/IMG_2296.HEIC",
+      "version": "3.0",
+      "thumbnail_width": 640,
+      "thumbnail_height": 480
+    },
+    "v3-img-2310": {
+      "width": 1600,
+      "height": 1200,
+      "source": "engineering-portfolio/robot/3.0/IMG_2310.HEIC",
+      "version": "3.0",
+      "thumbnail_width": 640,
+      "thumbnail_height": 480
+    },
+    "v3-img-2313": {
+      "width": 1600,
+      "height": 1200,
+      "source": "engineering-portfolio/robot/3.0/IMG_2313.HEIC",
+      "version": "3.0",
+      "thumbnail_width": 640,
+      "thumbnail_height": 480
+    },
+    "v3-img-2358": {
+      "width": 1600,
+      "height": 1200,
+      "source": "engineering-portfolio/robot/3.0/IMG_2358.HEIC",
+      "version": "3.0",
+      "thumbnail_width": 640,
+      "thumbnail_height": 480
+    },
+    "v3-img-2359": {
+      "width": 1600,
+      "height": 1200,
+      "source": "engineering-portfolio/robot/3.0/IMG_2359.HEIC",
+      "version": "3.0",
+      "thumbnail_width": 640,
+      "thumbnail_height": 480
+    },
+    "v3-img-2360": {
+      "width": 1600,
+      "height": 1200,
+      "source": "engineering-portfolio/robot/3.0/IMG_2360.HEIC",
+      "version": "3.0",
+      "thumbnail_width": 640,
+      "thumbnail_height": 480
+    },
+    "v3-img-2361": {
+      "width": 1600,
+      "height": 1200,
+      "source": "engineering-portfolio/robot/3.0/IMG_2361.HEIC",
+      "version": "3.0",
+      "thumbnail_width": 640,
+      "thumbnail_height": 480
+    },
+    "v3-img-2362": {
+      "width": 1600,
+      "height": 1200,
+      "source": "engineering-portfolio/robot/3.0/IMG_2362.HEIC",
+      "version": "3.0",
+      "thumbnail_width": 640,
+      "thumbnail_height": 480
+    },
+    "v3-img-2363": {
+      "width": 1600,
+      "height": 1200,
+      "source": "engineering-portfolio/robot/3.0/IMG_2363.HEIC",
+      "version": "3.0",
+      "thumbnail_width": 640,
+      "thumbnail_height": 480
+    }
+  },
+  "processing": "Orientation corrected, resized for the web, and saved as WebP without EXIF metadata. Original source files are unchanged."
+}

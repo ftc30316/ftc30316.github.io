@@ -317,3 +317,6 @@ nav a[aria-current="page"] { color: var(--gold); }
 .sponsor-preview .button { flex-shrink: 0; background: var(--pine); border-color: var(--pine); color: white; }
 .sponsor-preview .button:hover { background: var(--green); border-color: var(--green); }
 @media(max-width:740px) { .sponsor-preview { flex-direction: column; align-items: flex-start; padding: 26px 24px; gap: 22px; } }
+
+/* Preserve the full transparent emblem without clipping its ornate edge. */
+.brand img { border-radius: 0; }

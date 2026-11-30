@@ -33,6 +33,8 @@
 .continuous-campaign { display: grid; grid-template-columns: 1fr .7fr; align-items: center; gap: 64px; padding-block: 52px; }
 .continuous-campaign p:not(.eyebrow) { color: var(--muted); max-width: 610px; }
 .continuous-campaign .photo-placeholder { border: 1px dashed #9db6a4; border-radius: 10px; background-color: #f5f7f3; }
+.continuous-campaign .instagram-qr { border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: white; }
+.continuous-campaign .instagram-qr img { width: 100%; height: auto; }
 .timeline-next { padding-block: 56px; }
 .timeline-next > p:not(.eyebrow) { color: var(--muted); max-width: 720px; }
 @media (max-width: 1050px) {

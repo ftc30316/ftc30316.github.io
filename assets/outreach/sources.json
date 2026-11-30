@@ -62,9 +62,9 @@
       "height": 1200
     },
     "pendleton-volunteers": {
-      "source": "connect/Pendleton HS Emcee_Judging/IMG_4869.PNG",
-      "width": 1200,
-      "height": 900
+      "source": "User-supplied Pendleton tournament volunteering photo (1-Photo-1.jpg)",
+      "width": 1280,
+      "height": 960
     },
     "ftc-launch-collaboration": {
       "source": "connect/Launch Event/PXL_20260912_154642751.TS-000.jpg",
@@ -95,6 +95,32 @@
       "source": "Evergreen 30316 Engineering Portfolio 2026.pdf, page 5, labeled photo",
       "width": 701,
       "height": 449
+    },
+    "mod-pizza-fundraiser": {
+      "source": "User-supplied MOD Pizza fundraiser photo (Photo 1.jpg)",
+      "width": 1200,
+      "height": 1600
+    },
+    "agnesi-hub": {
+      "source": "User-supplied Agnesi Hub poster (Photo 1.jpg)",
+      "width": 850,
+      "height": 1280
+    },
+    "water-follies-volunteers": {
+      "source": "User-supplied Water Follies volunteer photo (Photo 1.jpg)",
+      "width": 960,
+      "height": 1280
+    },
+    "pendleton-field-volunteering": {
+      "source": "User-supplied Pendleton tournament volunteering photo (2-Photo-2.jpg)",
+      "width": 1280,
+      "height": 960
+    },
+    "instagram-qr": {
+      "source": "User-supplied Instagram QR image (Photo 1.jpg)",
+      "width": 880,
+      "height": 880,
+      "processing": "Lossless WebP without EXIF metadata; full image retained."
     }
   },
   "processing": "EXIF orientation applied; web-sized WebP copies without EXIF metadata. Original sources are unchanged."

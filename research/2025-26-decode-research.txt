@@ -1,0 +1,91 @@
+Evergreen Dynamics 30316 rookie season research
+2025–2026 DECODE presented by RTX
+Researched November 30, 2026
+
+SEASON OVERVIEW
+
+Evergreen Dynamics, a community team from Richland, Washington, began FTC competition in 2025. FIRST lists four official DECODE events for the team: two Agnesi league meets, the Curie League Tournament, and the Asimov Super Qualifier.
+
+The strongest verified season highlights are an Inspire Award second-place finish at Curie, advancement to Asimov, and a Connect Award second-place finish at Asimov. At Curie, Evergreen Dynamics captained the fourth-seeded playoff alliance with Run_Kano (11990).
+
+Team profile: https://ftc-events.firstinspires.org/team/30316
+Season results: https://ftc-events.firstinspires.org/2025/team/30316
+
+EVENT RECAPS
+
+November 1, 2025 — Agnesi League Meet 1
+Venue: Kamiakin High School, Kennewick, Washington.
+Field: 15 participating teams.
+Listed qualification matches: 6; record 3 wins, 2 losses, 1 tie.
+The team's first listed official match was Q2, a 49–47 alliance win with Hanford Falcons (8099). The highest alliance score in Evergreen's six matches was 52, reached in Q16 (a loss) and Q20 (a win).
+No separate meet-specific ranking is asserted: these meets feed cumulative league standings.
+Event: https://ftc-events.firstinspires.org/2025/USWAAGM1
+Matches: https://ftc-events.firstinspires.org/2025/USWAAGM1/qualifications
+
+November 22, 2025 — Agnesi League Meet 2
+Venue: Kamiakin High School, Kennewick, Washington.
+Field: 15 participating teams.
+Listed qualification matches: 6; record 3 wins, 3 losses.
+A notable result was Q22: Evergreen and Lion's Spark (30392) won 103–37, the highest alliance score involving Evergreen at this meet.
+After the two league meets, Evergreen ranked 8th of 15 in Agnesi, with a ranking score of 2.60. The official counted league record was 6–3–1 across 12 plays.
+Event: https://ftc-events.firstinspires.org/2025/USWAAGM2
+Matches: https://ftc-events.firstinspires.org/2025/USWAAGM2/qualifications
+League standings: https://ftc-events.firstinspires.org/2025/region/USWA/league/AG
+
+December 13, 2025 — Curie League Tournament
+Venue: Ridgeline High School, Liberty Lake, Washington.
+Field: 24 participating teams.
+Tournament-day qualification matches: 5; record 4 wins, 1 loss.
+Official qualification ranking: 6th of 24, including carried league results. The ranking table shows 10–4–1 over 17 plays; this is not the tournament-day match record.
+Award: Inspire Award 2nd Place.
+Playoffs: captain of alliance 4, partnered with Run_Kano (11990). Lost M1, 43–56, and M6, 94–111; playoff record 0–2.
+Advancement: 5th with 59 advancement points; eight teams advanced to the Asimov Super Qualifier.
+Highest tournament-day qualification alliance score: 164 in Q7, a 164–90 win with H3MS Mustangs (27059).
+Event: https://ftc-events.firstinspires.org/2025/USWACULT
+Rankings: https://ftc-events.firstinspires.org/2025/USWACULT/rankings
+Matches: https://ftc-events.firstinspires.org/2025/USWACULT/qualifications
+Playoffs: https://ftc-events.firstinspires.org/2025/USWACULT/playoffs
+Awards: https://ftc-events.firstinspires.org/2025/USWACULT/awards
+Advancement: https://ftc-events.firstinspires.org/2025/USWACULT/advancementpoints
+
+January 17, 2026 — Asimov Super Qualifier
+Venue: Tahoma High School, Maple Valley, Washington.
+Field: 32 participating teams.
+Qualification matches: 5; record 3 wins, 2 losses.
+Qualification ranking: 17th of 32.
+Award: Connect Award 2nd Place.
+Advancement ranking: 21st with 15 points; outside the event's 14 places advancing to the Washington Championship.
+Evergreen is not listed among the playoff alliances.
+A standout match was Q28: a 248–158 alliance win with Quality Control (21229), Evergreen's highest alliance score among its listed official DECODE matches. This is an alliance score, not an individual robot score or an event/world record.
+Event: https://ftc-events.firstinspires.org/2025/USWAMVSQ1
+Rankings: https://ftc-events.firstinspires.org/2025/USWAMVSQ1/rankings
+Matches: https://ftc-events.firstinspires.org/2025/USWAMVSQ1/qualifications
+Playoffs: https://ftc-events.firstinspires.org/2025/USWAMVSQ1/playoffs
+Awards: https://ftc-events.firstinspires.org/2025/USWAMVSQ1/awards
+Advancement: https://ftc-events.firstinspires.org/2025/USWAMVSQ1/advancementpoints
+
+HOW TO PRESENT THE NUMBERS
+
+Use “4 official events,” “Inspire Award 2nd Place at Curie,” “Connect Award 2nd Place at Asimov,” and “advanced to the Asimov Super Qualifier” as concise, verified highlights.
+
+FIRST's season summary reports a qualification record of 13–6–1 and playoff record of 0–2. Counting every listed qualification match produces 13–8–1 across 22 matches; adding the two playoffs gives 13–10–1 across 24 listed matches. The league standings state that rankings are averaged on 10 matches, despite 12 league meet plays. Keep official counted records separate from all-listed-match totals; do not present either without its label.
+
+All match scores are two-team alliance scores. Curie's qualification ranking includes carried league results. Qualification rank, alliance seed, and advancement rank are different measures.
+
+The canonical 2025 team URL returned an outdated “no events” snapshot through the web-search cache. Direct retrieval of that same official page returned the completed season and matched the individual event records. The event-specific pages and directly retrieved season page support this summary.
+
+DRAFT COPY FOR THE FUTURE SEASONS PAGE
+
+“In our 2025–26 DECODE rookie season, Evergreen Dynamics competed at four official events and advanced to the Asimov Super Qualifier. We earned Inspire Award second place at the Curie League Tournament and Connect Award second place at Asimov. Along the way, we captained a playoff alliance and gained experience building, competing, and working with other teams.”
+
+The last sentence's learning theme is proposed editorial framing. Add student reflections to make it specific to the team's experience.
+
+TEAM INPUT TO ADD
+
+- DECODE event photos, robot photos, and any match video links the team wants featured.
+- Robot name, mechanisms, and design changes during the rookie season.
+- Student accounts of memorable matches, technical challenges, and lessons learned.
+- Any scrimmages, demonstrations, or unofficial events to include separately from official competition results.
+- Current BIOBUZZ event dates, results, awards, photos, and reflections, supplied separately by the team.
+
+The companion JSON file contains the four events, qualification/playoff match records, partners, scores, source links, and the distinction between counted and listed season records. No current-season performance has been inferred from the DECODE results.

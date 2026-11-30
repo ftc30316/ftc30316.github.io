@@ -1,0 +1,38 @@
+.site-header .header-inner { width: min(1160px, calc(100% - 64px)); margin-inline: auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: nowrap; gap: 24px; min-height: 92px; padding-block: 0; }
+.site-header .brand { flex-shrink: 0; }
+.site-header .main-nav { display: flex; flex-wrap: nowrap; align-items: center; gap: 21px; font-size: .875rem; }
+.site-header .main-nav a { display: inline-block; text-decoration: none; padding-block: 10px; white-space: nowrap; }
+.site-header .main-nav .tool-link { padding: 9px 14px; border: 1px solid #ffffff50; border-radius: 6px; }
+.site-header a[aria-current="page"] { color: #f3c554; text-decoration: underline; text-underline-offset: 6px; }
+.menu-toggle { display: none; align-items: center; justify-content: center; gap: 10px; min-height: 44px; padding: 10px 13px; border: 1px solid #ffffff60; border-radius: 6px; background: transparent; color: white; font: 600 .875rem/1.4 "Segoe UI", system-ui, sans-serif; cursor: pointer; }
+.menu-toggle[hidden] { display: none; }
+.menu-toggle svg { width: 22px; height: 22px; }
+.menu-toggle:focus-visible, .site-menu a:focus-visible, .menu-close:focus-visible { outline: 3px solid #f3c554; outline-offset: 4px; }
+.site-menu { position: fixed; inset: 0; width: 100%; max-width: none; height: 100dvh; max-height: none; margin: 0; padding: 0; border: 0; background: #092e23; color: white; overflow-y: auto; overscroll-behavior: contain; font: 1rem/1.5 "Segoe UI", system-ui, sans-serif; }
+.site-menu::backdrop { background: #092e23; }
+.menu-content { width: min(640px,100%); margin-inline: auto; padding: max(22px,env(safe-area-inset-top)) 26px max(24px,env(safe-area-inset-bottom)); }
+.menu-heading { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-bottom: 22px; border-bottom: 1px solid #ffffff30; }
+.menu-heading p { margin: 0; color: #c0d3c7; font: 700 .75rem/1.5 ui-monospace,monospace; letter-spacing: .1em; text-transform: uppercase; }
+.menu-close { min-height: 44px; padding: 9px 13px; display: flex; align-items: center; gap: 8px; border: 1px solid #ffffff60; background: transparent; border-radius: 6px; color: white; font: 600 .875rem/1.4 "Segoe UI",system-ui,sans-serif; cursor: pointer; }
+.menu-close svg { width: 20px; height: 20px; }
+.site-menu h2 { font-size: clamp(1.75rem,7vw,2.5rem); line-height: 1.15; letter-spacing: -.04em; color: white; margin: 26px 0 20px; }
+.site-menu .menu-pages { display: flex; align-items: stretch; flex-direction: column; gap: 0; margin: 0; }
+.site-menu .menu-pages a { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 13px 0; border-bottom: 1px solid #ffffff25; font-size: clamp(1.25rem,5vw,1.625rem); line-height: 1.25; text-decoration: none; color: white; min-height: 49px; }
+.site-menu .menu-pages a::after { content: "↗"; color: #87aa96; font-size: 1rem; }
+.site-menu .menu-pages a[aria-current="page"] { color: #f3c554; }
+.site-menu .menu-pages a[aria-current="page"]::after { content: "Current page"; color: #f3c554; font: .6875rem/1.5 ui-monospace,monospace; }
+.site-menu .menu-pages a:hover { color: #f3c554; }
+.menu-instagram { display: inline-block; margin-top: 26px; color: #c0d3c7; font-size: .875rem; text-underline-offset: 5px; }
+@media(max-width:1000px) {
+  .site-header .header-inner { min-height: 82px; }
+  .navigation-ready .site-header .main-nav { display: none; }
+  .navigation-ready .site-header .menu-toggle:not([hidden]) { display: inline-flex; }
+  html:not(.navigation-ready) .site-header .header-inner { flex-wrap: wrap; padding-block: 16px; }
+  html:not(.navigation-ready) .site-header .main-nav { flex-wrap: wrap; }
+}
+@media(max-width:740px) {
+  .site-header .header-inner { width: calc(100% - 36px); min-height: 78px; }
+  .site-header .brand img { width: 44px; height: 44px; }
+  .site-header .brand-name { font-size: .75rem; }
+  .site-header .brand-name span { font-size: .625rem; }
+}

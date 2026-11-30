@@ -1,0 +1,454 @@
+{
+  "team": 30316,
+  "name": "Evergreen Dynamics",
+  "season": "2025–2026",
+  "game": "DECODE presented by RTX",
+  "rookie_year": 2025,
+  "research_date": "2026-11-30",
+  "status": "Research for a future Seasons page; current BIOBUZZ season to be supplied separately",
+  "official_team_source": "https://ftc-events.firstinspires.org/2025/team/30316",
+  "official_season_summary_qualification_record": {
+    "wins": 13,
+    "losses": 6,
+    "ties": 1
+  },
+  "official_season_summary_playoff_record": {
+    "wins": 0,
+    "losses": 2,
+    "ties": 0
+  },
+  "all_listed_qualification_match_record": {
+    "wins": 13,
+    "losses": 8,
+    "ties": 1
+  },
+  "record_note": "FIRST league standings use 10 counted matches across 12 league meet plays. The official season summary and all-listed-match totals differ by two losses; keep these measures separate. Curie rankings include carried league results. Scores belong to two-team alliances, not Evergreen Dynamics alone.",
+  "league_summary": {
+    "rank": 8,
+    "teams": 15,
+    "counted_record": {
+      "wins": 6,
+      "losses": 3,
+      "ties": 1
+    },
+    "plays": 12,
+    "ranking_score": 2.6,
+    "source": "https://ftc-events.firstinspires.org/2025/region/USWA/league/AG"
+  },
+  "events": [
+    {
+      "code": "USWAAGM1",
+      "name": "Agnesi League Meet 1",
+      "date": "2025-11-01",
+      "venue": "Kamiakin High School",
+      "location": "Kennewick, Washington",
+      "participating_teams": 15,
+      "qualification_record_all_listed_matches": {
+        "wins": 3,
+        "losses": 2,
+        "ties": 1
+      },
+      "qualification_match_count": 6,
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0
+      },
+      "matches": [
+        {
+          "match": "Qualification 2",
+          "alliance": "blue",
+          "partner": 8099,
+          "opponents": [
+            23795,
+            11990
+          ],
+          "alliance_score": 49,
+          "opponent_score": 47,
+          "result": "W",
+          "source": "https://ftc-events.firstinspires.org/2025/USWAAGM1/qualifications/2"
+        },
+        {
+          "match": "Qualification 5",
+          "alliance": "red",
+          "partner": 25984,
+          "opponents": [
+            26021,
+            8099
+          ],
+          "alliance_score": 24,
+          "opponent_score": 24,
+          "result": "T",
+          "source": "https://ftc-events.firstinspires.org/2025/USWAAGM1/qualifications/5"
+        },
+        {
+          "match": "Qualification 9",
+          "alliance": "red",
+          "partner": 18215,
+          "opponents": [
+            32794,
+            25984
+          ],
+          "alliance_score": 41,
+          "opponent_score": 37,
+          "result": "W",
+          "source": "https://ftc-events.firstinspires.org/2025/USWAAGM1/qualifications/9"
+        },
+        {
+          "match": "Qualification 14",
+          "alliance": "blue",
+          "partner": 17103,
+          "opponents": [
+            18249,
+            27059
+          ],
+          "alliance_score": 36,
+          "opponent_score": 52,
+          "result": "L",
+          "source": "https://ftc-events.firstinspires.org/2025/USWAAGM1/qualifications/14"
+        },
+        {
+          "match": "Qualification 16",
+          "alliance": "red",
+          "partner": 23795,
+          "opponents": [
+            17103,
+            30395
+          ],
+          "alliance_score": 52,
+          "opponent_score": 61,
+          "result": "L",
+          "source": "https://ftc-events.firstinspires.org/2025/USWAAGM1/qualifications/16"
+        },
+        {
+          "match": "Qualification 20",
+          "alliance": "blue",
+          "partner": 20654,
+          "opponents": [
+            22271,
+            18215
+          ],
+          "alliance_score": 52,
+          "opponent_score": 18,
+          "result": "W",
+          "source": "https://ftc-events.firstinspires.org/2025/USWAAGM1/qualifications/20"
+        }
+      ],
+      "source": "https://ftc-events.firstinspires.org/2025/USWAAGM1"
+    },
+    {
+      "code": "USWAAGM2",
+      "name": "Agnesi League Meet 2",
+      "date": "2025-11-22",
+      "venue": "Kamiakin High School",
+      "location": "Kennewick, Washington",
+      "participating_teams": 15,
+      "qualification_record_all_listed_matches": {
+        "wins": 3,
+        "losses": 3,
+        "ties": 0
+      },
+      "qualification_match_count": 6,
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0
+      },
+      "matches": [
+        {
+          "match": "Qualification 1",
+          "alliance": "blue",
+          "partner": 11990,
+          "opponents": [
+            18215,
+            27059
+          ],
+          "alliance_score": 52,
+          "opponent_score": 15,
+          "result": "W",
+          "source": "https://ftc-events.firstinspires.org/2025/USWAAGM2/qualifications/1"
+        },
+        {
+          "match": "Qualification 4",
+          "alliance": "blue",
+          "partner": 30395,
+          "opponents": [
+            26021,
+            22271
+          ],
+          "alliance_score": 36,
+          "opponent_score": 10,
+          "result": "W",
+          "source": "https://ftc-events.firstinspires.org/2025/USWAAGM2/qualifications/4"
+        },
+        {
+          "match": "Qualification 12",
+          "alliance": "red",
+          "partner": 26021,
+          "opponents": [
+            32794,
+            20654
+          ],
+          "alliance_score": 44,
+          "opponent_score": 95,
+          "result": "L",
+          "source": "https://ftc-events.firstinspires.org/2025/USWAAGM2/qualifications/12"
+        },
+        {
+          "match": "Qualification 15",
+          "alliance": "red",
+          "partner": 18249,
+          "opponents": [
+            17103,
+            8099
+          ],
+          "alliance_score": 48,
+          "opponent_score": 56,
+          "result": "L",
+          "source": "https://ftc-events.firstinspires.org/2025/USWAAGM2/qualifications/15"
+        },
+        {
+          "match": "Qualification 18",
+          "alliance": "blue",
+          "partner": 27059,
+          "opponents": [
+            25984,
+            18249
+          ],
+          "alliance_score": 41,
+          "opponent_score": 68,
+          "result": "L",
+          "source": "https://ftc-events.firstinspires.org/2025/USWAAGM2/qualifications/18"
+        },
+        {
+          "match": "Qualification 22",
+          "alliance": "red",
+          "partner": 30392,
+          "opponents": [
+            23795,
+            30395
+          ],
+          "alliance_score": 103,
+          "opponent_score": 37,
+          "result": "W",
+          "source": "https://ftc-events.firstinspires.org/2025/USWAAGM2/qualifications/22"
+        }
+      ],
+      "source": "https://ftc-events.firstinspires.org/2025/USWAAGM2"
+    },
+    {
+      "code": "USWACULT",
+      "name": "Curie League Tournament",
+      "date": "2025-12-13",
+      "venue": "Ridgeline High School",
+      "location": "Liberty Lake, Washington",
+      "participating_teams": 24,
+      "qualification_record_all_listed_matches": {
+        "wins": 4,
+        "losses": 1,
+        "ties": 0
+      },
+      "qualification_match_count": 5,
+      "playoff_record": {
+        "wins": 0,
+        "losses": 2,
+        "ties": 0
+      },
+      "matches": [
+        {
+          "match": "Qualification 1",
+          "alliance": "blue",
+          "partner": 27603,
+          "opponents": [
+            26165,
+            22347
+          ],
+          "alliance_score": 98,
+          "opponent_score": 130,
+          "result": "L",
+          "source": "https://ftc-events.firstinspires.org/2025/USWACULT/qualifications/1"
+        },
+        {
+          "match": "Qualification 7",
+          "alliance": "blue",
+          "partner": 27059,
+          "opponents": [
+            18249,
+            19589
+          ],
+          "alliance_score": 164,
+          "opponent_score": 90,
+          "result": "W",
+          "source": "https://ftc-events.firstinspires.org/2025/USWACULT/qualifications/7"
+        },
+        {
+          "match": "Qualification 15",
+          "alliance": "red",
+          "partner": 11990,
+          "opponents": [
+            20654,
+            17103
+          ],
+          "alliance_score": 59,
+          "opponent_score": 58,
+          "result": "W",
+          "source": "https://ftc-events.firstinspires.org/2025/USWACULT/qualifications/15"
+        },
+        {
+          "match": "Qualification 23",
+          "alliance": "blue",
+          "partner": 30392,
+          "opponents": [
+            8099,
+            23795
+          ],
+          "alliance_score": 120,
+          "opponent_score": 37,
+          "result": "W",
+          "source": "https://ftc-events.firstinspires.org/2025/USWACULT/qualifications/23"
+        },
+        {
+          "match": "Qualification 28",
+          "alliance": "red",
+          "partner": 32498,
+          "opponents": [
+            18215,
+            32794
+          ],
+          "alliance_score": 86,
+          "opponent_score": 43,
+          "result": "W",
+          "source": "https://ftc-events.firstinspires.org/2025/USWACULT/qualifications/28"
+        },
+        {
+          "match": "Upper Bracket Round 1 Match M 1",
+          "alliance": "red",
+          "partner": 11990,
+          "opponents": [
+            20654,
+            27603
+          ],
+          "alliance_score": 43,
+          "opponent_score": 56,
+          "result": "L",
+          "source": "https://ftc-events.firstinspires.org/2025/USWACULT/playoff/1/1"
+        },
+        {
+          "match": "Lower Bracket Round 3 Match M 6",
+          "alliance": "blue",
+          "partner": 11990,
+          "opponents": [
+            6128,
+            25984
+          ],
+          "alliance_score": 94,
+          "opponent_score": 111,
+          "result": "L",
+          "source": "https://ftc-events.firstinspires.org/2025/USWACULT/playoff/6/1"
+        }
+      ],
+      "source": "https://ftc-events.firstinspires.org/2025/USWACULT",
+      "qualification_ranking_including_carried_league_results": 6,
+      "award": "Inspire Award 2nd Place",
+      "playoff_alliance_seed": 4,
+      "playoff_role": "Captain",
+      "playoff_partner": 11990,
+      "advancement_rank": 5,
+      "advancement_points": 59,
+      "advanced_to": "Asimov Super Qualifier"
+    },
+    {
+      "code": "USWAMVSQ1",
+      "name": "Asimov Super Qualifier",
+      "date": "2026-01-17",
+      "venue": "Tahoma High School",
+      "location": "Maple Valley, Washington",
+      "participating_teams": 32,
+      "qualification_record_all_listed_matches": {
+        "wins": 3,
+        "losses": 2,
+        "ties": 0
+      },
+      "qualification_match_count": 5,
+      "playoff_record": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 0
+      },
+      "matches": [
+        {
+          "match": "Qualification 3",
+          "alliance": "blue",
+          "partner": 7935,
+          "opponents": [
+            25984,
+            13601
+          ],
+          "alliance_score": 116,
+          "opponent_score": 109,
+          "result": "W",
+          "source": "https://ftc-events.firstinspires.org/2025/USWAMVSQ1/qualifications/3"
+        },
+        {
+          "match": "Qualification 15",
+          "alliance": "red",
+          "partner": 18079,
+          "opponents": [
+            30392,
+            22347
+          ],
+          "alliance_score": 134,
+          "opponent_score": 181,
+          "result": "L",
+          "source": "https://ftc-events.firstinspires.org/2025/USWAMVSQ1/qualifications/15"
+        },
+        {
+          "match": "Qualification 24",
+          "alliance": "blue",
+          "partner": 24131,
+          "opponents": [
+            8693,
+            27393
+          ],
+          "alliance_score": 86,
+          "opponent_score": 107,
+          "result": "L",
+          "source": "https://ftc-events.firstinspires.org/2025/USWAMVSQ1/qualifications/24"
+        },
+        {
+          "match": "Qualification 28",
+          "alliance": "red",
+          "partner": 21229,
+          "opponents": [
+            6424,
+            30605
+          ],
+          "alliance_score": 248,
+          "opponent_score": 158,
+          "result": "W",
+          "source": "https://ftc-events.firstinspires.org/2025/USWAMVSQ1/qualifications/28"
+        },
+        {
+          "match": "Qualification 40",
+          "alliance": "blue",
+          "partner": 9876,
+          "opponents": [
+            26392,
+            8099
+          ],
+          "alliance_score": 199,
+          "opponent_score": 113,
+          "result": "W",
+          "source": "https://ftc-events.firstinspires.org/2025/USWAMVSQ1/qualifications/40"
+        }
+      ],
+      "source": "https://ftc-events.firstinspires.org/2025/USWAMVSQ1",
+      "qualification_ranking": 17,
+      "award": "Connect Award 2nd Place",
+      "advancement_rank": 21,
+      "advancement_points": 15,
+      "state_advancement": "Not in the 14 advancing places",
+      "playoff_selection": "Not listed in playoff alliances"
+    }
+  ]
+}

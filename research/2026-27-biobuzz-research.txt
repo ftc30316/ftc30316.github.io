@@ -1,0 +1,93 @@
+Evergreen Dynamics 30316 BIOBUZZ season research
+2026–2027 season in progress
+Results and schedule checked as of November 30, 2026
+
+SEASON SNAPSHOT
+
+Evergreen Dynamics has completed two official Agnesi league meets, both at Kamiakin High School in Kennewick, Washington. The team won four of its six matches at each meet. Across all 12 listed matches, the record is 8 wins and 4 losses, with no ties.
+
+The official Agnesi standings place Evergreen fourth of 15 teams, with 3.20 ranking points and a counted record of 8–2–0 across 12 plays. The league page states that rankings are averaged on 10 matches, regardless of the number played. Keep the counted record separate from the all-listed-match record.
+
+FIRST's directly retrieved team page lists no awards yet for the 2026 season. This is a midseason snapshot, not the final season result.
+
+Team results: https://ftc-events.firstinspires.org/2026/team/30316
+League standings: https://ftc-events.firstinspires.org/2026/region/USWA/league/AG
+
+COMPLETED EVENTS
+
+October 31, 2026 — Agnesi League Meet 1
+Venue: Kamiakin High School, 600 N Arthur St, Kennewick, Washington.
+Qualification matches: 6; record 4 wins, 2 losses, no ties.
+- Q2: Win, 49–30, with H3MS Mustangs (27059).
+- Q5: Loss, 42–89, with Falcon Gold (17103).
+- Q8: Win, 55–50, with MechFUNK Jr. (26021).
+- Q12: Win, 95–52, with Run_Kano (11990).
+- Q17: Loss, 93–117, with WISARDs with Cattitude (18215).
+- Q19: Win, 35–31, with Delta Torque (39027).
+The highest alliance score involving Evergreen at this meet was 95 in Q12. The team closed the day with a four-point win in Q19.
+Event: https://ftc-events.firstinspires.org/2026/USWAAGM1
+Matches: https://ftc-events.firstinspires.org/2026/USWAAGM1/qualifications
+
+November 21, 2026 — Agnesi League Meet 2
+Venue: Kamiakin High School, 600 N Arthur St, Kennewick, Washington.
+Qualification matches: 6; record 4 wins, 2 losses, no ties.
+- Q4: Loss, 87–110, with Delta Torque (39027).
+- Q7: Win, 61–44, with MechFUNK Jr. (26021).
+- Q11: Win, 107–13, with Hanford Falcons (8099).
+- Q13: Win, 59–32, with H3MS Mustangs (27059).
+- Q19: Loss, 46–86, with SFRC Suns (30395).
+- Q21: Win, 132–48, with Sage Robotics (36442).
+The team won three consecutive appearances in Q7, Q11, and Q13. Its final match, Q21, produced its highest alliance score across the two completed BIOBUZZ meets: 132 points with Sage Robotics. This is not an individual robot score or a claim of an event or regional record.
+Event: https://ftc-events.firstinspires.org/2026/USWAAGM2
+Matches: https://ftc-events.firstinspires.org/2026/USWAAGM2/qualifications
+
+UPCOMING EVENT DATES
+
+Curie League Tournament — Saturday, December 12, 2026
+The date supplied by the team is correct. Both FIRST Event Web and FIRST Washington list Southridge High School, 3520 Southridge Blvd, Kennewick, WA 99338. Team 30316 is listed among the event participants. The event has not begun as of this research snapshot, and the organizer's detailed daily schedule remains TBD.
+FIRST: https://ftc-events.firstinspires.org/2026/USWACULT
+FIRST Washington: https://firstwa.org/event/ftc-curie-lt-2026/
+
+Washington Championship — Saturday–Sunday, January 23–24, 2027
+The published dates are January 23–24, rather than January 26. Both event-specific official listings identify Amazon Meeting Center, 2031 7th Ave, Seattle, WA 98121. The detailed schedule remains TBD. The FIRST event page has not assigned teams yet, so the future Seasons page should describe this as a scheduled regional championship or a team goal until Evergreen's advancement is confirmed.
+FIRST: https://ftc-events.firstinspires.org/2026/USWACMP
+FIRST Washington: https://firstwa.org/event/ftc-state-championship-2027/
+
+FTC Wildcard Tournament — Saturday, January 16, 2027
+The regional calendar also lists a Wildcard Tournament at Tahoma High School, 23499 SE Tahoma Way, Maple Valley, WA 98038. This is useful schedule context; Evergreen's participation is not confirmed and should not be added as a team commitment.
+FIRST Washington: https://firstwa.org/event/ftc-wildcard-2027/
+
+WEBSITE COPY STARTING POINT
+
+“As of November 30, Evergreen Dynamics stands fourth in the Agnesi League after two BIOBUZZ meets. We earned four wins at each event and are preparing for the Curie League Tournament on December 12 in Kennewick. Our next chapter is still being written.”
+
+A compact season panel could feature:
+- Two completed league meets.
+- Fourth of 15 in Agnesi.
+- Eight wins across 12 matches played.
+- Curie League Tournament on December 12, 2026.
+
+If using the counted 8–2 league record instead, explicitly call it the official counted league record. Do not label it an 8–2 record across 12 matches. Do not show upcoming tournaments as completed or list a championship qualification before it is confirmed.
+
+COMPARISON WITH THE ROOKIE SEASON
+
+After the two DECODE meets, the official Agnesi league rank was eighth of 15; after the two BIOBUZZ meets it is fourth of 15. That is a useful comparison at the same stage of each season. The league fields and games differ, so it is not a direct measure of robot scoring improvement.
+DECODE league standings: https://ftc-events.firstinspires.org/2025/region/USWA/league/AG
+BIOBUZZ league standings: https://ftc-events.firstinspires.org/2026/region/USWA/league/AG
+
+TEAM INPUT STILL TO ADD
+
+- Meet photos and any match video links the team wants highlighted.
+- Which public robot version competed at each meet and what changed between events.
+- Student reflections on memorable wins, problems solved, and goals for Curie.
+- Curie results, awards, playoff role, and advancement once the event is complete.
+- Confirmed championship participation and results when available.
+
+SOURCE NOTES
+
+The search-cache version of the team page showed an obsolete no-events snapshot. Direct retrieval of the official team page and individual match pages verified the completed meets and upcoming Curie listing. Match-by-match details and source URLs are preserved in the companion JSON file.
+
+The general FIRST Washington competition overview uses a different championship venue label/address (Amazon Doppler, 2021 7th Ave). The two event-specific listings agree on Amazon Meeting Center at 2031 7th Ave, used here. Verify organizer arrival instructions once the detailed schedule is published.
+Overview: https://firstwa.org/ftc-competition-info/
+
+All scoring claims refer to two-team alliances. This research does not describe private team technology or infer individual robot contributions from alliance scores. Future events and awards should be updated after they occur.

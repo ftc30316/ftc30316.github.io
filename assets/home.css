@@ -1,0 +1,99 @@
+.hive-home .button { border-radius: 10px; }
+.hive-home .hive-hero::before { background-image: url("home/honeycomb.svg"); background-size: 156px 180px; opacity: .09; mask-image: linear-gradient(90deg,transparent,#000); }
+.hive-home .hive-hero .hero-inner { grid-template-columns: 1fr 1.1fr; gap: 60px; padding-block: 66px 54px; }
+.hive-introduction { min-width: 0; position: relative; z-index: 1; }
+.hive-introduction > .eyebrow { margin-bottom: 16px; font-size: .75rem; }
+.hive-introduction h1 { font-size: clamp(3rem,5.5vw,4.5rem); margin-top: 22px; }
+.season-sticker { display: inline-block; background: #f3c55418; border: 1px solid #f3c55460; color: var(--gold); padding: 6px 12px; border-radius: 100px; font: 600 .6875rem/1.5 ui-monospace,monospace; letter-spacing: .07em; text-transform: uppercase; margin: 0; }
+.hive-introduction .hero-copy { max-width: 470px; }
+.hive-motto { margin: 26px 0 0; font: .75rem/1.6 ui-monospace,monospace; color: #a5c0ae; }
+.hive-photo-scene { position: relative; min-width: 0; padding-block: 40px 42px; }
+.hive-home .hive-snapshot { position: relative; padding: 10px 10px 0; border-radius: 18px; background: #fcfff8; transform: rotate(-2deg); box-shadow: 10px 15px 0 #001c1750; }
+.hive-home .hive-snapshot img { border: 0; border-radius: 11px; }
+.hive-home .hive-snapshot figcaption { color: var(--ink); padding: 14px 6px 16px; margin: 0; font-size: .75rem; }
+.photo-sticker { position: absolute; z-index: 2; padding: 9px 15px; background: var(--gold); color: var(--pine); border: 2px solid var(--pine); border-radius: 10px; font-size: 1rem; font-weight: 800; line-height: 1.2; letter-spacing: -.025em; box-shadow: 3px 4px 0 #092e2333; }
+.hive-greeting { top: -24px; left: 20px; transform: rotate(-5deg); font-size: 1.25rem; padding: 11px 18px; }
+.curiosity-sticker { right: 5px; bottom: 17px; transform: rotate(5deg); background: #e1efdc; padding: 12px 16px; font-size: .875rem; text-align: center; }
+.hero-bee { position: absolute; width: 142px; top: -30px; right: -10px; z-index: 3; pointer-events: none; transform-origin: center; }
+.hero-bee img { width: 100%; height: auto; display: block; }
+.bee-ready .hero-bee { animation: hive-flight 7s ease-in-out infinite; }
+.bee-paused .hero-bee { animation-play-state: paused; }
+@keyframes hive-flight { 0%,100% { transform: translate(0,0) rotate(5deg); } 35% { transform: translate(-17px,-9px) rotate(-5deg); } 70% { transform: translate(-6px,7px) rotate(1deg); } }
+.flight-trail { position: absolute; color: #f3c55470; top: -16px; left: -30px; width: calc(100% + 40px); height: 100%; pointer-events: none; }
+.bee-motion { position: absolute; left: 6px; bottom: 0; min-height: 32px; border: 0; background: transparent; color: #c0d3c7; padding: 4px 0; font: .6875rem/1.5 ui-monospace,monospace; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.bee-motion[hidden] { display: none; }
+.bee-motion:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+.hive-home .identity { background: #05271c8c; }
+.hive-explore { padding-block: 48px 44px; }
+.hive-section-label .eyebrow { margin-bottom: 10px; }
+.hive-section-label h2 { font-size: clamp(1.625rem,3vw,2.25rem); margin-bottom: 28px; }
+.hive-cards { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 18px; }
+.hive-card { position: relative; padding: 24px; background: white; border: 1px solid #cad9c9; border-radius: 16px; box-shadow: 0 4px 0 #dce6d9; text-decoration: none; transition: transform .18s ease,box-shadow .18s ease; }
+.hive-card:nth-child(even) { background: #edf3e8; }
+.hive-card:hover { transform: translateY(-5px) rotate(-1deg); box-shadow: 0 9px 0 #dce6d9; }
+.hive-card-icon { display: grid; place-items: center; width: 54px; height: 60px; clip-path: polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%); background: #f9d978; color: var(--pine); margin-bottom: 20px; }
+.hive-card-icon svg { width: 32px; height: 32px; }
+.hive-card h3 { font-size: 1.25rem; line-height: 1.2; letter-spacing: -.03em; margin: 0 0 12px; }
+.hive-card p { margin: 0; color: var(--muted); font-size: .875rem; line-height: 1.6; }
+.hive-card-arrow { position: absolute; right: 20px; top: 22px; color: var(--green); font-size: 1.125rem; }
+.buzz-feature { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 40px; border: 1px solid #e4cb83; background: #fff1c6; border-radius: 18px; padding: 32px 38px; }
+.buzz-copy h2 { font-size: clamp(1.875rem,3vw,2.5rem); margin-bottom: 14px; }
+.buzz-copy .eyebrow { color: #6d5618; margin-bottom: 10px; }
+.buzz-copy > p:not(.eyebrow) { max-width: 660px; color: #586445; margin-bottom: 17px; }
+.buzz-copy .text-link { font-size: .9375rem; }
+.buzz-date { display: flex; flex-direction: column; justify-content: center; gap: 4px; text-align: center; width: 180px; min-height: 180px; padding: 28px 18px; background: var(--gold); color: var(--pine); clip-path: polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%); }
+.buzz-date span { font: 700 .6875rem/1.5 ui-monospace,monospace; }
+.buzz-date strong { font-size: 3.75rem; line-height: 1; letter-spacing: -.06em; }
+.buzz-date.buzz-season strong { font-size: 1.75rem; letter-spacing: -.04em; }
+.hive-home .story { padding-block: 62px; }
+.hive-home .approach { background: #edf2e7; }
+.hive-home .role h3::before { content: ""; display: inline-block; width: 14px; height: 16px; margin-right: 10px; background: #dfae2f; vertical-align: -2px; clip-path: polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%); }
+.home-robot-photo { position: relative; overflow: visible; transform: rotate(1deg); box-shadow: 5px 6px 0 #dce6d9; }
+.robot-sticker { top: -19px; right: 16px; transform: rotate(4deg); }
+.hive-home .community-card { position: relative; border-radius: 18px; }
+.community-sticker { left: 18px; top: 18px; transform: rotate(-4deg); font-size: .875rem; }
+.hive-home .community-card:nth-child(even) .community-sticker { transform: rotate(3deg); background: #e1efdc; }
+.hive-home .community-note { border-radius: 0 12px 12px 0; }
+.hive-home .sponsor-preview { border-radius: 0 18px 18px 0; }
+.hive-home .instagram,.hive-home .toolbox { border-radius: 18px; }
+@media(max-width:1000px) {
+  .hive-home .hive-hero .hero-inner { gap: 32px; }
+  .hive-card { padding: 22px; }
+  .hive-cards { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media(max-width:740px) {
+  .hive-home .hive-hero .hero-inner { grid-template-columns: minmax(0,1fr); padding-block: 38px 26px; gap: 32px; }
+  .hive-introduction h1 { font-size: clamp(2.75rem,10vw,4rem); margin-top: 20px; }
+  .hive-introduction > .eyebrow { font-size: .6875rem; }
+  .hive-motto { margin-top: 20px; font-size: .6875rem; }
+  .hive-photo-scene { padding-top: 38px; }
+  .hero-bee { width: 110px; top: -14px; right: -5px; }
+  .hive-greeting { font-size: 1.0625rem; left: 12px; top: -18px; padding: 9px 14px; }
+  .curiosity-sticker { font-size: .75rem; bottom: 20px; padding: 10px 12px; }
+  .hive-home .hive-snapshot figcaption { max-width: 220px; font-size: .6875rem; padding-bottom: 18px; }
+  .hive-explore { padding-block: 36px; }
+  .buzz-feature { gap: 20px; padding: 28px 24px; }
+  .buzz-date { width: 130px; min-height: 140px; padding-inline: 10px; }
+  .buzz-date strong { font-size: 3rem; }
+  .buzz-date span { font-size: .5625rem; }
+  .hive-home .story { padding-block: 42px; }
+  .hive-home .robot-preview { grid-template-columns: minmax(0,1fr); gap: 42px; }
+  .robot-sticker { font-size: .875rem; right: 10px; }
+  .community-sticker { top: 14px; left: 14px; font-size: .8125rem; }
+}
+@media(max-width:520px) {
+  .hive-cards { grid-template-columns: minmax(0,1fr); gap: 15px; }
+  .hive-card { display: grid; grid-template-columns: 48px minmax(0,1fr); align-items: start; gap: 18px; padding: 23px 34px 23px 20px; }
+  .hive-card-icon { width: 48px; height: 54px; margin: 0; }
+  .hive-card-icon svg { width: 28px; height: 28px; }
+  .hive-card h3 { font-size: 1.1875rem; margin-bottom: 8px; }
+  .hive-card-arrow { top: 23px; right: 13px; }
+  .buzz-feature { grid-template-columns: minmax(0,1fr); }
+  .buzz-date { width: 140px; min-height: 145px; justify-self: center; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .hive-home .hero-bee { animation: none; }
+  .hive-home .bee-motion { display: none; }
+  .hive-home .hive-card { transition: none; }
+  .hive-home .hive-card:hover { transform: none; }
+}

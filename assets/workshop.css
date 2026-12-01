@@ -10,6 +10,7 @@
 .workshop-index-intro .hero-copy { max-width: 700px; font-size: 1.125rem; }
 .workshop-stories { padding-block: 64px 40px; }
 .workshop-story-card { display: grid; grid-template-columns: 1fr 1fr; background: white; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.workshop-story-card + .workshop-story-card { margin-top: 28px; }
 .workshop-story-image { display: block; min-width: 0; }
 .workshop-story-image img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .workshop-story-copy { padding: 36px; }

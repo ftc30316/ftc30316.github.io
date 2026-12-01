@@ -1,0 +1,72 @@
+[
+  {
+    "variants": {
+      "640": {
+        "height": 480,
+        "width": 640
+      },
+      "1600": {
+        "height": 960,
+        "width": 1280
+      }
+    },
+    "source": "User-provided Photo 1.jpg",
+    "name": "full-width-roller"
+  },
+  {
+    "variants": {
+      "640": {
+        "height": 640,
+        "width": 480
+      },
+      "1600": {
+        "height": 1600,
+        "width": 1200
+      }
+    },
+    "source": "User-provided Photo 2.jpg",
+    "name": "ramp-prototype"
+  },
+  {
+    "variants": {
+      "640": {
+        "height": 480,
+        "width": 640
+      },
+      "1600": {
+        "height": 960,
+        "width": 1280
+      }
+    },
+    "source": "User-provided Photo 3.jpg",
+    "name": "two-pollen-jam"
+  },
+  {
+    "variants": {
+      "640": {
+        "height": 640,
+        "width": 480
+      },
+      "1600": {
+        "height": 1600,
+        "width": 1200
+      }
+    },
+    "source": "User-provided Photo 4.jpg",
+    "name": "students-testing-intake"
+  },
+  {
+    "variants": {
+      "640": {
+        "height": 480,
+        "width": 640
+      },
+      "1600": {
+        "height": 960,
+        "width": 1280
+      }
+    },
+    "source": "User-provided Photo 5.jpg",
+    "name": "original-tubing-intake"
+  }
+]

@@ -1,0 +1,81 @@
+{
+  "reviewed": "2026-11-30",
+  "identity": "User confirms FLL 46665 under both names is the origin of Evergreen Dynamics. Do not imply every historical member moved to FTC.",
+  "sources": {
+    "early": {
+      "title": "Richland School District: Early regional awards",
+      "url": "https://orchard.rsd.edu/news-announcements/news-details/~board/district-news/post/elementary-students-earn-top-awards-at-robotics-competition"
+    },
+    "senate": {
+      "title": "Washington Senate Resolution 8631",
+      "url": "https://lawfilesext.leg.wa.gov/biennium/2023-24/Pdf/Bills/Senate%20Resolutions/8631-Intelligent%20Mademoiselles.pdf"
+    },
+    "adoption": {
+      "title": "Washington Legislature: Adoption record",
+      "url": "https://app.leg.wa.gov/billsummary?BillNumber=8631&Initiative=False&Year=2023"
+    },
+    "world2023": {
+      "title": "Coaches’ February 2023 World Festival announcement",
+      "url": "https://www.gofundme.com/f/fuel-the-mademoiselles-robotics-journey"
+    },
+    "champs2024": {
+      "title": "FIRST Washington: 2024 advancement announcement",
+      "url": "https://firstwa.org/2024/02/06/fll-blog-volume-18/"
+    },
+    "badger": {
+      "title": "Washington Trails Association: Badger Mountain project",
+      "url": "https://www.wta.org/news/signpost/young-hikers-build-interactive-art-exhibit-to-educate-about-trails"
+    },
+    "results2024": {
+      "title": "FIRST Washington: 2024 World Festival results",
+      "url": "https://firstwa.org/2024/05/21/fll-blog-volume-21/"
+    },
+    "world2025": {
+      "title": "FIRST: Official 2025 World Festival awards",
+      "url": "https://www.firstinspires.org/community-blog/teams-from-around-the-world-made-a-splash-at-firstchamp"
+    },
+    "epic": {
+      "title": "PNNL: Marine research and the 2025 season",
+      "url": "https://www.pnnl.gov/publications/researchers-help-students-design-marine-solutions-robotics-competitions"
+    },
+    "archive": {
+      "title": "Intelligent Mavericks team archive",
+      "url": "https://46665robotics.weebly.com/"
+    },
+    "gallery": {
+      "title": "Intelligent Mavericks: WorldFest 2024 gallery",
+      "url": "https://46665robotics.weebly.com/worldfest-2024.html"
+    }
+  },
+  "verified_milestones": [
+    "2021-12-14 RSD report: top three in Royal City regional against 16 other teams; Core Values and Global Innovation awards (district wording); state qualification. Oil-spill detection and pipeline cybersecurity project.",
+    "2022–23 SUPERPOWERED: solar farm visit at Benton REA; team measured dirty panels producing 12 percent less in its experiment; Roof Rover solar-panel cleaning LEGO robot. Senate resolution records first place against 28 other teams in December, not expressly a state title.",
+    "2023-03-27: Senate Resolution 8631 adopted, recognizing Intelligent Mademoiselles.",
+    "2023-02-10 coaches announcement: World Festival qualification for Houston April 19–22. Qualification source, not final results.",
+    "2024-02-06 FIRSTWA: 46665 Intelligent Mavericks Eastern Washington Champion’s Award winner, advancing to Houston.",
+    "2024-04-12 WTA: Badger Mountain interactive art/light/sound project, Friends of Badger Mountain connections, REI and CBC outreach to more than 200 people.",
+    "2024-05-21 FIRSTWA: World Festival robot-game 56th of 152, high score 460. Separate from judged awards.",
+    "2025-04-25 FIRST: Intelligent Mavericks one of five Champion’s Award finalists; SESI HEROES separate winner; 160 Challenge teams.",
+    "2025-05-28 PNNL: EPIC UV-C biofouling experiment near Sequim; EPIC Twist revision; Eastern WA first Robot Performance and Champion’s Award; World Festival April16–19; final robot match 535.",
+    "Team archive: replacement motor from Spain’s FSIngenium at 2025 World Festival. Treat as team account."
+  ],
+  "open_questions": [
+    "Exact founding date not found; earliest located public record December2021.",
+    "2023 state award name and World Festival final results need confirmation.",
+    "2025 final robot-game rank not established;535 is a match score."
+  ],
+  "editorial_decisions": [
+    "Use official Champion’s Award Finalist wording; five finalists plus a winner does not establish a top-five world ranking, despite phrasing in PNNL and team coverage.",
+    "No claim of three consecutive World Festival appearances;2023 source establishes qualification.",
+    "Do not repeat unrestricted efficiency claims from12-percent team experiment.",
+    "Keep FLL46665 honors separate from FTC30316.",
+    "Photos credited to team archive or NickCramer; see assets/history/sources.json.",
+    "Do not include private current FTC technology."
+  ],
+  "team_confirmed_seasons": {
+    "2021–22": "Intelligent Mademoiselles",
+    "2022–23": "Intelligent Mademoiselles",
+    "2023–24": "Intelligent Mavericks",
+    "2024–25": "Intelligent Mavericks"
+  }
+}

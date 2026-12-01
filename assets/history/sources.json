@@ -1,0 +1,98 @@
+[
+  {
+    "name": "mavericks-team",
+    "source_url": "https://46665robotics.weebly.com/uploads/1/4/4/7/144779904/mavericks-team-box_orig.jpg",
+    "source_file": "mavericks-team-source.jpg",
+    "credit": "Intelligent Mavericks team archive",
+    "variants": {
+      "640": {
+        "height": 480,
+        "width": 640
+      },
+      "1600": {
+        "height": 800,
+        "width": 1067
+      }
+    }
+  },
+  {
+    "name": "worldfest-2024-pit",
+    "source_url": "https://46665robotics.weebly.com/uploads/1/4/4/7/144779904/img-3596.jpg",
+    "source_file": "worldfest-2024-pit-source.jpg",
+    "credit": "Intelligent Mavericks team archive",
+    "variants": {
+      "640": {
+        "height": 640,
+        "width": 480
+      },
+      "1600": {
+        "height": 800,
+        "width": 600
+      }
+    }
+  },
+  {
+    "name": "worldfest-2024-judging",
+    "source_url": "https://46665robotics.weebly.com/uploads/1/4/4/7/144779904/img-3766.jpg",
+    "source_file": "worldfest-2024-judging-source.jpg",
+    "credit": "Intelligent Mavericks team archive",
+    "variants": {
+      "640": {
+        "height": 480,
+        "width": 640
+      },
+      "1600": {
+        "height": 600,
+        "width": 800
+      }
+    }
+  },
+  {
+    "name": "epic-deployment",
+    "source_url": "https://www.pnnl.gov/sites/default/files/styles/hero_1600x1200/public/media/image/EED_3496_WEB_LegoLeagueHero_1600x1200%20Webpage.jpg?h=08b866d1&itok=QSUo4Vlz",
+    "source_file": "epic-deployment-source.jpg",
+    "credit": "Nick Cramer / Intelligent Mavericks",
+    "variants": {
+      "640": {
+        "height": 480,
+        "width": 640
+      },
+      "1600": {
+        "height": 1200,
+        "width": 1600
+      }
+    }
+  },
+  {
+    "name": "mavericks-presentation",
+    "source_url": "https://www.pnnl.gov/sites/default/files/media/image/Intelligent%20Mavericks%20presenting%20robot%20and%20research.png",
+    "source_file": "mavericks-presentation-source.png",
+    "credit": "Nick Cramer / Intelligent Mavericks",
+    "variants": {
+      "640": {
+        "height": 435,
+        "width": 640
+      },
+      "1600": {
+        "height": 1087,
+        "width": 1600
+      }
+    }
+  },
+  {
+    "name": "badger-outreach",
+    "source_url": "https://www.wta.org/news/signpost/mavericks1-2.jpg/@@images/3970fb5e-380b-45eb-b941-77f427d38d04.jpeg",
+    "source_file": "badger-outreach-source.jpg",
+    "credit": "Nick Cramer / Intelligent Mavericks",
+    "variants": {
+      "640": {
+        "height": 480,
+        "width": 640
+      },
+      "1600": {
+        "height": 576,
+        "width": 768
+      }
+    }
+  }
+]

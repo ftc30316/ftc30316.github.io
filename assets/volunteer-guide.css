@@ -1,0 +1,97 @@
+.volunteer-hero .hero-inner { grid-template-columns: 1fr 1fr; gap: 50px; }
+.volunteer-hero h1 { font-size: clamp(2.75rem,4.5vw,4rem); }
+.volunteer-back { display: inline-block; color: #c0d3c7; font-size: .8125rem; text-underline-offset: 4px; margin-bottom: 26px; }
+.volunteer-hero .eyebrow { font-size: .6875rem; }
+.volunteer-hero .hero-copy { max-width: 520px; }
+.volunteer-welcome { display: grid; grid-template-columns: .8fr 1.2fr; gap: 60px; padding-block: 56px; }
+.volunteer-welcome > div:last-child { color: var(--muted); }
+.volunteer-welcome p:last-child { margin-bottom: 0; }
+.volunteer-welcome strong { color: var(--ink); }
+.volunteer-guide-page a:not(.button):not(.secondary):not(.brand) { text-underline-offset: 4px; }
+.volunteer-roles-band { background: #eaf0e8; border-block: 1px solid var(--line); }
+.volunteer-roles { padding-block: 52px; }
+.role-options { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px; padding: 0; margin: 0; border: 0; }
+.volunteer-role { background: white; border: 1px solid #c3d4c5; border-radius: 10px; padding: 26px; display: flex; flex-direction: column; }
+.volunteer-role:has(input:checked) { border-color: var(--green); box-shadow: inset 0 3px 0 var(--green); }
+.volunteer-role > .eyebrow { font-size: .625rem; margin-bottom: 16px; }
+.role-choice { display: flex; align-items: center; gap: 10px; margin-bottom: 18px; }
+.role-choice input { width: 20px; height: 20px; accent-color: var(--green); margin: 0; flex-shrink: 0; }
+.role-choice label { cursor: pointer; font-size: 1.5rem; font-weight: 750; line-height: 1.2; letter-spacing: -.035em; }
+.volunteer-role p:not(.eyebrow) { font-size: .9375rem; color: var(--muted); }
+.volunteer-role .role-requirements { font-size: .8125rem; border-top: 1px solid var(--line); padding-top: 16px; margin-top: auto; }
+.volunteer-role > a { color: var(--green); font-size: .875rem; font-weight: 650; }
+.role-guidance { margin: 22px 0 0; color: var(--muted); font-size: .875rem; max-width: 950px; }
+.registration-guide { display: grid; grid-template-columns: minmax(0,1fr) 290px; gap: 58px; align-items: start; padding-block: 60px; }
+.guide-intro { color: var(--muted); max-width: 650px; }
+.registration-steps { list-style: none; padding: 0; margin: 32px 0 0; }
+.guide-step { padding: 28px 0; border-top: 1px solid var(--line); scroll-margin-top: 24px; }
+.step-heading { display: flex; align-items: start; gap: 15px; margin-bottom: 18px; }
+.step-number { display: grid; place-items: center; width: 38px; height: 38px; flex-shrink: 0; border-radius: 8px; background: var(--pine); color: var(--gold); font: 700 .875rem/1.5 ui-monospace,monospace; }
+.step-heading h3 { margin: 3px 0 0; font-size: 1.5rem; line-height: 1.25; letter-spacing: -.035em; }
+.step-content { padding-left: 53px; color: var(--muted); font-size: .9375rem; }
+.step-content strong { color: var(--ink); font-weight: 650; }
+.step-content p:last-child { margin-bottom: 0; }
+.step-links { display: flex; flex-wrap: wrap; gap: 12px 22px; font-size: .875rem; margin-top: 20px; color: var(--green); }
+.apply-actions { padding-left: 20px; }
+.apply-actions li { padding-left: 4px; margin-bottom: 13px; }
+.step-note { background: #fff1c6; border-left: 3px solid #bc8613; padding: 14px 18px; color: #574d2c; font-size: .875rem; }
+.step-check { display: flex; align-items: center; gap: 10px; margin-top: 22px; }
+.step-check input { width: 22px; height: 22px; flex-shrink: 0; accent-color: var(--green); margin: 0; }
+.step-check label { cursor: pointer; padding-block: 9px; font-size: .875rem; color: var(--ink); }
+.guide-step.is-done .step-number { background: #dce9dc; color: var(--green); }
+.role-prep { padding: 18px 20px; border-left: 3px solid var(--green); background: #edf3e8; margin: 22px 0; }
+.role-prep h4 { margin: 0 0 8px; font-size: 1rem; letter-spacing: -.025em; color: var(--ink); }
+.role-prep p { margin: 0; font-size: .875rem; }
+.guide-sidebar { position: sticky; top: 24px; }
+.guide-progress { background: white; border: 1px solid var(--line); border-radius: 10px; padding: 25px; }
+.guide-progress > .eyebrow { font-size: .6875rem; }
+.guide-progress h3 { margin: 0 0 22px; font-size: 1.5rem; line-height: 1.2; letter-spacing: -.035em; }
+.guide-progress progress { width: 100%; height: 10px; accent-color: var(--green); display: block; border: 0; border-radius: 100px; overflow: hidden; background: #e1e9df; }
+.guide-progress progress::-webkit-progress-bar { background: #e1e9df; }
+.guide-progress progress::-webkit-progress-value { background: var(--green); border-radius: 100px; }
+.guide-progress progress::-moz-progress-bar { background: var(--green); }
+#progress-status { font-weight: 700; font-size: .875rem; margin: 14px 0; color: var(--green); }
+#storage-note { color: var(--muted); font-size: .75rem; line-height: 1.7; }
+.guide-steps-nav { display: flex; flex-direction: column; align-items: stretch; gap: 0; margin-top: 20px; }
+.guide-steps-nav a { display: flex; align-items: baseline; gap: 12px; border-top: 1px solid var(--line); padding-block: 12px; text-decoration: none; font-size: .8125rem; line-height: 1.5; }
+.guide-steps-nav a span { color: var(--green); font: .6875rem/1.5 ui-monospace,monospace; }
+.reset-progress { margin-top: 18px; background: transparent; border: 1px solid var(--line); padding: 9px 12px; min-height: 42px; border-radius: 6px; font: .8125rem/1.5 "Segoe UI",system-ui,sans-serif; color: var(--muted); cursor: pointer; }
+#completion-note { margin-top: 18px; margin-bottom: 0; font-size: .8125rem; color: var(--green); border-top: 1px solid var(--line); padding-top: 16px; }
+.volunteer-help { padding-bottom: 56px; }
+.volunteer-help h2 { max-width: 740px; }
+.volunteer-help details { padding-block: 18px; border-bottom: 1px solid var(--line); }
+.volunteer-help summary { cursor: pointer; font-size: 1.0625rem; font-weight: 650; padding-block: 4px; }
+.volunteer-help details p { max-width: 830px; color: var(--muted); margin: 18px 0 0; }
+.coworker-invite { display: grid; grid-template-columns: .8fr 1.2fr; gap: 48px; padding: 34px; border-radius: 10px; background: var(--pine); color: white; }
+.coworker-invite .eyebrow { color: var(--gold); }
+.coworker-invite p:not(.eyebrow) { color: #c0d3c7; }
+#invite-text { padding: 20px; border: 1px solid #ffffff30; border-radius: 8px; font-size: .9375rem; overflow-wrap: anywhere; user-select: text; }
+#copy-invite { cursor: pointer; font-family: inherit; }
+#copy-status { font-size: .8125rem; margin: 12px 0 0; }
+.volunteer-sources { padding-block: 52px; }
+.volunteer-sources h2 { font-size: 1.75rem; }
+.volunteer-sources ul { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 30px; list-style: none; margin: 0 0 26px; padding: 0; }
+.volunteer-sources li { font-size: .875rem; }
+.volunteer-sources > p { color: var(--muted); font-size: .8125rem; max-width: 850px; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; border: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.volunteer-guide-page [hidden] { display: none !important; }
+.volunteer-guide-page input:focus-visible,.volunteer-guide-page button:focus-visible,.volunteer-guide-page summary:focus-visible { outline: 3px solid #bc8613; outline-offset: 4px; }
+@media(max-width:1000px) { .registration-guide { grid-template-columns: minmax(0,1fr) 260px; gap: 30px; } .volunteer-role { padding: 22px; } .role-choice label { font-size: 1.25rem; } }
+@media(max-width:740px) {
+  .volunteer-hero .hero-inner,.volunteer-welcome,.registration-guide,.coworker-invite { grid-template-columns: minmax(0,1fr); gap: 26px; }
+  .volunteer-hero h1 { font-size: clamp(2.5rem,10vw,3.5rem); }
+  .volunteer-hero .hero-inner { padding-block: 34px; }
+  .volunteer-welcome,.volunteer-roles,.registration-guide { padding-block: 38px; }
+  .role-options { grid-template-columns: minmax(0,1fr); }
+  .role-choice label { font-size: 1.5rem; }
+  .guide-sidebar { position: static; grid-row: 1; }
+  .guide-steps-nav { display: none; }
+  .guide-progress { padding: 23px; }
+  .guide-progress h3 { font-size: 1.375rem; margin-bottom: 18px; }
+  .step-content { padding-left: 0; }
+  .step-heading h3 { font-size: 1.375rem; }
+  .volunteer-help { padding-bottom: 38px; }
+  .coworker-invite { padding: 28px 24px; }
+  .volunteer-sources { padding-block: 38px; }
+  .volunteer-sources ul { grid-template-columns: minmax(0,1fr); }
+}

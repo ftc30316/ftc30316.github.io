@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#092e23">
-  <meta name="description" content="Find the Evergreen Dynamics team dashboard, packing list, interview practice questions, and Agnesi Hub.">
+  <meta name="description" content="Find the Evergreen Dynamics team dashboard, packing list, interview practice questions, event volunteer registration guide, and Agnesi Hub.">
   <title>Team Toolbox | Evergreen Dynamics</title>
   <link rel="icon" href="assets/evergreen-favicon.png?v=20261129-transparent" type="image/png" sizes="64x64">
   <style>
@@ -97,16 +97,17 @@
   <dialog class="site-menu" id="site-menu" aria-labelledby="site-menu-title"><div class="menu-content"><div class="menu-heading"><p>Evergreen Dynamics · FTC 30316</p><button class="menu-close" type="button" autofocus><span>Close</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div><h2 id="site-menu-title">Explore our team.</h2><nav class="menu-pages" aria-label="All main pages"><a href="index.html">Home</a><a href="about.html">Our team</a><a href="robot.html">Our robot</a><a href="seasons.html">Seasons</a><a href="community.html">Community</a><a href="sponsors.html">Sponsors</a><a href="tools.html" aria-current="page">Team toolbox</a></nav><a class="menu-instagram" href="https://www.instagram.com/evergreendynamics/">Instagram · @evergreendynamics</a></div></dialog>
   <section class="hero" aria-labelledby="hero-title">
     <div class="wrap hero-inner">
-      <div><p class="eyebrow">Evergreen Dynamics / Team resources</p><h1 id="hero-title">Big ideas.<br><span>Tools to build them.</span></h1><p class="hero-copy">Track team progress, pack for competition, and practice for judging interviews.</p><a class="hero-action" href="#tools">Explore the toolbox</a></div>
+      <div><p class="eyebrow">Evergreen Dynamics / Team resources</p><h1 id="hero-title">Big ideas.<br><span>Tools to build them.</span></h1><p class="hero-copy">Prepare for competition, track our progress, and help local robotics events happen.</p><a class="hero-action" href="#tools">Explore the toolbox</a></div>
       <div class="hero-art"><img src="evergreen-dynamics-logo.png?v=20261129-transparent" alt="Evergreen Dynamics emblem featuring evergreen trees, a robotic arm, and the sun" width="310" height="310"></div>
     </div>
     <div class="wrap hero-caption"><span>DESIGN. BUILD. LEARN. REPEAT.</span><span>FIRST Tech Challenge · Est. 2025</span></div>
   </section>
   <main class="wrap" id="tools">
     <div class="section-top"><h2>Team tools</h2><label class="search" id="search-control" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="search" type="search" placeholder="Search tools…" aria-label="Search tools" autocomplete="off"></label></div>
-    <div class="filters" id="filters" role="group" aria-label="Filter tools by category" hidden><button type="button" data-filter="all" aria-pressed="true">All tools</button><button type="button" data-filter="competition" aria-pressed="false">Competition</button><button type="button" data-filter="team" aria-pressed="false">Team operations</button></div>
-    <div class="results"><span id="result-count" role="status" aria-live="polite" aria-atomic="true">3 tools</span></div>
+    <div class="filters" id="filters" role="group" aria-label="Filter tools by category" hidden><button type="button" data-filter="all" aria-pressed="true">All tools</button><button type="button" data-filter="competition" aria-pressed="false">Competition</button><button type="button" data-filter="team" aria-pressed="false">Team operations</button><button type="button" data-filter="community" aria-pressed="false">Community</button></div>
+    <div class="results"><span id="result-count" role="status" aria-live="polite" aria-atomic="true">4 tools</span></div>
     <div class="grid" id="tool-grid">
+      <a class="tool" data-category="community" href="event-volunteer-guide.html"><div class="tool-top"><span class="tool-icon" data-icon="volunteer" aria-hidden="true"></span><span class="category">Community</span></div><h3>Event Volunteer Guide</h3><p>Help local kids discover STEM. Follow the signup steps to become a judge, referee, or robot inspector at a FIRST event.</p><span class="open">Start volunteering</span></a>
       <a class="tool" data-category="team" href="evergreen-dashboard.html"><div class="tool-top"><span class="tool-icon" data-icon="dashboard" aria-hidden="true"></span><span class="category">Team operations</span></div><h3>Team Dashboard</h3><p>See practice progress, competition milestones, team roles, and season goals.</p><span class="open">Open dashboard</span></a>
       <a class="tool" data-category="competition" href="evergreen-dynamics-packing.html"><div class="tool-top"><span class="tool-icon" data-icon="check" aria-hidden="true"></span><span class="category">Competition</span></div><h3>Competition Packing List</h3><p>Check off the robot, batteries, tools, and essentials before the team heads out.</p><span class="open">Open checklist</span></a>
       <a class="tool" data-category="competition" href="interview-practice-questions.html"><div class="tool-top"><span class="tool-icon" data-icon="chat" aria-hidden="true"></span><span class="category">Competition</span></div><h3>Interview Practice Questions</h3><p>Practice interview questions and get ready to tell the story behind our robot and team.</p><span class="open">Open practice guide</span></a>
@@ -121,6 +122,7 @@
   <footer><div class="wrap footer-inner"><span><strong>EVERGREEN DYNAMICS</strong> · FTC #30316</span><span>Rooted in teamwork. Driven by curiosity.</span><a href="#top">Back to top</a></div></footer>
   <script>
     const icons = {
+      volunteer: '<circle cx="12" cy="7" r="3"/><path d="M6 21v-3a6 6 0 0 1 12 0v3M3 10v5m18-5v5"/>',
       dashboard: '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>',
       check: '<rect x="4" y="4" width="16" height="17" rx="2"/><path d="M9 4V2h6v2M8 12l3 3 5-6"/>',
       chat: '<path d="M21 14a3 3 0 0 1-3 3H9l-6 4V6a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v8ZM7 8h10M7 12h7"/>'

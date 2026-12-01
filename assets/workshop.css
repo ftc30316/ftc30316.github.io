@@ -1,5 +1,28 @@
 .workshop-hero .hero-inner { grid-template-columns: 1fr 1fr; gap: 48px; }
 .workshop-hero h1 { font-size: clamp(2.8rem, 4.8vw, 4.25rem); }
+.workshop-breadcrumb { position: relative; display: flex; flex-wrap: wrap; gap: 9px; padding-top: 24px; font-size: .875rem; color: #c0d3c7; }
+.workshop-breadcrumb a { text-decoration: underline; text-underline-offset: 4px; }
+.workshop-breadcrumb a:hover { color: var(--gold); }
+.workshop-breadcrumb [aria-current] { color: white; }
+.all-workshop-articles { margin-bottom: 28px; }
+.workshop-browse-link { margin: 14px 0 0; }
+.workshop-index-intro { position: relative; padding-block: 64px; }
+.workshop-index-intro .hero-copy { max-width: 700px; font-size: 1.125rem; }
+.workshop-stories { padding-block: 64px 40px; }
+.workshop-story-card { display: grid; grid-template-columns: 1fr 1fr; background: white; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.workshop-story-image { display: block; min-width: 0; }
+.workshop-story-image img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.workshop-story-copy { padding: 36px; }
+.workshop-story-copy h3 { font-size: clamp(1.8rem,3vw,2.5rem); line-height: 1.15; letter-spacing: -.04em; margin: 0 0 20px; }
+.workshop-story-copy h3 a { text-decoration: none; }
+.workshop-story-copy h3 a:hover { text-decoration: underline; text-underline-offset: 5px; }
+.workshop-story-copy p:not(.eyebrow) { color: var(--muted); }
+.workshop-story-copy .story-learning { padding-top: 18px; border-top: 1px solid var(--line); }
+.workshop-story-copy .button { background: var(--pine); color: white; border-color: var(--pine); }
+.workshop-story-copy .button:hover { background: var(--green); }
+.workshop-section-note { margin-bottom: 56px; padding: 32px; border-left: 3px solid #bc8613; background: #eaf0e8; }
+.workshop-section-note h2 { font-size: 1.8rem; }
+.workshop-section-note p:not(.eyebrow) { max-width: 850px; color: var(--muted); }
 .article-credit { margin: 24px 0 0; color: #c0d3c7; font-size: .9375rem; }
 .article-credit strong { color: white; }
 .workshop-photo { margin: 28px 0; border: 1px solid var(--line); background: white; border-radius: 10px; overflow: hidden; }
@@ -47,6 +70,14 @@
 .workshop-preview img { display: block; width: 100%; height: auto; border-radius: 8px; }
 @media(max-width: 950px) { .workshop-layout { grid-template-columns: 190px minmax(0,1fr); gap: 36px; } }
 @media(max-width: 740px) {
+  .workshop-index-intro { padding-block: 40px; }
+  .workshop-stories { padding-block: 36px 28px; }
+  .workshop-stories .section-intro { display: block; }
+  .workshop-stories .section-intro > p { margin-top: 18px; }
+  .workshop-story-card { grid-template-columns: 1fr; }
+  .workshop-story-image img { height: auto; }
+  .workshop-story-copy { padding: 24px; }
+  .workshop-section-note { padding: 24px; margin-bottom: 36px; }
   .workshop-hero .hero-inner { grid-template-columns: 1fr; gap: 30px; }
   .workshop-layout { grid-template-columns: 1fr; gap: 28px; padding-block: 36px; }
   .article-sidebar { position: static; padding-bottom: 20px; border-bottom: 1px solid var(--line); }

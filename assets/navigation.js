@@ -37,7 +37,7 @@
     opener.setAttribute('aria-expanded', 'false');
     if (opener.getClientRects().length) opener.focus();
   });
-  window.matchMedia('(max-width: 1000px)').addEventListener('change', event => {
+  window.matchMedia('(max-width: 1120px)').addEventListener('change', event => {
     if (!event.matches && menu.open) menu.close();
   });
 })();

@@ -1,0 +1,31 @@
+{
+  "checked": "2026-12-01",
+  "program": "FLL Challenge / Founders Edition; not Explore or Future Edition",
+  "official": {
+    "season": "https://www.firstinspires.org/resources/library/fll/season-materials",
+    "volunteers": "https://www.firstinspires.org/resources/library/first-lego-league-volunteer-resources",
+    "flowchart": "https://firstinspires.blob.core.windows.net/fll/challenge/2026-27/fll-challenge-bioglow-judging-session-flowchart.pdf",
+    "questions": "https://firstinspires.blob.core.windows.net/fll/challenge/2026-27/fll-challenge-bioglow-judging-session-script-questions.pdf",
+    "rubrics": "https://firstinspires.blob.core.windows.net/fll/challenge/2026-27/fll-challenge-bioglow-rubrics-color.pdf"
+  },
+  "flow_minutes": [
+    2,
+    5,
+    5,
+    5,
+    5,
+    8
+  ],
+  "judges_after_departure_minutes": 10,
+  "notes": [
+    "Core Values observed throughout, no separate Core Values block.",
+    "Final share/feedback up to8minutes; totalteamroomtime30minutes.",
+    "Robot design emphasizes explanation of process; officialscript does not require a full robot game demonstration.",
+    "Question bank combines user-supplied historical team46665 WorldFestival notes and12Evergreen-authored practice prompts; none labeled official.",
+    "Judge comments and student questions kept apart from judge-question list.",
+    "Context-specific historical prompts excluded from default random practice.",
+    "Two user-provided presentation videos not indexed by web search; label generically without inferred season/title.",
+    "Requests prepare a coach email; no backend, no automatic sending or booking."
+  ],
+  "contact": "ftc30316@gmail.com (public team contact shown in user-provided Agnesi Hub flyer)"
+}

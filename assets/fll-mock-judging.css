@@ -39,6 +39,9 @@
 .icon-button { width: 46px; padding: 10px; display: inline-flex; align-items: center; justify-content: center; }
 .icon-button svg { width: 24px; height: 24px; }
 .picker-note { font-size: .9375rem; color: var(--muted); }
+.question-pagination { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 16px; margin-block: 28px; font-size: 1rem; }
+#page-status { color: var(--muted); }
+#question-list { scroll-margin-top: 24px; }
 .fll-support summary { min-height: 46px; padding-block: 12px; font-size: 1rem; font-weight: 700; cursor: pointer; }
 .fll-support details li { margin-block: 12px; }
 .judging-flow { list-style: none; padding: 0; margin: 28px 0 20px; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px; }
@@ -98,7 +101,7 @@
 }
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior: auto; } }
 @media print {
- .site-header,.site-menu,footer,.skip,main > :not(#practice),.quick-filters,.bank-actions,.practice-pick,.picker-note { display: none !important; }
+ .site-header,.site-menu,footer,.skip,main > :not(#practice),.quick-filters,.bank-actions,.practice-pick,.picker-note,.question-pagination { display: none !important; }
  body,#practice { background: white; color: black; }
  .wrap { width: 100%; }
  .fll-section { padding: 0; }

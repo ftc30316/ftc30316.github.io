@@ -1,428 +1,523 @@
 [
   {
+    "id": "official-1",
+    "category": "project",
+    "source": "official",
+    "text": "Which problem did you choose, and how does it fit the season?",
+    "page": 2,
+    "source_url": "https://firstinspires.blob.core.windows.net/fll/challenge/2026-27/fll-challenge-bioglow-judging-session-script-questions.pdf#page=2",
+    "contextual": false
+  },
+  {
+    "id": "official-2",
+    "category": "project",
+    "source": "official",
+    "text": "Which research sources helped your team most?",
+    "page": 2,
+    "source_url": "https://firstinspires.blob.core.windows.net/fll/challenge/2026-27/fll-challenge-bioglow-judging-session-script-questions.pdf#page=2",
+    "contextual": false
+  },
+  {
+    "id": "official-3",
+    "category": "project",
+    "source": "official",
+    "text": "How did you plan the project and involve everyone?",
+    "page": 2,
+    "source_url": "https://firstinspires.blob.core.windows.net/fll/challenge/2026-27/fll-challenge-bioglow-judging-session-script-questions.pdf#page=2",
+    "contextual": false
+  },
+  {
+    "id": "official-4",
+    "category": "project",
+    "source": "official",
+    "text": "What makes your idea different? Explain your prototype.",
+    "page": 2,
+    "source_url": "https://firstinspires.blob.core.windows.net/fll/challenge/2026-27/fll-challenge-bioglow-judging-session-script-questions.pdf#page=2",
+    "contextual": false
+  },
+  {
+    "id": "official-5",
+    "category": "project",
+    "source": "official",
+    "text": "Whose feedback changed your solution, and how did it improve?",
+    "page": 2,
+    "source_url": "https://firstinspires.blob.core.windows.net/fll/challenge/2026-27/fll-challenge-bioglow-judging-session-script-questions.pdf#page=2",
+    "contextual": false
+  },
+  {
+    "id": "official-6",
+    "category": "robot",
+    "source": "official",
+    "text": "What guided your mission choices and research?",
+    "page": 3,
+    "source_url": "https://firstinspires.blob.core.windows.net/fll/challenge/2026-27/fll-challenge-bioglow-judging-session-script-questions.pdf#page=3",
+    "contextual": false
+  },
+  {
+    "id": "official-7",
+    "category": "robot",
+    "source": "official",
+    "text": "How did everyone contribute and learn building and coding?",
+    "page": 3,
+    "source_url": "https://firstinspires.blob.core.windows.net/fll/challenge/2026-27/fll-challenge-bioglow-judging-session-script-questions.pdf#page=3",
+    "contextual": false
+  },
+  {
+    "id": "official-8",
+    "category": "robot",
+    "source": "official",
+    "text": "Explain your attachments, sensors, and programming decisions.",
+    "page": 3,
+    "source_url": "https://firstinspires.blob.core.windows.net/fll/challenge/2026-27/fll-challenge-bioglow-judging-session-script-questions.pdf#page=3",
+    "contextual": false
+  },
+  {
+    "id": "official-9",
+    "category": "robot",
+    "source": "official",
+    "text": "What changed after repeated tests of your robot?",
+    "page": 3,
+    "source_url": "https://firstinspires.blob.core.windows.net/fll/challenge/2026-27/fll-challenge-bioglow-judging-session-script-questions.pdf#page=3",
+    "contextual": false
+  },
+  {
+    "id": "official-10",
+    "category": "core",
+    "source": "official",
+    "text": "What was hardest, and how did your team respond?",
+    "page": 4,
+    "source_url": "https://firstinspires.blob.core.windows.net/fll/challenge/2026-27/fll-challenge-bioglow-judging-session-script-questions.pdf#page=4",
+    "contextual": false
+  },
+  {
+    "id": "official-11",
+    "category": "core",
+    "source": "official",
+    "text": "What support did your coach provide?",
+    "page": 4,
+    "source_url": "https://firstinspires.blob.core.windows.net/fll/challenge/2026-27/fll-challenge-bioglow-judging-session-script-questions.pdf#page=4",
+    "contextual": false
+  },
+  {
+    "id": "official-12",
+    "category": "core",
+    "source": "official",
+    "text": "How did your team work through disagreements?",
+    "page": 4,
+    "source_url": "https://firstinspires.blob.core.windows.net/fll/challenge/2026-27/fll-challenge-bioglow-judging-session-script-questions.pdf#page=4",
+    "contextual": false
+  },
+  {
     "id": "world-1",
-    "category": "warmup",
+    "category": "core",
     "source": "world",
-    "text": "How long have you been doing FLL?"
+    "text": "How long have you been doing FLL?",
+    "contextual": false
   },
   {
     "id": "world-2",
-    "category": "warmup",
+    "category": "core",
     "source": "world",
-    "text": "Are you a school team or a neighborhood team?"
+    "text": "Are you a school team or a neighborhood team?",
+    "contextual": false
   },
   {
     "id": "world-3",
-    "category": "warmup",
+    "category": "core",
     "source": "world",
-    "text": "How did you get together?"
+    "text": "How did you get together?",
+    "contextual": false
   },
   {
     "id": "world-4",
-    "category": "warmup",
+    "category": "core",
     "source": "world",
-    "text": "What do you like about the new team?"
+    "text": "What do you like about the new team?",
+    "contextual": false
   },
   {
     "id": "world-5",
-    "category": "context",
+    "category": "core",
     "source": "world",
-    "text": "Would you let a boy on the team?"
+    "text": "Would you let a boy on the team?",
+    "contextual": true
   },
   {
     "id": "world-6",
     "category": "project",
     "source": "world",
-    "text": "How did you decide on the style of presentation?"
+    "text": "How did you decide on the style of presentation?",
+    "contextual": false
   },
   {
     "id": "world-7",
-    "category": "context",
+    "category": "project",
     "source": "world",
-    "text": "Fun question: Ken or Mayim?"
+    "text": "Fun question: Ken or Mayim?",
+    "contextual": true
   },
   {
     "id": "world-8",
     "category": "project",
     "source": "world",
-    "text": "How did you decide on this problem to focus on?"
+    "text": "How did you decide on this problem to focus on?",
+    "contextual": false
   },
   {
     "id": "world-9",
     "category": "project",
     "source": "world",
-    "text": "What other projects did you consider?"
+    "text": "What other projects did you consider?",
+    "contextual": false
   },
   {
     "id": "world-10",
     "category": "project",
     "source": "world",
-    "text": "What were the problems you were trying to solve?"
+    "text": "What were the problems you were trying to solve?",
+    "contextual": false
   },
   {
     "id": "world-11",
     "category": "project",
     "source": "world",
-    "text": "What is the problem you are really trying to solve with this innovation?"
+    "text": "What is the problem you are really trying to solve with this innovation?",
+    "contextual": false
   },
   {
     "id": "world-12",
     "category": "project",
     "source": "world",
-    "text": "Where did you get the data to make that decision?"
+    "text": "Where did you get the data to make that decision?",
+    "contextual": false
   },
   {
     "id": "world-13",
     "category": "project",
     "source": "world",
-    "text": "How did you make the decision to go with this idea?"
+    "text": "How did you make the decision to go with this idea?",
+    "contextual": false
   },
   {
     "id": "world-14",
     "category": "project",
     "source": "world",
-    "text": "Does the robot work?"
+    "text": "Does the robot work?",
+    "contextual": false
   },
   {
     "id": "world-15",
-    "category": "teamwork",
+    "category": "core",
     "source": "world",
-    "text": "As a team, how do you make decisions?"
+    "text": "As a team, how do you make decisions?",
+    "contextual": false
   },
   {
     "id": "world-16",
     "category": "project",
     "source": "world",
-    "text": "Can you describe your research project throughout the season?"
+    "text": "Can you describe your research project throughout the season?",
+    "contextual": false
   },
   {
     "id": "world-17",
     "category": "project",
     "source": "world",
-    "text": "What are some ways your solution changed and improved over the season?"
+    "text": "What are some ways your solution changed and improved over the season?",
+    "contextual": false
   },
   {
     "id": "world-18",
     "category": "project",
     "source": "world",
-    "text": "Is this an idea that you came up with?"
+    "text": "Is this an idea that you came up with?",
+    "contextual": false
   },
   {
     "id": "world-19",
     "category": "project",
     "source": "world",
-    "text": "Can you give an example of how your project changed because of the experts you consulted?"
+    "text": "Can you give an example of how your project changed because of the experts you consulted?",
+    "contextual": false
   },
   {
     "id": "world-20",
     "category": "robot",
     "source": "world",
-    "text": "Can you tell us about your robot now?"
+    "text": "Can you tell us about your robot now?",
+    "contextual": false
   },
   {
     "id": "world-21",
     "category": "robot",
     "source": "world",
-    "text": "What mechanical or building aspect of your robot are you most proud of?"
+    "text": "What mechanical or building aspect of your robot are you most proud of?",
+    "contextual": false
   },
   {
     "id": "world-22",
     "category": "robot",
     "source": "world",
-    "text": "Where did you come up with that idea?"
+    "text": "Where did you come up with that idea?",
+    "contextual": false
   },
   {
     "id": "world-23",
     "category": "robot",
     "source": "world",
-    "text": "What is your maximum score, out of the possible score?"
+    "text": "What is your maximum score, out of the possible score?",
+    "contextual": false
   },
   {
     "id": "world-24",
     "category": "robot",
     "source": "world",
-    "text": "What methodology do you use for programming and engineering? What is your design process?"
+    "text": "What methodology do you use for programming and engineering? What is your design process?",
+    "contextual": false
   },
   {
     "id": "world-25",
-    "category": "teamwork",
+    "category": "core",
     "source": "world",
-    "text": "Tell me about your sticky-note process."
+    "text": "Tell me about your sticky-note process.",
+    "contextual": false
   },
   {
     "id": "world-26",
-    "category": "teamwork",
+    "category": "core",
     "source": "world",
-    "text": "How do you track progress? Do you have a progress manager? How did you know you would finish the robot in time?"
+    "text": "How do you track progress? Do you have a progress manager? How did you know you would finish the robot in time?",
+    "contextual": false
   },
   {
     "id": "world-27",
-    "category": "teamwork",
+    "category": "core",
     "source": "world",
-    "text": "Did you write down your goals? Did you have a spreadsheet?"
+    "text": "Did you write down your goals? Did you have a spreadsheet?",
+    "contextual": false
   },
   {
     "id": "world-28",
-    "category": "teamwork",
+    "category": "core",
     "source": "world",
-    "text": "How did your coaches help guide you through this process?"
+    "text": "How did your coaches help guide you through this process?",
+    "contextual": false
   },
   {
     "id": "world-29",
-    "category": "teamwork",
+    "category": "core",
     "source": "world",
-    "text": "As a team, what do you feel is your greatest asset?"
+    "text": "As a team, what do you feel is your greatest asset?",
+    "contextual": false
   },
   {
     "id": "world-30",
-    "category": "teamwork",
+    "category": "core",
     "source": "world",
-    "text": "Does your team do any outreach? Tell us about it."
+    "text": "Does your team do any outreach? Tell us about it.",
+    "contextual": false
   },
   {
     "id": "world-31",
-    "category": "teamwork",
+    "category": "core",
     "source": "world",
-    "text": "Do you have fun? How? What do you do?"
+    "text": "Do you have fun? How? What do you do?",
+    "contextual": false
   },
   {
     "id": "world-32",
-    "category": "reflection",
+    "category": "core",
     "source": "world",
-    "text": "What is the biggest thing you have learned from being part of a development team?"
+    "text": "What is the biggest thing you have learned from being part of a development team?",
+    "contextual": false
   },
   {
     "id": "world-33",
-    "category": "reflection",
+    "category": "core",
     "source": "world",
-    "text": "What was your toughest challenge this year?"
+    "text": "What was your toughest challenge this year?",
+    "contextual": false
   },
   {
     "id": "world-34",
-    "category": "teamwork",
+    "category": "core",
     "source": "world",
-    "text": "How did you divide up the work?"
+    "text": "How did you divide up the work?",
+    "contextual": false
   },
   {
     "id": "world-35",
-    "category": "teamwork",
+    "category": "core",
     "source": "world",
-    "text": "How did you solve conflict or differences?"
+    "text": "How did you solve conflict or differences?",
+    "contextual": false
   },
   {
     "id": "world-36",
-    "category": "context",
+    "category": "project",
     "source": "world",
-    "text": "What existing solutions were there for dirty solar panels?"
+    "text": "What existing solutions were there for dirty solar panels?",
+    "contextual": true
   },
   {
     "id": "world-37",
     "category": "project",
     "source": "world",
-    "text": "What would the full-scale version cost?"
+    "text": "What would the full-scale version cost?",
+    "contextual": false
   },
   {
     "id": "world-38",
     "category": "project",
     "source": "world",
-    "text": "How would you market this product?"
+    "text": "How would you market this product?",
+    "contextual": false
   },
   {
     "id": "world-39",
-    "category": "code",
+    "category": "robot",
     "source": "world",
-    "text": "Tell us about this motor-power and corrections variable."
+    "text": "Tell us about this motor-power and corrections variable.",
+    "contextual": false
   },
   {
     "id": "world-40",
-    "category": "code",
+    "category": "robot",
     "source": "world",
-    "text": "How did you come up with the numbers for your variables?"
+    "text": "How did you come up with the numbers for your variables?",
+    "contextual": false
   },
   {
     "id": "world-41",
-    "category": "code",
+    "category": "robot",
     "source": "world",
-    "text": "On the gyro turn, you have a 10 and a minus 10. What is that about?"
+    "text": "On the gyro turn, you have a 10 and a minus 10. What is that about?",
+    "contextual": false
   },
   {
     "id": "world-42",
-    "category": "code",
+    "category": "robot",
     "source": "world",
-    "text": "You have a minus zero there. Why?"
+    "text": "You have a minus zero there. Why?",
+    "contextual": false
   },
   {
     "id": "world-43",
-    "category": "code",
+    "category": "robot",
     "source": "world",
-    "text": "What happens if it overshoots the angle?"
+    "text": "What happens if it overshoots the angle?",
+    "contextual": false
   },
   {
     "id": "world-44",
     "category": "robot",
     "source": "world",
-    "text": "How did you come up with the separate names for your robots?"
+    "text": "How did you come up with the separate names for your robots?",
+    "contextual": false
   },
   {
     "id": "world-45",
-    "category": "code",
+    "category": "robot",
     "source": "world",
-    "text": "How do you feel when you are coding? Do you understand where everything happens in your code?"
+    "text": "How do you feel when you are coding? Do you understand where everything happens in your code?",
+    "contextual": false
   },
   {
     "id": "world-46",
-    "category": "code",
+    "category": "robot",
     "source": "world",
-    "text": "What resources did you use for some of the more complicated coding?"
+    "text": "What resources did you use for some of the more complicated coding?",
+    "contextual": false
   },
   {
     "id": "world-47",
-    "category": "code",
+    "category": "robot",
     "source": "world",
-    "text": "What do you like about coding?"
+    "text": "What do you like about coding?",
+    "contextual": false
   },
   {
     "id": "world-48",
-    "category": "code",
+    "category": "robot",
     "source": "world",
-    "text": "What fascinates you about coding?"
+    "text": "What fascinates you about coding?",
+    "contextual": false
   },
   {
     "id": "world-49",
-    "category": "code",
+    "category": "robot",
     "source": "world",
-    "text": "What does program code remind you of?"
+    "text": "What does program code remind you of?",
+    "contextual": false
   },
   {
     "id": "world-50",
-    "category": "teamwork",
+    "category": "core",
     "source": "world",
-    "text": "Tell us what one of your meetings looks like."
+    "text": "Tell us what one of your meetings looks like.",
+    "contextual": false
   },
   {
     "id": "world-51",
-    "category": "teamwork",
+    "category": "core",
     "source": "world",
-    "text": "What did you do to have fun?"
+    "text": "What did you do to have fun?",
+    "contextual": false
   },
   {
     "id": "world-52",
-    "category": "teamwork",
+    "category": "core",
     "source": "world",
-    "text": "If we sent you out to recruit new FLL members, what would you say or do?"
+    "text": "If we sent you out to recruit new FLL members, what would you say or do?",
+    "contextual": false
   },
   {
     "id": "world-53",
-    "category": "reflection",
+    "category": "core",
     "source": "world",
-    "text": "Is there anything you want to tell us about that we have not asked?"
+    "text": "Is there anything you want to tell us about that we have not asked?",
+    "contextual": false
   },
   {
     "id": "world-54",
-    "category": "context",
+    "category": "project",
     "source": "world",
-    "text": "How did you come up with that song?"
+    "text": "How did you come up with that song?",
+    "contextual": true
   },
   {
     "id": "world-55",
-    "category": "reflection",
+    "category": "core",
     "source": "world",
-    "text": "Do you have any questions you would like to ask us?"
+    "text": "Do you have any questions you would like to ask us?",
+    "contextual": false
   },
   {
     "id": "world-56",
-    "category": "warmup",
+    "category": "core",
     "source": "world",
-    "text": "How did your practice run go?"
+    "text": "How did your practice run go?",
+    "contextual": false
   },
   {
     "id": "world-57",
-    "category": "warmup",
+    "category": "core",
     "source": "world",
-    "text": "Why was it interesting?"
+    "text": "Why was it interesting?",
+    "contextual": false
   },
   {
     "id": "world-58",
-    "category": "warmup",
+    "category": "core",
     "source": "world",
-    "text": "Is this your first time at World Festival?"
+    "text": "Is this your first time at World Festival?",
+    "contextual": false
   },
   {
     "id": "world-59",
-    "category": "reflection",
+    "category": "core",
     "source": "world",
-    "text": "Are you going to continue next year?"
-  },
-  {
-    "id": "evergreen-1",
-    "category": "project",
-    "source": "evergreen",
-    "text": "Show an early idea and your latest solution. What changed, and what evidence led you to change it?"
-  },
-  {
-    "id": "evergreen-2",
-    "category": "project",
-    "source": "evergreen",
-    "text": "Who would benefit from your idea, and what did those people teach you?"
-  },
-  {
-    "id": "evergreen-3",
-    "category": "project",
-    "source": "evergreen",
-    "text": "Which research finding most influenced your choice of problem?"
-  },
-  {
-    "id": "evergreen-4",
-    "category": "project",
-    "source": "evergreen",
-    "text": "Use your model to explain one important part of your solution."
-  },
-  {
-    "id": "evergreen-5",
-    "category": "robot",
-    "source": "evergreen",
-    "text": "Choose one mission. Explain the design decisions behind how you tackle it."
-  },
-  {
-    "id": "evergreen-6",
-    "category": "robot",
-    "source": "evergreen",
-    "text": "What did repeated tests teach you about reliability?"
-  },
-  {
-    "id": "evergreen-7",
-    "category": "code",
-    "source": "evergreen",
-    "text": "Show a short part of your program and explain its job in everyday language."
-  },
-  {
-    "id": "evergreen-8",
-    "category": "code",
-    "source": "evergreen",
-    "text": "How did a test result lead you to change a sensor setting or program value?"
-  },
-  {
-    "id": "evergreen-9",
-    "category": "teamwork",
-    "source": "evergreen",
-    "text": "How do you help a new teammate feel welcome and contribute?"
-  },
-  {
-    "id": "evergreen-10",
-    "category": "teamwork",
-    "source": "evergreen",
-    "text": "Tell us about a disagreement that helped you improve an idea."
-  },
-  {
-    "id": "evergreen-11",
-    "category": "reflection",
-    "source": "evergreen",
-    "text": "What would you try next if you had another week?"
-  },
-  {
-    "id": "evergreen-12",
-    "category": "reflection",
-    "source": "evergreen",
-    "text": "What example best shows how your team grew this season?"
+    "text": "Are you going to continue next year?",
+    "contextual": false
   }
 ]

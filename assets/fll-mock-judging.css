@@ -11,8 +11,6 @@
 .quick-filters button { min-height: 48px; padding: 11px 20px; border: 1px solid var(--green); border-radius: 7px; background: white; color: var(--pine); font-size: 1rem; font-weight: 700; }
 .quick-filters button[aria-pressed="true"] { background: var(--pine); color: var(--gold); }
 .quick-filters button:hover { border-color: #bc8613; }
-.fll-support .context-toggle { display: flex; flex-direction: row; align-items: center; gap: 10px; font-weight: 500; margin-block: 0 20px; }
-.fll-support .context-toggle input { width: 20px; height: 20px; flex-shrink: 0; accent-color: var(--green); }
 .hero-return { margin: 24px 0 0; color: #c0d3c7; font-size: .9375rem; }
 .fll-photo { margin: 0; border: 1px solid #ffffff30; border-radius: 10px; overflow: hidden; }
 .fll-photo img { display: block; width: 100%; height: auto; }
@@ -38,6 +36,9 @@
 .bank-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 16px; }
 .outline-button { min-height: 46px; padding: 11px 17px; border: 1px solid var(--green); border-radius: 6px; color: var(--pine); background: white; font-size: .9375rem; font-weight: 650; }
 .outline-button:hover { background: #f5f7f3; }
+.icon-button { width: 46px; padding: 10px; display: inline-flex; align-items: center; justify-content: center; }
+.icon-button svg { width: 24px; height: 24px; }
+.picker-note { font-size: .9375rem; color: var(--muted); }
 .fll-support summary { min-height: 46px; padding-block: 12px; font-size: 1rem; font-weight: 700; cursor: pointer; }
 .fll-support details li { margin-block: 12px; }
 .judging-flow { list-style: none; padding: 0; margin: 28px 0 20px; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px; }
@@ -57,21 +58,18 @@
 .official-grid span { font-size: .875rem; color: var(--green); }
 .official-grid p { color: var(--muted); margin: 0; }
 .bank-intro { max-width: 900px; }
-.question-controls { display: grid; grid-template-columns: 1.5fr 1fr; gap: 18px; margin-block: 18px; }
 .practice-pick { padding: 28px; border-radius: 10px; background: var(--pine); color: white; margin-block: 24px; }
 .practice-pick .eyebrow { color: var(--gold); }
 .practice-pick h3 { font-size: clamp(1.5rem,3vw,2rem); margin: 0 0 20px; }
 .practice-pick p:not(.eyebrow) { color: #c0d3c7; }
 .practice-pick p:last-child { margin-bottom: 0; }
 #question-count { font-weight: 700; }
-.context-note { font-size: .9375rem; color: var(--muted); max-width: 900px; }
 .question-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); list-style: none; padding: 0; margin: 24px 0; gap: 16px; }
 .question-card { padding: 22px 24px; background: white; border: 1px solid #cad8cc; border-radius: 8px; }
 .question-card h3 { font-size: 1.125rem; margin: 0 0 14px; }
 .question-topic { color: var(--green); font-size: .875rem; font-weight: 700; margin: 0 0 12px; }
 .question-source { color: var(--muted); font-size: .875rem; margin: 0; }
 .question-source > a { color: var(--green); font-weight: 700; text-underline-offset: 3px; }
-.archive-notes { border-top: 1px solid #c5d5c8; padding-top: 16px; margin-top: 28px; }
 .presentation-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-block: 28px 20px; }
 .presentation { min-width: 0; }
 .presentation h3 { font-size: 1.35rem; margin: 0 0 16px; }
@@ -87,7 +85,7 @@
 @media(max-width:740px) {
  .quick-filters { display: grid; grid-template-columns: 1fr 1fr; }
  .quick-filters button { padding-inline: 10px; }
- .fll-hero .hero-inner,.fll-intro,.question-controls,.official-grid,.presentation-grid,.tips-grid { grid-template-columns: 1fr; gap: 24px; }
+ .fll-hero .hero-inner,.fll-intro,.official-grid,.presentation-grid,.tips-grid { grid-template-columns: 1fr; gap: 24px; }
  .fll-section { padding-block: 36px; }
  .official-section { padding-top: 0; }
  .fll-section .section-intro { display: block; }
@@ -100,7 +98,7 @@
 }
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior: auto; } }
 @media print {
- .site-header,.site-menu,footer,.skip,main > :not(#practice),.quick-filters,.context-toggle,.question-controls,.bank-actions,.practice-pick,.context-note,.archive-notes { display: none !important; }
+ .site-header,.site-menu,footer,.skip,main > :not(#practice),.quick-filters,.bank-actions,.practice-pick,.picker-note { display: none !important; }
  body,#practice { background: white; color: black; }
  .wrap { width: 100%; }
  .fll-section { padding: 0; }

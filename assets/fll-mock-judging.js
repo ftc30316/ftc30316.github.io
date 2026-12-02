@@ -1,10 +1,7 @@
 (() => {
   const cards = [...document.querySelectorAll('.question-card')];
-  const search = document.getElementById('question-search');
   const areaButtons = [...document.querySelectorAll('[data-topic]')];
-  const includeContext = document.getElementById('include-context');
   let area = 'all';
-  const source = document.getElementById('question-source');
   const count = document.getElementById('question-count');
   const pick = document.getElementById('practice-pick');
   const pickButton = document.getElementById('next-question');
@@ -12,12 +9,8 @@
 
   function matching() { return cards.filter(card => !card.hidden); }
   function filter() {
-    const words = search.value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
     cards.forEach(card => {
-      card.hidden = !(area === 'all' || card.dataset.category === area)
-        || !(source.value === 'all' || card.dataset.source === source.value)
-        || (card.dataset.contextual === 'true' && !includeContext.checked)
-        || !words.every(word => card.querySelector('h3').textContent.toLocaleLowerCase().includes(word));
+      card.hidden = !(area === 'all' || card.dataset.category === area);
     });
     const visible = matching();
     count.textContent = `${visible.length} of ${cards.length} questions`;
@@ -26,12 +19,9 @@
     areaButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.topic === area)));
     pick.hidden = true;
   }
-  search.addEventListener('input', filter);
   areaButtons.forEach(button => button.addEventListener('click', () => { area = button.dataset.topic; filter(); }));
-  includeContext.addEventListener('change', filter);
-  source.addEventListener('change', filter);
   document.getElementById('clear-filters').addEventListener('click', () => {
-    search.value = ''; area = 'all'; source.value = 'all'; includeContext.checked = false; filter();
+    area = 'all'; lastId = ''; filter();
   });
   pickButton.addEventListener('click', () => {
     let pool = matching();
@@ -48,8 +38,6 @@
   });
   document.getElementById('print-questions').addEventListener('click', () => window.print());
   document.getElementById('quick-filters').hidden = false;
-  document.getElementById('context-toggle').hidden = false;
-  document.getElementById('question-controls').hidden = false;
   document.getElementById('bank-actions').hidden = false;
   filter();
 

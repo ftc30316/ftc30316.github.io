@@ -23,10 +23,28 @@
     "Robot design emphasizes explanation of process; officialscript does not require a full robot game demonstration.",
     "Judge comments and student questions kept apart from judge-question list.",
     "Two user-provided presentation videos not indexed by web search; label generically without inferred season/title.",
-    "Current bank:12FIRST Official paraphrases linked to source pages,59WorldFestival Notes.",
     "Request form removed by user; direct email remains.",
-    "Random pool is exactly the visible list, including area,source,search and optionalcontext filters."
+    "Current bank:12FIRST Official paraphrases plus50WorldFestival Notes adapted for any team.",
+    "Only selected judging area filters the list and random pool."
   ],
   "contact": "ftc30316@gmail.com (public team contact shown in user-provided Agnesi Hub flyer)",
-  "question_bank_update": "2026-12-02: replaced12Evergreen-authored prompts with12concise paraphrases from official FIRST script, pages2\u20134. Exact wording remains linked in PDF.59WorldFestival notes retained. Primary area filters project,robot,core; context toggle and all active filters govern random pool."
+  "question_bank_update": "2026-12-02: replaced12Evergreen-authored prompts with12concise paraphrases from official FIRST script, pages2\u20134. Exact wording remains linked in PDF.59WorldFestival notes retained. Primary area filters project,robot,core; context toggle and all active filters govern random pool.",
+  "simplified_bank_update": {
+    "date": "2026-12-02",
+    "total": 62,
+    "official": 12,
+    "world_festival": 50,
+    "removed_ids": [
+      "world-41",
+      "world-42",
+      "world-44",
+      "world-5",
+      "world-51",
+      "world-54",
+      "world-57",
+      "world-58",
+      "world-7"
+    ],
+    "changes": "Removed search,source dropdown,context checkbox and historical room-notes section. Generalized prompts about our prototype,sticky notes,code variables,robot names and prior conversation. Random pool uses judging-area filter only. Reset/print are labeled icon buttons."
+  }
 }

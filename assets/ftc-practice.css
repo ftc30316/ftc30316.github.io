@@ -1,0 +1,11 @@
+.ftc-support .award-focus { max-width: 900px; color: var(--green); font-size: 1rem; margin-block: 0 24px; }
+.ftc-support .answer-prompt { margin-top: 18px; border-top: 1px solid var(--line); }
+.ftc-support .answer-prompt summary { font-size: .9375rem; font-weight: 650; }
+.ftc-support .answer-prompt p { color: var(--muted); margin: 0 0 4px; font-size: 1rem; }
+.ftc-support .question-source { display: inline-block; padding: 3px 9px; border-radius: 4px; background: #eaf0e8; color: var(--green); font-weight: 650; }
+.ftc-support #question-list:focus { outline: none; }
+@media print {
+  .ftc-support .answer-prompt { display: none; }
+  .ftc-support .question-source { padding: 0; background: none; color: black; }
+  .ftc-support .award-focus { color: black; }
+}

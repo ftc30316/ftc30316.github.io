@@ -1,0 +1,755 @@
+[
+  {
+    "id": "ftc-001",
+    "text": "What makes your team unique this season?",
+    "categories": [
+      "general"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-002",
+    "text": "How did each team member contribute to the robot, portfolio, and outreach?",
+    "categories": [
+      "general"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-003",
+    "text": "What new skills did you personally learn this year?",
+    "categories": [
+      "connect"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-004",
+    "text": "How do you resolve disagreements on your team?",
+    "categories": [
+      "general"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-005",
+    "text": "Tell us about a moment this year when someone stepped up as a leader.",
+    "categories": [
+      "sustain"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-006",
+    "text": "How do you organize meetings and decide who works on what?",
+    "categories": [
+      "sustain"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-007",
+    "text": "Walk us through your engineering process from an idea to a tested design.",
+    "categories": [
+      "general",
+      "think"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-008",
+    "text": "What tools do you use to stay organized (code repos, notes, schedules, etc.)?",
+    "categories": [
+      "sustain"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-009",
+    "text": "What were your most important design goals for the robot?",
+    "categories": [
+      "design"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-010",
+    "text": "Why did you choose your drivetrain, and what alternatives did you consider?",
+    "categories": [
+      "design"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-011",
+    "text": "What trade-offs did you consider when designing your intake or scoring mechanism?",
+    "categories": [
+      "design"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-012",
+    "text": "How do you evaluate consistency when scoring game pieces?",
+    "categories": [
+      "design"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-013",
+    "text": "Walk us through your intake system. What problems did earlier versions have?",
+    "categories": [
+      "design"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-014",
+    "text": "Where did you use custom parts, and why did you choose them over available alternatives?",
+    "categories": [
+      "design"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-015",
+    "text": "What design decisions improved durability of your robot?",
+    "categories": [
+      "design"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-016",
+    "text": "What is the “weakest link” of your robot mechanically, and how do you plan to improve it?",
+    "categories": [
+      "design"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-017",
+    "text": "How do you test your mechanisms for repeatability?",
+    "categories": [
+      "design"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-018",
+    "text": "What failures have you experienced, and what did you learn from them?",
+    "categories": [
+      "design",
+      "think"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-019",
+    "text": "How easy is your robot to inspect and repair between matches?",
+    "categories": [
+      "design"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-020",
+    "text": "What is the most complex piece of code on your robot?",
+    "categories": [
+      "control"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-021",
+    "text": "How do you structure your code to keep it organized and maintainable?",
+    "categories": [
+      "control",
+      "sustain"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-022",
+    "text": "If you use motion planning, how did you select and tune your approach?",
+    "categories": [
+      "control"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-023",
+    "text": "What sensors do you use on your robot and why?",
+    "categories": [
+      "control"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-024",
+    "text": "How does sensor data improve your robot’s performance?",
+    "categories": [
+      "control"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-025",
+    "text": "How does your robot decide when to intake and when to stop?",
+    "categories": [
+      "control"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-026",
+    "text": "What is your autonomous strategy for this game?",
+    "categories": [
+      "control"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-027",
+    "text": "How do you ensure your autonomous starts from a known pose or position?",
+    "categories": [
+      "control"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-028",
+    "text": "What testing methods or data collection helped improve your auto?",
+    "categories": [
+      "control"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-029",
+    "text": "What is the biggest software bug you solved this season?",
+    "categories": [
+      "control"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-030",
+    "text": "How do you test code changes safely before a competition?",
+    "categories": [
+      "control",
+      "sustain"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-031",
+    "text": "What telemetry or logs do you rely on when debugging issues?",
+    "categories": [
+      "control"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-032",
+    "text": "What is your overarching match strategy for this season’s game?",
+    "categories": [
+      "general"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-033",
+    "text": "How did you decide what your robot should do versus what it could do?",
+    "categories": [
+      "general"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-034",
+    "text": "How do you prioritize tasks during driver-controlled play?",
+    "categories": [
+      "general"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-035",
+    "text": "What is your contingency plan if the intake breaks in a match?",
+    "categories": [
+      "sustain"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-036",
+    "text": "How do you communicate with alliance partners before a match?",
+    "categories": [
+      "general"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-037",
+    "text": "What information do you exchange during a pre-match alliance discussion?",
+    "categories": [
+      "general"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-038",
+    "text": "How does your robot complement other robots on a typical alliance?",
+    "categories": [
+      "general"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-039",
+    "text": "Which rules had the biggest impact on your robot design choices?",
+    "categories": [
+      "general"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-040",
+    "text": "What fouls do you think are easiest to accidentally incur this year?",
+    "categories": [
+      "general"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-041",
+    "text": "How do you avoid causing major penalties during defense or navigation?",
+    "categories": [
+      "general"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-042",
+    "text": "What would you say is the strongest section of your portfolio?",
+    "categories": [
+      "think"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-043",
+    "text": "How does your portfolio reflect your overall design process?",
+    "categories": [
+      "think"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-044",
+    "text": "Which diagrams or tables best show your engineering thinking?",
+    "categories": [
+      "think"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-045",
+    "text": "Give an example of a design that changed significantly after testing.",
+    "categories": [
+      "think",
+      "design"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-046",
+    "text": "How do you document failures and what you learned from them?",
+    "categories": [
+      "think"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-047",
+    "text": "How did your portfolio evolve from early season to now?",
+    "categories": [
+      "think"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-048",
+    "text": "What is the most innovative part of your robot this season?",
+    "categories": [
+      "innovate"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-049",
+    "text": "What alternative solutions did you explore before choosing your current design?",
+    "categories": [
+      "innovate",
+      "think",
+      "design"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-050",
+    "text": "What makes your solution creative, and how does it differ from alternatives you considered?",
+    "categories": [
+      "innovate"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-051",
+    "text": "Tell us about a problem that required a creative, non-obvious solution.",
+    "categories": [
+      "innovate"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-052",
+    "text": "How do you brainstorm as a team when you get stuck?",
+    "categories": [
+      "innovate"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-053",
+    "text": "Which prototype surprised you the most, and why?",
+    "categories": [
+      "innovate",
+      "think",
+      "design"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-054",
+    "text": "How do you ensure everyone has a voice on the team?",
+    "categories": [
+      "general"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-055",
+    "text": "What does Gracious Professionalism mean to you in practice?",
+    "categories": [
+      "general"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-056",
+    "text": "Tell us about a time you helped another team, or another team helped you.",
+    "categories": [
+      "connect"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-057",
+    "text": "How do you communicate complex engineering ideas among students with different skill levels?",
+    "categories": [
+      "connect"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-058",
+    "text": "How do drivers communicate during a match?",
+    "categories": [
+      "general"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-059",
+    "text": "How did you divide responsibilities when preparing your presentation?",
+    "categories": [
+      "general"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-060",
+    "text": "What outreach did you do this season, and why does it matter?",
+    "categories": [
+      "reach"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-061",
+    "text": "How do you measure the impact of your outreach events?",
+    "categories": [
+      "reach"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-062",
+    "text": "What audiences did you target and why?",
+    "categories": [
+      "reach"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-063",
+    "text": "What is your plan to keep the team operating next season and beyond?",
+    "categories": [
+      "sustain"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-064",
+    "text": "How do you recruit and train new student team members?",
+    "categories": [
+      "sustain"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-065",
+    "text": "How do your STEM partnerships support student learning over time?",
+    "categories": [
+      "connect"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-066",
+    "text": "Show me the part of the robot you’re most proud of.",
+    "categories": [
+      "design"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-067",
+    "text": "What part of the robot would you redesign first if given one more week?",
+    "categories": [
+      "design"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-068",
+    "text": "How do you maintain this mechanism between matches?",
+    "categories": [
+      "design"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-069",
+    "text": "Explain your drivetrain in 20 seconds.",
+    "categories": [
+      "design"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-070",
+    "text": "Explain your autonomous strategy in 15 seconds.",
+    "categories": [
+      "control"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-071",
+    "text": "Explain your wiring strategy and cable management choices.",
+    "categories": [
+      "design"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-072",
+    "text": "What was hardest about learning a new robotics skill this season?",
+    "categories": [
+      "connect"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-073",
+    "text": "What did you learn about hardware this year that surprised you?",
+    "categories": [
+      "design"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-074",
+    "text": "What is one mistake you made early in the season that you will not repeat next year?",
+    "categories": [
+      "general"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-075",
+    "text": "What does success look like for your team at this event?",
+    "categories": [
+      "general"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-076",
+    "text": "How has your team grown since the beginning of the season?",
+    "categories": [
+      "general"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-077",
+    "text": "What are your next goals, and how will you work toward them?",
+    "categories": [
+      "sustain"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-078",
+    "text": "What learning goals did your team set, and what steps have students taken to achieve them?",
+    "categories": [
+      "connect"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-079",
+    "text": "Which STEM professionals do you work with, and how do you maintain those relationships?",
+    "categories": [
+      "connect"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-080",
+    "text": "Describe a specific change you made after receiving technical guidance from a STEM professional.",
+    "categories": [
+      "connect"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-081",
+    "text": "What can students now demonstrate that they learned through a STEM partnership?",
+    "categories": [
+      "connect"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-082",
+    "text": "How do you collaborate with the engineering community to exchange knowledge?",
+    "categories": [
+      "connect"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-083",
+    "text": "What is your plan for introducing people to FIRST, and why did you choose that approach?",
+    "categories": [
+      "reach"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-084",
+    "text": "Who joined FIRST because of your efforts, and what evidence connects your outreach to their participation?",
+    "categories": [
+      "reach"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-085",
+    "text": "How did you help a new team, coach, mentor, or volunteer get started in FIRST?",
+    "categories": [
+      "reach"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-086",
+    "text": "How have you changed your outreach materials or activities after feedback?",
+    "categories": [
+      "reach"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-087",
+    "text": "How do you track, review, and adjust progress toward your sustainability goals?",
+    "categories": [
+      "sustain"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-088",
+    "text": "How do your funding sources and spending plan support future seasons?",
+    "categories": [
+      "sustain"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-089",
+    "text": "How are you preparing younger or newer members to take on leadership responsibilities?",
+    "categories": [
+      "sustain"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-090",
+    "text": "What risks could interrupt your team, and what steps have you taken to manage them?",
+    "categories": [
+      "sustain"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-091",
+    "text": "What repeated tests show that your creative mechanism or design works reliably?",
+    "categories": [
+      "innovate"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-092",
+    "text": "How do sensor feedback and control logic change what your robot does?",
+    "categories": [
+      "control"
+    ],
+    "source": "Evergreen Practice"
+  },
+  {
+    "id": "ftc-093",
+    "text": "Which portfolio evidence best explains a design trade-off, calculation, or lesson you applied?",
+    "categories": [
+      "think"
+    ],
+    "source": "Evergreen Practice"
+  }
+]

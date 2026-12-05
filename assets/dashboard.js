@@ -52,6 +52,7 @@
     const next = future[0];
     text('nextName', next ? next.name : 'Next competition date to be confirmed');
     text('nextDate', next ? formatDate(next.date) : 'Check Seasons for competition information.');
+    text('nextVenue', next?.venue || '');
     text('nextDays', next ? (next.days === 0 ? 'Today' : next.days) : '—');
     text('nextLabel', next ? (next.days === 0 ? 'Competition day' : next.days === 1 ? 'day remaining' : 'days remaining') : 'Awaiting schedule');
     const path = document.getElementById('competitionPath');
@@ -65,6 +66,7 @@
       node.setAttribute('aria-hidden', 'true');
       step.append(node, element('div', 'step-name', item.shortName || item.name),
         element('div', 'step-date', formatDate(item.date)), element('div', 'status', label));
+      if (item.venue) step.append(element('div', 'step-date', item.venue));
       path.append(step);
     });
     ['stemConnections','stemEngagements','skillGoals','skillGoalsAchieved'].forEach(key => text(key, data.connect?.[key] ?? 0));

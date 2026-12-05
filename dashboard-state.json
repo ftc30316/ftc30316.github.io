@@ -8,9 +8,9 @@
   "competitions": [
     {"id":"league-meet-1","name":"League Meet 1","shortName":"League 1","date":"2026-10-31","status":"scheduled"},
     {"id":"league-meet-2","name":"League Meet 2","shortName":"League 2","date":"2026-11-21","status":"scheduled"},
-    {"id":"interleagues","name":"Interleagues","shortName":"Interleagues","date":null,"status":"tbd"},
-    {"id":"semifinals","name":"Semifinals","shortName":"Semifinals","date":null,"status":"tbd"},
-    {"id":"wa-state-championship","name":"WA State Championship","shortName":"WA State","date":null,"status":"tbd"}
+    {"id":"curie-tournament","name":"Curie Tournament","shortName":"Curie Tournament","date":"2026-12-12","venue":"Southridge High School","status":"scheduled"},
+    {"id":"wa-wildcard-tournament","name":"FTC WA Wildcard Tournament","shortName":"WA Wildcard","date":"2027-01-16","status":"scheduled"},
+    {"id":"wa-state-championship","name":"Washington Championships","shortName":"WA Championships","date":"2027-01-23","status":"scheduled"}
   ],
   "practice": {"practiceCount":12,"totalHours":36},
   "connect": {

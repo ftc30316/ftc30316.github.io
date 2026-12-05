@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Auto Planner · 30316</title>
+  <link rel="icon" href="assets/logo-256.png">
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="css/style.css?v=24">
+</head>
+<body>
+  <!-- the BuzzBot: one drawing, reused with <use> -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="buzzbot" viewBox="0 0 120 124">
+        <g class="bb-wings">
+          <ellipse class="bb-wing" cx="30" cy="40" rx="17" ry="10" transform="rotate(-28 30 40)"/>
+          <ellipse class="bb-wing" cx="90" cy="40" rx="17" ry="10" transform="rotate(28 90 40)"/>
+        </g>
+        <path class="bb-line" d="M47 34 L40 14 M73 34 L80 14"/>
+        <circle class="bb-tip" cx="40" cy="12" r="5"/>
+        <circle class="bb-tip" cx="80" cy="12" r="5"/>
+        <path class="bb-line" d="M24 74 l-12 10 M96 74 l12 10"/>
+        <circle class="bb-hand" cx="12" cy="84" r="3.4"/>
+        <circle class="bb-hand" cx="108" cy="84" r="3.4"/>
+        <rect class="bb-wheel" x="26" y="100" width="18" height="14" rx="6"/>
+        <rect class="bb-wheel" x="76" y="100" width="18" height="14" rx="6"/>
+        <rect class="bb-body" x="20" y="32" width="80" height="72" rx="18"/>
+        <path class="bb-band" d="M20 82 H100 V88 a16 16 0 0 1 -16 16 H36 a16 16 0 0 1 -16 -16 Z"/>
+        <rect class="bb-outline" x="20" y="32" width="80" height="72" rx="18"/>
+        <rect class="bb-screen" x="32" y="44" width="56" height="30" rx="11"/>
+        <g class="bb-eyes">
+          <circle class="bb-eye" cx="50" cy="58" r="4.6"/>
+          <circle class="bb-eye" cx="70" cy="58" r="4.6"/>
+          <circle class="bb-glint" cx="48.4" cy="56.4" r="1.5"/>
+          <circle class="bb-glint" cx="68.4" cy="56.4" r="1.5"/>
+        </g>
+        <circle class="bb-cheek" cx="40" cy="66" r="3.4"/>
+        <circle class="bb-cheek" cx="80" cy="66" r="3.4"/>
+        <path class="bb-face" d="M54 66 q6 6 12 0"/>
+        <text class="bb-num" x="60" y="99" text-anchor="middle">30316</text>
+      </symbol>
+    </defs>
+  </svg>
+
+  <div class="page">
+    <header class="header">
+      <div class="crumbs">
+        <a class="homeLink" href="../index.html" title="Evergreen Dynamics home"><img class="logo" src="assets/logo-256.png" alt="Evergreen Dynamics logo"><span class="crumbRoot">Evergreen Dynamics</span></a>
+        <svg class="crumbSep" width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h1 class="title">Auto Planner <span class="teamNum">30316</span></h1>
+      </div>
+      <div class="right">
+        <div class="tools" role="tablist" aria-label="View">
+          <button class="tool" id="view2d" role="tab" aria-selected="true">
+            <svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="3" width="14" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M6 13.5 L9 9.5 L11.5 12 L14.5 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>2D field</span>
+          </button>
+          <button class="tool" id="view3d" role="tab" aria-selected="false">
+            <svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5 L16.5 6.2 V13.8 L10 17.5 L3.5 13.8 V6.2 Z M3.5 6.2 L10 10 L16.5 6.2 M10 10 V17.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+            <span>3D sim</span>
+          </button>
+        </div>
+        <button class="accentBtn" id="exportBtn">
+          <svg width="15" height="15" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3 V12 M6.2 8.4 L10 12.2 L13.8 8.4 M4 15.5 H16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Export
+        </button>
+      </div>
+    </header>
+
+    <div class="layout">
+      <!-- LEFT: playback, robot readout, field branches, steps -->
+      <aside class="side left">
+        <div class="scroll">
+          <section class="panel">
+            <div class="panelTitle">Playback</div>
+            <div class="clock">
+              <button id="playBtn" class="playBtn" aria-label="Play">
+                <svg class="i-play" viewBox="0 0 20 20" aria-hidden="true"><path d="M6.5 4.2 L15.5 10 L6.5 15.8 Z" fill="currentColor" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+                <svg class="i-pause" viewBox="0 0 20 20" aria-hidden="true"><rect x="5.2" y="4.2" width="3.4" height="11.6" rx="1.2" fill="currentColor"/><rect x="11.4" y="4.2" width="3.4" height="11.6" rx="1.2" fill="currentColor"/></svg>
+              </button>
+              <div class="clockRead"><span id="timeNow">0.0</span><small> / 30 s</small></div>
+              <button class="iconBtn" id="restartBtn" aria-label="Back to 0 s">
+                <svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 10 a5.5 5.5 0 1 0 1.8 -4.1 M4.5 3.8 V6.8 H7.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+            <div class="speedRow" id="speedRow" role="group" aria-label="Speed">
+              <button data-speed="0.5">0.5×</button>
+              <button data-speed="1" class="on">1×</button>
+              <button data-speed="2">2×</button>
+              <button data-speed="4">4×</button>
+            </div>
+          </section>
+
+          <section class="panel">
+            <div class="panelTitle">Robot</div>
+            <div id="hud" class="rows"></div>
+          </section>
+
+          <section class="panel">
+            <div class="panelTitle">On the field</div>
+            <p class="hint">Not prompter choices. These pick which branch of the code runs.</p>
+            <label class="check" id="swPartner">
+              <span class="checkText"><b>Alliance partner on the field</b><small id="partnerHint">Starts on the other side and runs shoot, flower, shoot, park (modelled with our code).</small></span>
+              <input type="checkbox" id="optPartner" checked>
+            </label>
+            <div class="tipSet" id="pdSet">
+              <div class="checkText"><b>Partner start delay</b><small>Push it later to watch our Limelight wait longer for the tip.</small></div>
+              <div class="miniWalker">
+                <button id="pdLess" aria-label="Less">&minus;</button>
+                <b id="pdVal">0</b>
+                <button id="pdMore" aria-label="More">+</button>
+              </div>
+            </div>
+            <label class="check" id="swExtra">
+              <span class="checkText"><b>Shoot again after the garden</b><small id="extraHint">What-if, not in the code yet. THREE_TIP_RIGHT in AutoRoutine.java goes from the garden straight to park.</small></span>
+              <input type="checkbox" id="optExtra" checked>
+            </label>
+            <div class="tipSet">
+              <div class="checkText"><b>Pollen to tip the hive</b><small>Each up cell starts with 3 nectar (manual 10.4), so the first tip needs this many pollen on top.</small></div>
+              <div class="miniWalker">
+                <button id="tipLess" aria-label="Fewer">&minus;</button>
+                <b id="tipAtVal">3</b>
+                <button id="tipMore" aria-label="More">+</button>
+              </div>
+            </div>
+            <div class="tipSet">
+              <div class="checkText"><b>Pollen to tip it back</b><small>After a tip the cell that comes up is empty (no nectar). This many pollen from either robot tips it again. 6 matches 3 nectar + 3 pollen.</small></div>
+              <div class="miniWalker">
+                <button id="teLess" aria-label="Fewer">&minus;</button>
+                <b id="teVal">6</b>
+                <button id="teMore" aria-label="More">+</button>
+              </div>
+            </div>
+          </section>
+
+          <section class="panel">
+            <div class="panelTitle">Step order</div>
+            <ol id="stepList" class="stepList"></ol>
+            <div id="notes" class="notes"></div>
+          </section>
+        </div>
+      </aside>
+
+      <!-- CENTER: the field -->
+      <main class="center">
+        <div class="stage">
+          <div class="stageHead">
+            <div>
+              <div class="kicker">BIOBUZZ field · Pedro coordinates, inches</div>
+              <h2 class="stageTitle" id="stageTitle">THREE_TIP_RIGHT</h2>
+            </div>
+            <div class="chips" id="chips"></div>
+          </div>
+          <div class="viewport" id="viewport">
+            <div id="field2d" class="view on"></div>
+            <div id="field3d" class="view">
+              <div class="camBar">
+                <button data-cam="driver">Drive team</button>
+                <button data-cam="audience">Audience</button>
+                <button data-cam="top">Top</button>
+                <button data-cam="follow">Follow robot</button>
+              </div>
+              <div class="hint3d">Drag to orbit · scroll to zoom</div>
+            </div>
+          </div>
+          <div class="timeline">
+            <div class="phaseBar" id="phaseBar"></div>
+            <div class="phaseBar partnerBar" id="partnerBar" title="Alliance partner"></div>
+            <input id="scrub" type="range" min="0" max="30" step="0.02" value="0" aria-label="Match time">
+            <div class="ticks" id="ticks"></div>
+          </div>
+          <div class="legend">
+            <span><i class="lgIntake"></i>Intake (front)</span>
+            <span><i class="lgShooter"></i>Shooter (back)</span>
+            <span><i class="lgCut"></i>Park after the 27 s cutoff</span>
+            <span><i class="lgPartner"></i>Partner</span>
+            <span><i class="lgLL"></i>Limelight</span>
+            <span class="keys">Space plays · ← → step 0.5 s</span>
+          </div>
+        </div>
+      </main>
+
+      <!-- RIGHT: the Driver Hub prompter -->
+      <aside class="side rightSide">
+        <div class="scroll">
+          <div class="prompterHead">
+            <svg class="hubIcon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 20.5 H16 M12 16.5 V20.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="7.6" cy="10.2" r="1.3" fill="currentColor"/><path d="M10.8 10.2 H17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            <div>
+              <div class="prompterTitle">Driver Hub prompter</div>
+              <div class="prompterSub">Same prompts, same order as <code>setupPrompter()</code></div>
+            </div>
+          </div>
+          <div id="prompter"></div>
+          <button class="exportWide" id="exportBtn2">
+            <svg width="15" height="15" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3 V12 M6.2 8.4 L10 12.2 L13.8 8.4 M4 15.5 H16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Export Driver Hub steps
+          </button>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <dialog id="exportDlg" class="exportDlg">
+    <div class="dlgHead">
+      <svg class="dlgBot" viewBox="0 0 120 124" aria-hidden="true"><use href="#buzzbot"/></svg>
+      <div>
+        <div class="kicker">Driver Hub · CompetitionAuto</div>
+        <h2>What to press</h2>
+        <div class="dlgSub" id="dlgSub"></div>
+      </div>
+      <div class="dlgActions">
+        <button id="copyBtn" class="softBtn">Copy</button>
+        <button id="printBtn" class="softBtn">Print</button>
+        <button id="closeDlg" class="iconBtn" aria-label="Close">
+          <svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5 L15 15 M15 5 L5 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="dlgBody">
+      <ol id="exportList" class="exportList"></ol>
+      <div class="hubPreview">
+        <div class="panelTitle">Summary screen should read</div>
+        <div class="hubDevice">
+          <div class="hubBar"><span></span><span></span><span></span><b>Telemetry</b></div>
+          <pre id="hubSummary" class="hubScreen"></pre>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="vendor/three.min.js"></script>
+  <script src="js/sim.js?v=24"></script>
+  <script src="js/field2d.js?v=24"></script>
+  <script src="js/view3d.js?v=24"></script>
+  <script src="js/app.js?v=24"></script>
+</body>
+</html>

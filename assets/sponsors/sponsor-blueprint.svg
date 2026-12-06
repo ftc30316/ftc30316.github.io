@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 410">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0v24" fill="none" stroke="#65937a" stroke-opacity=".32"/>
+    </pattern>
+    <g id="gear">
+      <path d="M-7-30H7l2 7 6 3 7-3 9 9-3 7 3 6 7 2v13l-7 2-3 6 3 7-9 9-7-3-6 3-2 7H-7l-2-7-6-3-7 3-9-9 3-7-3-6-7-2V1l7-2 3-6-3-7 9-9 7 3 6-3Z" transform="translate(0 -7)" />
+      <circle r="13" fill="#eef1dd"/><circle r="6" fill="#eef1dd"/>
+    </g>
+    <g id="pine">
+      <path d="M0 0 12 22l-6-2 12 17-8-2 12 14H3v8h-6v-8h-19l12-14-8 2 12-17-6 2Z"/>
+    </g>
+    <symbol id="hardware" viewBox="0 0 96 72">
+      <g stroke="#366751" stroke-width="2.4" stroke-linejoin="round">
+        <path d="m11 30 49-17 25 14-46 19Z" fill="#d5e6ce"/>
+        <path d="m11 30 28 16v12L11 42Z" fill="#91b59a"/>
+        <path d="m39 46 46-19v12L39 58Z" fill="#6c9d81"/>
+        <ellipse cx="36" cy="31" rx="5" ry="3" fill="#f8e5b5"/><ellipse cx="50" cy="26" rx="5" ry="3" fill="#f8e5b5"/><ellipse cx="64" cy="22" rx="5" ry="3" fill="#f8e5b5"/>
+        <ellipse cx="27" cy="48" rx="4" ry="8" fill="#446f5d"/><ellipse cx="51" cy="54" rx="5" ry="8" fill="#446f5d"/><ellipse cx="76" cy="44" rx="5" ry="8" fill="#446f5d"/>
+      </g>
+    </symbol>
+    <symbol id="measure" viewBox="0 0 96 72">
+      <g stroke="#386952" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+        <path d="m14 18 62 25-4 9-62-25Z" fill="#b7d2b0"/>
+        <path d="m18 21-6 15 14 6 3-6-7-3 3-9m30 12-4 12 12 5 4-10" fill="#f4da94"/>
+        <path d="m34 28-2 5m10-2-2 5m10-2-2 5m22 5-2 5m-57 6h63" fill="none"/>
+      </g>
+    </symbol>
+  </defs>
+  <rect x="68" y="27" width="590" height="356" rx="31" fill="#dae8d4"/>
+  <rect x="68" y="27" width="590" height="356" rx="31" fill="url(#grid)"/>
+  <path d="M38 120C114 105 70 31 168 31h293c71 0 76 49 134 49h86M34 311h102c67 0 81 67 171 67h201c79 0 89-75 170-75" fill="none" stroke="#69957a" stroke-width="1.6"/>
+  <path d="M27 138c98-25 66-96 156-96h272c68 0 75 50 136 50h91M43 330h92c65 0 87 66 186 66h195c78 0 111-62 165-62" fill="none" stroke="#77a187" stroke-width="1.4" stroke-dasharray="5 7"/>
+  <g fill="#87af93">
+    <use href="#pine" transform="translate(79 263) scale(.96)"/>
+    <use href="#pine" transform="translate(50 293) scale(.66)"/>
+    <use href="#pine" transform="translate(653 250) scale(.88)"/>
+  </g>
+  <g fill="#f1cf83" stroke="#876437" stroke-width="1.5" stroke-linejoin="round">
+    <use href="#gear" transform="translate(620 60) rotate(15) scale(.94)"/>
+    <use href="#gear" transform="translate(666 108) rotate(34) scale(.56)"/>
+  </g>
+  <g fill="#ebcb83" stroke="#658b71" stroke-width="1.4">
+    <circle cx="38" cy="120" r="4"/><circle cx="681" cy="80" r="4"/><circle cx="34" cy="311" r="4"/><circle cx="678" cy="303" r="4"/>
+  </g>
+  <use href="#hardware" x="91" y="309" width="105" height="79"/>
+  <use href="#measure" x="523" y="310" width="111" height="83"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="cup" viewBox="0 0 120 124">
+    <path d="M32 29H15v10c0 15 10 23 24 23m49-33h17v10c0 15-10 23-24 23" fill="none" stroke="var(--trophy-edge, #985e2b)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M55 73h10v22H55zM45 96h30v9H45z" fill="var(--trophy-edge, #985e2b)"/>
+    <path d="M32 20h56v19c0 20-12 37-28 37S32 59 32 39Z" fill="var(--trophy-fill, #efad63)" stroke="var(--trophy-edge, #985e2b)" stroke-width="2"/>
+    <path d="M36 25h9v15c0 13 4 24 11 30-12-4-20-16-20-31Z" fill="#fff7e5" opacity=".39"/>
+    <path d="m60 33 4 9 10 1-8 7 2 10-8-5-9 5 2-10-7-7 10-1Z" fill="var(--trophy-edge, #985e2b)"/>
+    <path d="M38 104h44l4 13H34Z" fill="var(--trophy-base, #3b4330)"/>
+    <path d="M49 109h22v4H49Z" fill="#fff7e5" opacity=".54"/>
+    <path d="M16 11v10m-5-5h10m78 57v12m-6-6h12" fill="none" stroke="var(--trophy-edge, #985e2b)" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="spire" viewBox="0 0 120 124">
+    <path d="M60 9 90 27v43L60 93 30 70V27Z" fill="#8cb6a0" stroke="#3f725b" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M60 17 83 31v35L60 84 37 66V31Z" fill="#e4eee3" stroke="#65937c" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M60 17v36l23 13V31Z" fill="#bdd6c5"/>
+    <path d="m45 40 15 18 15-18m-30 0h30" fill="none" stroke="#3f725b" stroke-width="2.5"/>
+    <g fill="#3f725b" stroke="#e4eee3" stroke-width="1.5">
+      <circle cx="45" cy="40" r="5"/><circle cx="75" cy="40" r="5"/><circle cx="60" cy="58" r="5"/>
+    </g>
+    <path d="M51 84h18v22H51z" fill="#65937c"/>
+    <path d="M41 103h38l4 14H37Z" fill="#203f35"/>
+    <path d="M51 109h18v4H51Z" fill="#e4eee3" opacity=".64"/>
+    <path d="M11 45h13m-7-6v12m82 20h10m-5-5v10" fill="none" stroke="#65937c" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+</svg>

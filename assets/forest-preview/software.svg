@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="code" viewBox="0 0 32 32">
+    <rect x="3" y="5" width="26" height="22" rx="4" fill="#e2eddd" stroke="#527a63" stroke-width="1.5"/>
+    <path d="M3 11h26m-17 4-4 4 4 4m8-8 4 4-4 4m-3-8-2 8" fill="none" stroke="#39674e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M7 8h1m3 0h1" stroke="#527a63" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="path" viewBox="0 0 32 32">
+    <path d="M6 24C9 10 24 28 25 8" fill="none" stroke="#437757" stroke-width="2"/>
+    <g fill="#edf1de" stroke="#498065" stroke-width="1.6"><circle cx="6" cy="24" r="3"/><circle cx="16" cy="17" r="3"/><circle cx="25" cy="8" r="3"/></g>
+  </symbol>
+  <symbol id="vision" viewBox="0 0 32 32">
+    <rect x="4" y="7" width="24" height="18" rx="4" fill="#e2eee8" stroke="#4c7b69" stroke-width="1.5"/>
+    <path d="M9 14v-3h3m8 0h3v3m0 4v3h-3m-8 0H9v-3" fill="none" stroke="#39674e" stroke-width="1.5"/>
+    <path d="M13 13h6v6h-6z" fill="#698d73"/><path d="M15 15h2v2h-2z" fill="#f5eed3"/>
+  </symbol>
+  <symbol id="git" viewBox="0 0 32 32">
+    <path d="M9 7v18m0-6c0-6 13-3 13-11" fill="none" stroke="#497962" stroke-width="1.8"/>
+    <g fill="#edf2e1" stroke="#497962" stroke-width="1.6"><circle cx="9" cy="7" r="3"/><circle cx="22" cy="8" r="3"/><circle cx="9" cy="25" r="3"/></g>
+  </symbol>
+  <symbol id="field" viewBox="0 0 430 232">
+    <defs>
+      <pattern id="route-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+        <path d="M24 0H0v24" fill="none" stroke="#b5cdb5" stroke-width="1"/>
+      </pattern>
+      <marker id="route-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+        <path d="m2 2 6 3-6 3" fill="none" stroke="#34745a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </marker>
+    </defs>
+    <rect x="11" y="11" width="408" height="210" rx="14" fill="#edf2e7" stroke="#acc6ae" stroke-width="1.5"/>
+    <rect x="19" y="19" width="392" height="194" rx="10" fill="url(#route-grid)"/>
+    <path d="M215 23v187" stroke="#adc2ac" stroke-dasharray="3 5"/>
+    <g fill="#d4e5cf" stroke="#85aa89" stroke-width="1.5">
+      <path d="M58 48h36v37H58zM336 48h36v37h-36z" rx="4"/>
+      <path d="m335 151 21-13 21 13v23l-21 13-21-13z"/>
+      <path d="m62 151 21-13 21 13v23l-21 13-21-13z"/>
+    </g>
+    <path d="M133 167c31 0 40-37 81-37s59 20 84 20c33 0 24-43 43-56l10-7" fill="none" stroke="#bbd2bb" stroke-width="13" stroke-linecap="round"/>
+    <path d="M133 167c31 0 40-37 81-37s59 20 84 20c33 0 24-43 43-56l10-7" fill="none" stroke="#34745a" stroke-width="3" stroke-linecap="round" marker-end="url(#route-arrow)"/>
+    <path d="M214 130c8-33 42-57 77-57" fill="none" stroke="#72866a" stroke-width="1.5" stroke-dasharray="5 5"/>
+    <circle cx="214" cy="130" r="7" fill="#fcf8e9" stroke="#34745a" stroke-width="2.5"/>
+    <circle cx="298" cy="150" r="7" fill="#fcf8e9" stroke="#34745a" stroke-width="2.5"/>
+    <circle cx="291" cy="73" r="5" fill="#ecd498" stroke="#9c7d40" stroke-width="1.5"/>
+    <g transform="translate(131 167) rotate(-15)" stroke="#345f4e" stroke-width="1.4" stroke-linejoin="round">
+      <rect x="-14" y="-11" width="28" height="22" rx="4" fill="#a4c5a2"/>
+      <path d="M-8-12v5m16-5v5m-16 14v5m16-5v5" stroke-width="4"/>
+      <path d="m-2-4 6 4-6 4z" fill="#f8efd4"/>
+    </g>
+  </symbol>
+</svg>

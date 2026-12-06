@@ -3,70 +3,884 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#092e23">
-  <meta name="description" content="Meet Evergreen Dynamics, community-based FIRST Tech Challenge team 30316 in Richland, Washington. Established in 2025. Big ideas. Busy builders.">
+  <meta name="theme-color" content="#dce9d9">
+  <meta name="description" content="Evergreen Dynamics is FIRST Tech Challenge team 30316 from Richland, Washington. Student-designed, student-built robots, three versions in one BIOBUZZ season, and a community that grows with us.">
   <title>Evergreen Dynamics | FTC Team 30316</title>
   <link rel="icon" href="assets/evergreen-favicon.png?v=20261129-transparent" type="image/png" sizes="64x64">
-  <link rel="stylesheet" href="assets/site.css">
-  <link rel="stylesheet" href="assets/workshop.css">
-  <link rel="stylesheet" href="assets/navigation.css?v=20261130-color-nav">
-  <link rel="stylesheet" href="assets/home.css">
-  <script src="assets/navigation.js" defer></script>
-  <script src="assets/home.js" defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #050807;
+      --bg-2: #08100c;
+      --surface: #0c1511;
+      --surface-2: #111d17;
+      --line: rgba(222, 240, 230, .09);
+      --line-strong: rgba(222, 240, 230, .16);
+      --text: #ecf3ee;
+      --muted: #93a49a;
+      --dim: #62736a;
+      --gold: #f3c554;
+      --signal: #39d98a;
+      --pine: #0f3b2b;
+      --paper: #f1f3ee;
+      --ink: #0b1410;
+      --sans: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      --mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
+      --ease: cubic-bezier(.22, 1, .36, 1);
+      --wrap: min(1240px, calc(100% - 48px));
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 400 1.0625rem/1.6 var(--sans); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; overflow-x: hidden; }
+    img { display: block; max-width: 100%; height: auto; }
+    a { color: inherit; }
+    :focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; border-radius: 4px; }
+    h1, h2, h3 { margin: 0; font-weight: 600; letter-spacing: -.035em; line-height: 1.02; text-wrap: balance; }
+    p { margin: 0; text-wrap: pretty; }
+    .wrap { width: var(--wrap); margin-inline: auto; }
+    .mono { font-family: var(--mono); font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; }
+    .skip { position: absolute; left: 16px; top: -80px; z-index: 100; background: var(--gold); color: var(--ink); padding: 10px 16px; border-radius: 6px; font-weight: 600; text-decoration: none; }
+    .skip:focus { top: 12px; }
+
+    /* Buttons */
+    .btn { display: inline-flex; align-items: center; gap: 12px; padding: 14px 20px; border-radius: 6px; font: 500 .95rem/1 var(--sans); text-decoration: none; transition: background .4s var(--ease), color .4s var(--ease), border-color .4s var(--ease), transform .4s var(--ease); border: 1px solid transparent; }
+    .btn svg { width: 16px; height: 16px; transition: transform .5s var(--ease); }
+    .btn:hover svg { transform: translate(3px, -3px); }
+    .btn:active { transform: scale(.98); }
+    .btn-primary { background: var(--gold); color: var(--ink); }
+    .btn-primary:hover { background: #ffd66a; }
+    .btn-ghost { border-color: var(--line-strong); color: var(--text); background: rgba(255,255,255,.02); }
+    .btn-ghost:hover { border-color: rgba(243,197,84,.6); color: var(--gold); }
+    .link-arrow { display: inline-flex; align-items: center; gap: 10px; font-weight: 500; text-decoration: none; color: var(--text); padding-bottom: 4px; background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .6s var(--ease), color .3s; }
+    .link-arrow:hover { background-size: 100% 1px; color: var(--gold); }
+    .link-arrow svg { width: 15px; height: 15px; }
+
+    /* Header */
+    .site-header { position: fixed; inset: 0 0 auto; z-index: 40; transition: background .5s var(--ease), border-color .5s var(--ease); border-bottom: 1px solid transparent; }
+    .site-header.scrolled { background: rgba(5, 8, 7, .8); backdrop-filter: blur(18px) saturate(1.4); -webkit-backdrop-filter: blur(18px) saturate(1.4); border-color: var(--line); }
+    .header-inner { height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+    .brand img { width: 40px; height: 40px; }
+    .brand-name { font-weight: 700; font-size: .95rem; letter-spacing: .01em; line-height: 1.15; }
+    .brand-name span { display: block; font: 400 .7rem/1.4 var(--mono); letter-spacing: .12em; color: var(--muted); }
+    .main-nav { display: flex; align-items: center; gap: 4px; }
+    .main-nav a { font-size: .9rem; color: #c5d1ca; text-decoration: none; padding: 8px 12px; border-radius: 6px; transition: color .3s, background .3s; }
+    .main-nav a:hover { color: var(--text); background: rgba(255,255,255,.05); }
+    .main-nav .nav-cta { margin-left: 10px; color: var(--ink); background: var(--gold); font-weight: 500; }
+    .main-nav .nav-cta:hover { background: #ffd66a; color: var(--ink); }
+    .menu-toggle { display: none; align-items: center; gap: 10px; padding: 10px 14px; border-radius: 6px; border: 1px solid var(--line-strong); background: rgba(5,8,7,.4); color: var(--text); font: 500 .9rem var(--sans); cursor: pointer; }
+    .menu-toggle svg { width: 18px; height: 18px; }
+    @media (max-width: 1120px) {
+      .navigation-ready .main-nav { display: none; }
+      .navigation-ready .menu-toggle:not([hidden]) { display: inline-flex; }
+    }
+    .site-menu { width: 100%; max-width: none; height: 100dvh; max-height: none; margin: 0; padding: 0; border: 0; background: rgba(5, 8, 7, .97); color: var(--text); }
+    .site-menu::backdrop { background: rgba(0,0,0,.6); }
+    .menu-content { width: var(--wrap); margin-inline: auto; padding: 18px 0 40px; display: flex; flex-direction: column; min-height: 100%; }
+    .menu-heading { display: flex; justify-content: space-between; align-items: center; color: var(--muted); }
+    .menu-close { display: inline-flex; align-items: center; gap: 10px; padding: 10px 14px; border-radius: 6px; border: 1px solid var(--line-strong); background: transparent; color: var(--text); font: 500 .9rem var(--sans); cursor: pointer; }
+    .menu-close svg { width: 18px; height: 18px; }
+    .site-menu h2 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+    .menu-pages { display: grid; margin-top: 40px; }
+    .menu-pages a { font-size: clamp(1.8rem, 7vw, 2.6rem); font-weight: 600; letter-spacing: -.03em; text-decoration: none; padding: 10px 0; border-bottom: 1px solid var(--line); opacity: 0; transform: translateY(16px); }
+    .site-menu[open] .menu-pages a { animation: menuIn .7s var(--ease) forwards; }
+    .site-menu[open] .menu-pages a:nth-child(2) { animation-delay: .04s; } .site-menu[open] .menu-pages a:nth-child(3) { animation-delay: .08s; } .site-menu[open] .menu-pages a:nth-child(4) { animation-delay: .12s; } .site-menu[open] .menu-pages a:nth-child(5) { animation-delay: .16s; } .site-menu[open] .menu-pages a:nth-child(6) { animation-delay: .2s; } .site-menu[open] .menu-pages a:nth-child(7) { animation-delay: .24s; } .site-menu[open] .menu-pages a:nth-child(8) { animation-delay: .28s; }
+    .menu-pages a[aria-current] { color: var(--gold); }
+    .menu-instagram { margin-top: auto; padding-top: 32px; color: var(--muted); text-decoration: none; }
+    @keyframes menuIn { to { opacity: 1; transform: none; } }
+
+    /* Hero */
+    .hero { position: relative; min-height: 100dvh; display: flex; flex-direction: column; padding-top: 76px; overflow: hidden; isolation: isolate; }
+    .hero::before { content: ""; position: absolute; inset: 0; z-index: -2; background:
+      radial-gradient(60% 55% at 72% 42%, rgba(57, 217, 138, .13), transparent 70%),
+      radial-gradient(40% 40% at 12% 90%, rgba(243, 197, 84, .07), transparent 70%),
+      var(--bg); }
+    .hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px); background-size: 64px 64px; mask-image: radial-gradient(80% 70% at 60% 40%, #000 30%, transparent 85%); -webkit-mask-image: radial-gradient(80% 70% at 60% 40%, #000 30%, transparent 85%); opacity: .7; }
+    .hero-inner { flex: 1; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); align-items: center; gap: clamp(32px, 5vw, 80px); padding-block: clamp(40px, 7vh, 96px); }
+    .hero h1 { font-size: clamp(3.1rem, 7vw, 6.4rem); font-weight: 650; letter-spacing: -.055em; line-height: .94; }
+    .hero h1 .accent { color: var(--gold); }
+    .hero-copy { margin-top: 28px; max-width: 34rem; font-size: clamp(1.05rem, 1.4vw, 1.2rem); color: #b9c6bf; line-height: 1.6; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
+    .hero-visual { position: relative; }
+    .hero-frame { position: relative; border-radius: 14px; padding: 6px; background: linear-gradient(160deg, rgba(255,255,255,.12), rgba(255,255,255,.02) 40%, rgba(57,217,138,.12)); box-shadow: 0 40px 120px -40px rgba(57, 217, 138, .28), 0 30px 60px -30px rgba(0,0,0,.8); }
+    .hero-frame-inner { position: relative; border-radius: 10px; overflow: hidden; background: #0a0f0c; aspect-ratio: 4 / 3.3; }
+    .hero-frame img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 58%; filter: saturate(.92) contrast(1.06) brightness(.92); transform: scale(1.04); animation: heroZoom 2.4s var(--ease) forwards; }
+    .hero-frame-inner::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(5,8,7,.68), transparent 32%, transparent 60%, rgba(5,8,7,.85)); pointer-events: none; }
+    @keyframes heroZoom { to { transform: scale(1); } }
+    .hud { position: absolute; inset: 0; pointer-events: none; z-index: 2; }
+    .hud-corner { position: absolute; width: 22px; height: 22px; border-color: var(--gold); border-style: solid; border-width: 0; }
+    .hud-corner.tl { top: 16px; left: 16px; border-top-width: 2px; border-left-width: 2px; }
+    .hud-corner.tr { top: 16px; right: 16px; border-top-width: 2px; border-right-width: 2px; }
+    .hud-corner.bl { bottom: 16px; left: 16px; border-bottom-width: 2px; border-left-width: 2px; }
+    .hud-corner.br { bottom: 16px; right: 16px; border-bottom-width: 2px; border-right-width: 2px; }
+    .hud-top { position: absolute; top: 22px; left: 50px; right: 50px; display: flex; justify-content: space-between; color: #f3f5e9; text-shadow: 0 1px 4px #050807; }
+    .rec { display: inline-flex; align-items: center; gap: 8px; }
+    .rec::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--signal); box-shadow: 0 0 12px var(--signal); animation: blink 1.8s infinite; }
+    @keyframes blink { 50% { opacity: .25; } }
+    .hud-bottom { position: absolute; left: 24px; right: 24px; bottom: 22px; margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); background: #29382f; border-radius: 9px; overflow: hidden; }
+    .hud-bottom div { padding: 10px 12px; }
+    .hud-bottom div + div { border-inline-start: 1px solid #d8e4d74d; }
+    .hud-bottom dt { color: var(--muted); font: 400 .64rem/1.3 var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+    .hud-bottom dd { margin: 3px 0 0; font: 500 .86rem/1.3 var(--sans); color: var(--text); }
+    .callout { position: absolute; z-index: 3; display: flex; align-items: center; gap: 10px; color: var(--text); pointer-events: none; }
+    .callout .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 5px rgba(243,197,84,.18); }
+    .callout .line { width: 40px; height: 1px; background: rgba(243,197,84,.7); }
+    .callout .tag { background: rgba(5,8,7,.82); border: 1px solid rgba(243,197,84,.35); padding: 6px 9px; border-radius: 4px; white-space: nowrap; }
+    .callout.c1 { top: 35%; left: 41%; }
+    .callout.c2 { top: 63%; left: 37%; }
+    .hero-meta { border-top: 1px solid var(--line); }
+    .hero-meta .wrap { display: grid; grid-template-columns: repeat(4, 1fr); margin-block: 0; }
+    .hero-meta div { padding: 20px 0; display: flex; flex-direction: column; gap: 4px; }
+    .hero-meta div + div { padding-left: 24px; box-shadow: -1px 0 0 var(--line); }
+    .hero-meta dt { color: var(--dim); }
+    .hero-meta dd { margin: 0; font-weight: 500; }
+
+    /* Sections */
+    section { position: relative; }
+    .section { padding-block: clamp(88px, 12vw, 160px); }
+    .section-head { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: clamp(24px, 5vw, 80px); align-items: end; margin-bottom: clamp(48px, 6vw, 80px); }
+    .section-head h2 { font-size: clamp(2.4rem, 5.2vw, 4.4rem); }
+    .section-head p { color: var(--muted); font-size: 1.1rem; max-width: 34rem; }
+    .muted { color: var(--muted); }
+
+    /* Robot */
+    .robot-shell { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: clamp(24px, 4vw, 56px); align-items: start; }
+    .version-tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; padding: 6px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; margin-bottom: 18px; }
+    .version-tabs button { appearance: none; border: 0; background: transparent; color: var(--muted); padding: 12px 10px; border-radius: 6px; font: 500 .95rem var(--sans); cursor: pointer; transition: background .4s var(--ease), color .4s; display: flex; flex-direction: column; align-items: flex-start; gap: 2px; text-align: left; }
+    .version-tabs button .mono { font-size: .66rem; color: var(--dim); }
+    .version-tabs button[aria-selected="true"] { background: var(--surface-2); color: var(--text); box-shadow: inset 0 0 0 1px var(--line-strong); }
+    .version-tabs button[aria-selected="true"] .mono { color: var(--gold); }
+    .version-tabs button:hover { color: var(--text); }
+    .robot-figure { margin: 0; border-radius: 14px; padding: 6px; background: linear-gradient(160deg, rgba(255,255,255,.1), rgba(255,255,255,.02) 50%); }
+    .robot-figure .img { border-radius: 10px; overflow: hidden; aspect-ratio: 4 / 3; background: #0a0f0c; position: relative; }
+    .robot-figure img { width: 100%; height: 100%; object-fit: cover; transition: opacity .5s var(--ease), transform 1.2s var(--ease); }
+    .robot-figure img.swap { opacity: 0; transform: scale(1.03); }
+    .robot-figure figcaption { padding: 14px 10px 8px; color: var(--muted); font-size: .9rem; }
+    .version-panel h3 { font-size: clamp(1.8rem, 3vw, 2.5rem); }
+    .version-panel > p { color: #b9c6bf; margin-top: 18px; }
+    .spec { margin: 32px 0 0; display: grid; }
+    .spec div { display: grid; grid-template-columns: 1fr auto; gap: 16px; padding: 14px 0; border-top: 1px solid var(--line); align-items: baseline; }
+    .spec div:last-child { border-bottom: 1px solid var(--line); }
+    .spec dt { color: var(--muted); font-size: .95rem; }
+    .spec dd { margin: 0; font: 500 .92rem var(--mono); color: var(--text); text-align: right; }
+    .lesson { margin-top: 24px; padding: 18px 20px; border-radius: 10px; background: rgba(243,197,84,.06); border: 1px solid rgba(243,197,84,.18); color: #e4dcc3; font-size: .95rem; }
+    .lesson strong { color: var(--gold); font-weight: 600; }
+    .robot-foot { margin-top: 32px; }
+
+    /* Record */
+    .record-list { border-top: 1px solid var(--line-strong); }
+    .record { display: grid; grid-template-columns: 120px minmax(0, 1.3fr) minmax(0, 1fr) auto; gap: 24px; align-items: center; padding: 30px 0; border-bottom: 1px solid var(--line-strong); text-decoration: none; transition: background .5s var(--ease), padding .5s var(--ease); }
+    a.record:hover { background: rgba(255,255,255,.025); padding-inline: 16px; }
+    .record .when { color: var(--dim); }
+    .record h3 { font-size: clamp(1.5rem, 2.6vw, 2.1rem); }
+    .record h3 .place { color: var(--gold); }
+    .record .event { color: var(--muted); }
+    .record .arrow { width: 44px; height: 44px; border-radius: 8px; border: 1px solid var(--line-strong); display: grid; place-items: center; transition: background .4s, border-color .4s, color .4s; }
+    a.record:hover .arrow { background: var(--gold); border-color: var(--gold); color: var(--ink); }
+    .record .arrow svg { width: 16px; height: 16px; }
+
+    /* Impact */
+    .impact { background: var(--bg-2); border-block: 1px solid var(--line); }
+    .numbers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+    .numbers div { background: var(--surface); padding: 28px 24px 26px; }
+    .numbers strong { display: block; font-size: clamp(2.4rem, 4.2vw, 3.6rem); font-weight: 650; letter-spacing: -.05em; line-height: 1; font-variant-numeric: tabular-nums; }
+    .numbers div > span { display: block; margin-top: 12px; color: var(--muted); font-size: .95rem; }
+    .bento { display: grid; grid-template-columns: repeat(12, 1fr); grid-auto-rows: 220px; gap: 16px; margin-top: 16px; }
+    .tile { position: relative; margin: 0; border-radius: 14px; overflow: hidden; background: var(--surface); border: 1px solid var(--line); }
+    .tile img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.4s var(--ease); }
+    .tile:hover img { transform: scale(1.04); }
+    figure.tile::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 40%, rgba(5,8,7,.9)); pointer-events: none; }
+    .tile .cap { position: absolute; left: 22px; right: 22px; bottom: 20px; z-index: 2; }
+    .tile .cap h3 { font-size: 1.35rem; letter-spacing: -.02em; }
+    .tile .cap p { color: #c3cec8; font-size: .92rem; margin-top: 6px; }
+    .t1 { grid-column: span 7; grid-row: span 2; }
+    .t2 { grid-column: span 5; }
+    .t3 { grid-column: span 5; }
+    .t4 { grid-column: span 4; }
+    .t5 { grid-column: span 8; }
+    .t-text { padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; background: linear-gradient(150deg, #1a2a20, var(--surface)); }
+    .t-text h3 { font-size: 1.6rem; }
+    .t-text p { color: var(--muted); margin-top: 10px; font-size: .95rem; }
+    .t-text .link-arrow { align-self: flex-start; }
+    .impact-foot { margin-top: 36px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; align-items: center; }
+
+    /* Team */
+    .team-hero { position: relative; border-radius: 14px; overflow: hidden; min-height: 560px; display: flex; align-items: flex-end; }
+    .team-hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; }
+    .team-hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(5,8,7,.92) 0%, rgba(5,8,7,.65) 40%, rgba(5,8,7,.05) 75%), linear-gradient(0deg, rgba(5,8,7,.6), transparent 40%); }
+    .team-copy { position: relative; z-index: 2; padding: clamp(28px, 5vw, 64px); max-width: 640px; }
+    .team-copy h2 { font-size: clamp(2.4rem, 5vw, 4.2rem); }
+    .team-copy p { color: #c8d3cc; margin-top: 20px; }
+    .team-copy .hero-actions { margin-top: 30px; }
+    .roles { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; margin-top: 16px; }
+    .role { background: var(--surface); padding: 24px 20px 26px; }
+    .role .mono { color: var(--gold); }
+    .role h3 { font-size: 1.2rem; letter-spacing: -.02em; margin-top: 26px; }
+    .role p { color: var(--muted); font-size: .9rem; margin-top: 8px; line-height: 1.5; }
+
+    /* Sponsors */
+    .sponsors { background: var(--paper); color: var(--ink); }
+    .sponsors .section-head p { color: #4c5a52; }
+    .logo-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: #d9ded8; border: 1px solid #d9ded8; border-radius: 14px; overflow: hidden; }
+    .logo-grid a { background: #fff; display: grid; place-items: center; padding: 28px 32px; min-height: 140px; }
+    .logo-grid img { max-height: 64px; width: auto; object-fit: contain; filter: grayscale(1); opacity: .75; transition: filter .5s var(--ease), opacity .5s var(--ease), transform .5s var(--ease); }
+    .logo-grid a:hover img { filter: none; opacity: 1; transform: scale(1.04); }
+    .sponsors .btn-dark { background: var(--ink); color: #fff; }
+    .sponsors .btn-dark:hover { background: var(--pine); }
+    .sponsors :focus-visible { outline-color: var(--pine); }
+    .sponsor-foot { margin-top: 36px; display: flex; flex-wrap: wrap; gap: 20px; justify-content: space-between; align-items: center; color: #4c5a52; }
+
+    /* CTA */
+    .cta { padding-block: clamp(96px, 12vw, 160px); text-align: center; overflow: hidden; isolation: isolate; }
+    .cta::before { content: ""; position: absolute; inset: 0; z-index: -1; background: radial-gradient(50% 60% at 50% 100%, rgba(57,217,138,.14), transparent 70%); }
+    .cta h2 { font-size: clamp(2.8rem, 7vw, 6rem); letter-spacing: -.055em; }
+    .cta p { color: var(--muted); margin: 22px auto 0; max-width: 34rem; font-size: 1.1rem; }
+    .cta .hero-actions { justify-content: center; }
+
+    footer { border-top: 1px solid var(--line); padding-block: 56px 40px; color: var(--muted); font-size: .92rem; }
+    .footer-grid { display: grid; grid-template-columns: 1.4fr repeat(3, 1fr); gap: 32px; }
+    .footer-grid h3 { font-size: .95rem; letter-spacing: 0; color: var(--text); margin-bottom: 14px; font-weight: 600; }
+    .footer-grid ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+    .footer-grid a { text-decoration: none; transition: color .3s; }
+    .footer-grid a:hover { color: var(--gold); }
+    .footer-brand .brand-name { color: var(--text); }
+    .footer-brand p { margin-top: 14px; max-width: 22rem; }
+    .footer-bottom { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; color: var(--dim); }
+    .footer-bottom a { text-decoration: none; }
+
+    /* Reveal */
+    .js .reveal { opacity: 0; transform: translateY(28px); transition: opacity 1s var(--ease), transform 1s var(--ease); }
+    .js .reveal.in { opacity: 1; transform: none; }
+    .reveal.d1 { transition-delay: .08s; } .reveal.d2 { transition-delay: .16s; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      .js .reveal { opacity: 1; transform: none; }
+      .menu-pages a { opacity: 1; transform: none; }
+      .hero-frame img { transform: none; }
+      html { scroll-behavior: auto; }
+    }
+
+    /* Responsive */
+    @media (max-width: 1020px) {
+      .hero-inner { grid-template-columns: 1fr; padding-top: 40px; }
+      .hero-visual { max-width: 680px; }
+      .section-head { grid-template-columns: 1fr; align-items: start; }
+      .robot-shell { grid-template-columns: 1fr; }
+      .numbers { grid-template-columns: repeat(2, 1fr); }
+      .roles { grid-template-columns: repeat(3, 1fr); }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .record { grid-template-columns: 90px minmax(0, 1fr) auto; row-gap: 6px; }
+      .record .event { grid-column: 2; grid-row: 2; }
+      .record .arrow { grid-column: 3; grid-row: 1 / span 2; }
+    }
+    @media (max-width: 720px) {
+      :root { --wrap: calc(100% - 32px); }
+      .header-inner { height: 68px; }
+      .hero { padding-top: 68px; }
+      .hero h1 { font-size: clamp(2.8rem, 13vw, 4rem); }
+      .hero-meta .wrap { grid-template-columns: 1fr 1fr; }
+      .hero-meta div { padding: 16px 0; }
+      .hero-meta div:nth-child(3) { padding-left: 0; box-shadow: none; }
+      .hero-meta div:nth-child(n+3) { border-top: 1px solid var(--line); }
+      .callout { display: none; }
+      .hud-bottom { grid-template-columns: 1fr 1fr; left: 16px; right: 16px; bottom: 16px; }
+      .hud-bottom div:last-child { display: none; }
+      .hud-top { left: 44px; right: 44px; font-size: .64rem; }
+      .bento { grid-template-columns: 1fr; grid-auto-rows: 260px; }
+      .t1, .t2, .t3, .t4, .t5 { grid-column: auto; grid-row: auto; }
+      .t-text { grid-row: auto; height: auto; }
+      .bento .t-text { min-height: 0; }
+      .numbers strong { font-size: 2.4rem; }
+      .numbers div { padding: 22px 18px; }
+      .roles { grid-template-columns: 1fr 1fr; }
+      .logo-grid { grid-template-columns: 1fr 1fr; }
+      .logo-grid a { padding: 20px; min-height: 110px; }
+      .logo-grid img { max-height: 48px; }
+      .team-hero { min-height: 700px; }
+      .team-hero img { height: 46%; object-position: 50% 30%; }
+      .team-hero::after { background: linear-gradient(0deg, var(--bg) 0%, var(--bg) 54%, rgba(5,8,7,.1) 72%, transparent 100%); }
+      .record { grid-template-columns: 1fr auto; padding: 24px 0; gap: 8px 16px; }
+      .record .when { grid-column: 1 / -1; grid-row: auto; }
+      .record h3 { grid-column: 1; }
+      .record .event { grid-column: 1; grid-row: auto; }
+      .record .arrow { grid-column: 2; grid-row: 2 / span 2; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .version-tabs button { padding: 10px 8px; font-size: .88rem; }
+      .spec dd { font-size: .82rem; }
+    }
+  </style>
+  <link rel="stylesheet" href="assets/forest-preview/hero.css">
+  <script src="assets/forest-preview/preview.js?v=6" defer></script>
+  <link rel="stylesheet" href="assets/evergreen-ui.css">
+  <link rel="stylesheet" href="assets/evergreen-nav.css">
+  <script src="assets/evergreen-nav.js" defer></script>
+  <link rel="stylesheet" href="assets/forest-preview/competition.css">
+  <link rel="stylesheet" href="assets/home-workshop.css">
+  <style>
+    /* Hero: pull the wave bridge up over the empty ground left when the forest layers drift up */
+    @media (prefers-reduced-motion: no-preference) {
+      .has-forest-motion .evergreen-home .home-forest-bridge { margin-top: -265px; }
+    }
+    @media (max-width: 680px) and (prefers-reduced-motion: no-preference) {
+      .has-forest-motion .evergreen-home .home-forest-bridge { margin-top: -175px; }
+    }
+    /* Competition history: calmer contour motion, count-up numbers, trophy confetti */
+    .shelf-contour { -webkit-mask-image: linear-gradient(90deg, transparent 0%, transparent 42%, #000 66%); mask-image: linear-gradient(90deg, transparent 0%, transparent 42%, #000 66%); }
+    @media (max-width: 710px) { .shelf-contour { -webkit-mask-image: linear-gradient(180deg, transparent 0%, transparent 55%, #000 80%); mask-image: linear-gradient(180deg, transparent 0%, transparent 55%, #000 80%); } }
+    @media (prefers-reduced-motion: no-preference) {
+      .shelf-contour .shelf-current { animation: shelfFlow 16s linear infinite; }
+    }
+    @keyframes shelfFlow { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -1; } }
+    .shelf-trophy { position: relative; }
+    .confetti-bit { position: absolute; left: 0; top: 0; width: 7px; height: 7px; pointer-events: none; z-index: 2; will-change: transform, opacity; }
+  </style>
+  <link rel="stylesheet" href="assets/evergreen-footer.css">
+  <script type="module" src="assets/evergreen-footer.js"></script>
 </head>
-<body id="top" class="hive-home">
-  <a class="skip" href="#about">Skip to team introduction</a>
-  <header class="site-header"><div class="wrap header-inner"><a class="brand" href="index.html" aria-label="Evergreen Dynamics home"><img src="evergreen-dynamics-logo.png?v=20261129-transparent" alt="" width="57" height="57"><div class="brand-name">EVERGREEN<span>DYNAMICS</span></div></a><nav class="main-nav" aria-label="Main navigation"><a href="about.html">Our team</a><a href="robot.html">Our robot</a><a href="workshop.html">Inside the Workshop</a><a href="seasons.html">Seasons</a><a href="community.html">Community</a><a href="sponsors.html">Sponsors</a><a href="tools.html" class="tool-link">Team toolbox</a></nav><button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="site-menu" aria-haspopup="dialog" aria-expanded="false" hidden><span>Menu</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div></header>
-  <dialog class="site-menu" id="site-menu" aria-labelledby="site-menu-title"><div class="menu-content"><div class="menu-heading"><p>Evergreen Dynamics · FTC 30316</p><button class="menu-close" type="button" autofocus><span>Close</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div><h2 id="site-menu-title">Explore our team.</h2><nav class="menu-pages" aria-label="All main pages"><a href="index.html" aria-current="page">Home</a><a href="about.html">Our team</a><a href="robot.html">Our robot</a><a href="workshop.html">Inside the Workshop</a><a href="seasons.html">Seasons</a><a href="community.html">Community</a><a href="sponsors.html">Sponsors</a><a href="tools.html">Team toolbox</a></nav><a class="menu-instagram" href="https://www.instagram.com/evergreendynamics/">Instagram · @evergreendynamics</a></div></dialog>
-  <main>
-    <section class="hero hive-hero" aria-labelledby="hero-title">
-      <div class="wrap hero-inner">
-        <div class="hive-introduction"><p class="eyebrow">Evergreen Dynamics · FTC 30316</p><h1 id="hero-title">Big ideas.<br><span>Busy builders.</span></h1><p class="hero-copy">We’re ten curious students building robots, trying big ideas, and sharing the fun of FIRST. Rooted in Richland, Washington. Growing together since 2025.</p><div class="actions"><a class="button" href="https://www.instagram.com/evergreendynamics/">Follow the buzz on Instagram</a><a class="secondary" href="about.html">Meet the Evergreens</a></div><p class="hive-motto">Rooted in teamwork. Powered by curiosity.</p></div>
-        <div class="hive-photo-scene"><svg class="flight-trail" viewBox="0 0 600 400" fill="none" aria-hidden="true"><path d="M9 274c-54-86 89-164 146-108s-21 93-38 46 85-113 179-101S440 27 553 41" stroke="currentColor" stroke-width="2" stroke-dasharray="5 8" stroke-linecap="round"/></svg><div class="hero-bee" aria-hidden="true"><img src="assets/home/evergreen-bee.svg" alt="" width="180" height="140"></div><figure class="hero-photo hive-snapshot"><span class="photo-sticker hive-greeting">Meet the hive!</span><img src="assets/team/team-together.webp" alt="Evergreen Dynamics students, coaches, and mentors together outdoors in their green team shirts" width="1600" height="1067" fetchpriority="high"><figcaption>10 students. One team. A community behind us.</figcaption></figure><span class="photo-sticker curiosity-sticker" aria-hidden="true">A little curious.<br>A lot of teamwork.</span><button class="bee-motion" type="button" aria-label="Pause decorative bee animation" aria-pressed="false" hidden>Pause bee</button></div>
-      </div>
-      <div class="identity"><div class="wrap identity-inner"><span><strong>FIRST</strong> Tech Challenge</span><span><strong>Richland, Washington</strong></span><span>Community-based · Established <strong>2025</strong></span></div></div>
-    </section>
-    <section class="wrap hive-explore" aria-labelledby="explore-title"><div class="hive-section-label"><p class="eyebrow">Come see what makes us buzz</p><h2 id="explore-title">Find your way around the hive.</h2></div><div class="hive-cards">
-      <a class="hive-card" href="about.html"><span class="hive-card-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="16" cy="10" r="4"/><path d="M8 26v-3a8 8 0 0 1 16 0v3M5 12a3 3 0 0 0 0 6m22-6a3 3 0 0 1 0 6M3 25v-2m26 2v-2"/></svg></span><div><h3>Meet the swarm</h3><p>The students, coaches, and mentors behind the robot.</p></div><span class="hive-card-arrow" aria-hidden="true">↗</span></a>
-      <a class="hive-card" href="robot.html"><span class="hive-card-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="6" y="9" width="20" height="17" rx="4"/><path d="M16 5v4M3 16h3m20 0h3M11 21h10"/><circle cx="12" cy="15" r="1"/><circle cx="20" cy="15" r="1"/><circle cx="16" cy="4" r="1"/></svg></span><div><h3>Our robot</h3><p>Big ideas become real hardware. Take a closer look.</p></div><span class="hive-card-arrow" aria-hidden="true">↗</span></a>
-      <a class="hive-card" href="community.html"><span class="hive-card-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 26 5 16a6 6 0 0 1 11-7 6 6 0 0 1 11 7ZM16 10v9m-4-4h8"/></svg></span><div><h3>See us in action</h3><p>Sharing FIRST, helping new teams, and giving back.</p></div><span class="hive-card-arrow" aria-hidden="true">↗</span></a>
-      <a class="hive-card" href="seasons.html"><span class="hive-card-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 28V5c7-5 10 5 18 0v13c-8 5-11-5-18 0M4 28h8"/></svg></span><div><h3>Follow our season</h3><p>Match moments, milestones, and what we learned.</p></div><span class="hive-card-arrow" aria-hidden="true">↗</span></a>
-    </div></section>
-    <section class="wrap buzz-feature" aria-labelledby="buzz-title" data-buzz-review-after="2026-12-13T00:00:00-08:00"><div class="buzz-copy"><p class="eyebrow">What’s buzzing?</p><h2 id="buzz-title" data-buzz-title>Next stop: Curie!</h2><p data-buzz-copy>We’re getting ready for the Curie League Tournament in Kennewick—our next chance to put our ideas to the test.</p><a class="text-link" href="seasons.html#biobuzz">Catch up on our BIOBUZZ season <span aria-hidden="true">↗</span></a></div><div class="buzz-date"><span>December</span><strong>12</strong><span>2026 · Kennewick</span></div></section>
-    <section class="wrap story" id="about" aria-labelledby="about-title">
-      <div><p class="eyebrow">Our team</p><h2 id="about-title">Small team.<br>Big hive energy.</h2></div>
-      <div class="story-copy"><p><strong>Evergreen Dynamics is a community-based robotics team in Richland, Washington.</strong> We compete as team 30316 in FIRST Tech Challenge, bringing together students with different interests through a shared challenge: design, build, and program a competition robot.</p><p>We established the team in 2025, our rookie season. Our experience in FIRST LEGO League helped lay the groundwork for this next chapter. Today, strategy, design, building, code, outreach, and driving all contribute to what we create together.</p><p>In our second season, four new members are learning alongside returning teammates. Students own focus areas, veterans support rookies, and everyone contributes to outreach and our engineering portfolio.</p><a class="text-link" href="about.html">Meet our students, coaches & mentors</a><p style="margin-top:16px"><a class="text-link" href="history.html">Discover our FLL roots</a></p></div>
-    </section>
-    <section class="approach" aria-labelledby="approach-title">
-      <div class="wrap">
-        <div class="section-intro"><div><p class="eyebrow">More than a robot</p><h2 id="approach-title">Different skills.<br>One busy team.</h2></div><p>A competition robot takes more than parts and code. These are the ways we work together to bring it to life.</p></div>
-        <div class="roles">
-          <article class="role"><h3>Strategy</h3><p>Understand the game, plan our approach, and help every match have a purpose.</p></article>
-          <article class="role"><h3>Design</h3><p>Explore possibilities and turn a promising idea into a mechanism we can build.</p></article>
-          <article class="role"><h3>Build</h3><p>Make, assemble, test, and refine the hardware that brings our design to the field.</p></article>
-          <article class="role"><h3>Code</h3><p>Connect software to motion, from driver control to autonomous routines.</p></article>
-          <article class="role"><h3>Outreach</h3><p>Share what we're learning and help others discover a place in robotics.</p></article>
-          <article class="role"><h3>Drive</h3><p>Practice together, communicate clearly, and put our robot and strategy to work.</p></article>
+<body id="top" class="evergreen-ui evergreen-home">
+  <script>document.documentElement.classList.add('js');</script>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <evergreen-navbar class="evergreen-header" role="banner"></evergreen-navbar>
+
+  <main id="main">
+    <!-- Team introduction -->
+    <div class="hero-journey">
+  <svg class="definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <symbol id="fir" viewBox="0 0 120 290">
+        <path d="M60 0c-5 27-14 50-28 69l17-5c-9 19-20 34-33 47l26-8c-11 22-23 38-38 52l30-8C22 168 12 185 0 194l36-6c-11 19-23 33-36 44 21-1 37-8 55-14l-2 72h15l-2-71c18 6 33 12 54 13-14-11-24-26-36-44l36 6c-12-10-24-28-34-47l30 8c-14-14-27-32-37-52l24 8C91 97 81 83 71 64l17 5C74 50 66 27 60 0Z" fill="currentColor"/>
+      </symbol>
+      <symbol id="arrow" viewBox="0 0 24 24">
+        <path d="M5 12h13m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="arrow-up-right" viewBox="0 0 24 24">
+        <path d="M6 18 18 6m-8 0h8v8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+    </defs>
+  </svg>
+      <section class="forest-hero" aria-labelledby="hero-title">
+        <picture class="team-picture" data-depth="55">
+          <img src="assets/team/team-together.webp" alt="Evergreen Dynamics students and mentors together in their green team shirts" width="1600" height="1067" fetchpriority="high">
+        </picture>
+        <div class="hero-shade"></div>
+        <div class="wrap forest-hero-inner">
+          <p class="eyebrow hero-location">Richland, Washington</p>
+          <h1 id="hero-title"><span class="hero-team-number">Team 30316</span> <span class="hero-team-name">Evergreen Dynamics</span></h1>
+          <p class="hero-intro">We’re a student team that designs, builds, and competes in FIRST Tech Challenge.</p>
+          <div class="hero-links">
+            <a class="button button-cream" href="about.html">Meet the team <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a class="button button-outline" href="robot.html">Our robots <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          </div>
+          <div class="hero-resources">
+            <a href="https://www.firstinspires.org/about"><span>What is <em>FIRST</em>?</span> <svg aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
+            <a href="sponsor-us.html">Sponsor the team <svg aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
+          </div>
+          <dl class="hero-facts">
+            <div><dt>FTC seasons</dt><dd>2</dd></div>
+            <div><dt>Competing since</dt><dd>2025</dd></div>
+          </dl>
+        </div>
+
+        <svg class="forest forest-far" data-depth="-54" viewBox="0 0 1440 310" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+          <path fill="currentColor" d="M0 207q120 0 248 48t264 37q140-14 265-14t312-71q171-67 351-53V510H0Z"/>
+          <use href="#fir" x="14" y="127" width="56" height="135"/><use href="#fir" x="76" y="175" width="39" height="94"/>
+          <use href="#fir" x="117" y="150" width="55" height="133"/><use href="#fir" x="198" y="212" width="34" height="82"/>
+          <use href="#fir" x="991" y="223" width="36" height="87"/><use href="#fir" x="1054" y="179" width="40" height="97"/>
+          <use href="#fir" x="1092" y="142" width="59" height="143"/><use href="#fir" x="1156" y="169" width="39" height="94"/>
+          <use href="#fir" x="1202" y="122" width="62" height="150"/><use href="#fir" x="1245" y="144" width="50" height="121"/>
+          <use href="#fir" x="1313" y="124" width="58" height="140"/><use href="#fir" x="1372" y="68" width="76" height="184"/>
+        </svg>
+        <div class="forest-mist" data-depth="-82" aria-hidden="true"></div>
+        <svg class="forest forest-mid" data-depth="-106" viewBox="0 0 1440 310" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+          <path fill="currentColor" d="M0 227q108-32 245 27t351 44q199-28 325-1t280-56q129-56 239-35V510H0Z"/>
+          <use href="#fir" x="-29" y="107" width="78" height="188"/><use href="#fir" x="26" y="142" width="65" height="157"/>
+          <use href="#fir" x="99" y="176" width="45" height="109"/><use href="#fir" x="161" y="211" width="38" height="92"/>
+          <use href="#fir" x="1138" y="205" width="44" height="106"/><use href="#fir" x="1207" y="154" width="56" height="135"/>
+          <use href="#fir" x="1294" y="147" width="54" height="131"/><use href="#fir" x="1354" y="99" width="78" height="188"/>
+        </svg>
+        <svg class="forest forest-near" data-depth="-162" viewBox="0 0 1440 310" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+          <path fill="currentColor" d="M0 262q115-20 238 25t383 13q133-28 272-4t286-18q137-52 261-65V510H0Z"/>
+          <use href="#fir" x="-56" y="108" width="109" height="263"/><use href="#fir" x="36" y="189" width="59" height="143"/>
+          <use href="#fir" x="90" y="217" width="46" height="111"/><use href="#fir" x="134" y="247" width="34" height="82"/>
+          <use href="#fir" x="1194" y="222" width="44" height="106"/><use href="#fir" x="1270" y="165" width="72" height="174"/>
+          <use href="#fir" x="1351" y="91" width="111" height="268"/>
+        </svg>
+        <svg class="forest-current" data-depth="-198" viewBox="0 0 1440 265" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+          <path class="forest-current-base" d="M-60 245c169 18 301-41 436-37s211 36 333 37 249-44 376-42 231 30 415-40M-60 255c169 18 301-41 436-37s211 36 333 37 249-44 376-42 231 30 415-40"/>
+          <path class="forest-current-trace" pathLength="1" d="M-60 245c169 18 301-41 436-37s211 36 333 37 249-44 376-42 231 30 415-40"/>
+          <g class="forest-dust" fill="#efd696">
+            <circle cx="36" cy="140" r="3"/><circle cx="88" cy="171" r="2"/><circle cx="132" cy="195" r="3"/>
+            <circle cx="348" cy="190" r="2"/><circle cx="480" cy="211" r="2.5"/><circle cx="669" cy="226" r="2"/>
+            <circle cx="827" cy="205" r="3"/><circle cx="984" cy="197" r="2"/><circle cx="1214" cy="177" r="2.5"/>
+            <circle cx="1309" cy="139" r="2"/><circle cx="1384" cy="105" r="3"/><circle cx="1421" cy="143" r="2"/>
+          </g>
+        </svg>
+        <svg class="forest-foreground" data-depth="-244" viewBox="0 0 1440 385" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+          <use href="#fir" x="-88" y="10" width="228" height="550"/>
+          <use href="#fir" x="30" y="185" width="127" height="307"/>
+          <use href="#fir" x="1322" y="115" width="158" height="382"/>
+          <use href="#fir" x="1388" y="-12" width="223" height="539"/>
+        </svg>
+        <a class="forest-cue" href="#season" aria-label="Scroll to seasons"><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </section>
+    </div>
+    <div class="home-forest-bridge"><svg class="landscape-bridge" viewBox="0 0 1440 202" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="#315a44" d="M0 43c201-14 330 118 564 110 278-9 483-154 876-39v88H0Z"/>
+        <path fill="#87a990" d="M0 81c201-14 330 109 564 101 278-9 483-154 876-39v59H0Z"/>
+        <path fill="#d4e3c9" d="M0 111c201-14 330 97 564 89 278-9 483-143 876-28v30H0Z"/>
+        <path fill="#f6f3e7" d="M0 136c201-14 330 74 564 66 278-9 483-116 876-3v3H0Z"/>
+        <path d="M0 55c206-17 329 115 565 107 278-9 482-153 875-38M0 67c206-17 329 115 565 107 278-9 482-153 875-38" fill="none" stroke="#cee4ca" stroke-opacity=".35"/>
+      </svg></div>
+
+    <section class="competition-history" id="season" aria-labelledby="competition-title">
+      <div class="wrap competition-shelf">
+        <svg class="shelf-contour" viewBox="0 0 1100 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <path d="M-80 150C31 173 61 54 201 66s145 95 305 86 258-103 387-91 155 61 279 12M-80 166C31 189 61 70 201 82s145 95 305 86 258-103 387-91 155 61 279 12M-80 182C31 205 61 86 201 98s145 95 305 86 258-103 387-91 155 61 279 12"/>
+          <path class="shelf-current" pathLength="1" d="M-80 166C31 189 61 70 201 82s145 95 305 86 258-103 387-91 155 61 279 12"/>
+        </svg>
+        <div class="shelf-results">
+          <h2 id="competition-title">Competition history</h2>
+          <p class="shelf-context">2026–27 · Through <time datetime="2026-11-21">Nov 21</time></p>
+          <dl class="shelf-stats">
+            <div><dt>Qual. record</dt><dd>8–4</dd></div>
+            <div><dt>Top alliance score</dt><dd>132</dd></div>
+            <div><dt>Best <abbr title="Non-penalty Offensive Power Rating">npOPR</abbr></dt><dd>51.92</dd></div>
+          </dl>
+          <div class="shelf-links">
+            <a href="seasons.html">Full season results <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <a href="https://ftcscout.org/teams/30316">FTCScout <svg aria-hidden="true"><use href="#arrow-up-right"/></svg></a>
+          </div>
+        </div>
+        <div class="shelf-awards">
+          <h3>Rookie season honors <span>2025–26</span></h3>
+          <ul class="shelf-trophies">
+            <li>
+              <a class="shelf-trophy trophy-amber" href="https://ftc-events.firstinspires.org/2025/USWACULT/awards">
+                <svg viewBox="0 0 120 124" aria-hidden="true"><use href="assets/forest-preview/trophies.svg#cup"/></svg>
+                <strong>Inspire Award <small>2nd</small></strong>
+                <span>Curie League Tournament</span>
+              </a>
+            </li>
+            <li>
+              <a class="shelf-trophy trophy-sage" href="https://ftc-events.firstinspires.org/2025/USWAMVSQ1/awards">
+                <svg viewBox="0 0 120 124" aria-hidden="true"><use href="assets/forest-preview/trophies.svg#spire"/></svg>
+                <strong>Connect Award <small>2nd</small></strong>
+                <span>Asimov Super Qualifier</span>
+              </a>
+            </li>
+          </ul>
         </div>
       </div>
     </section>
-    <section class="wrap robot-preview" aria-labelledby="robot-preview-title"><div><p class="eyebrow">Our BIOBUZZ engineering journey</p><h2 id="robot-preview-title">One season.<br>Three robot versions.</h2><p>From a pollen-and-nectar first build to a focused second robot, then a wider intake and adjustable shooter. Explore the photos, changes, and lessons behind versions 1.0, 2.0, and 3.0.</p><a class="text-link" href="robot.html">Follow the robot's evolution</a></div><figure class="robot-photo home-robot-photo"><span class="photo-sticker robot-sticker">Yes, we made that!</span><img src="assets/robot/versions/v3-img-2363-small.webp" srcset="assets/robot/versions/v3-img-2363-small.webp 640w, assets/robot/versions/v3-img-2363.webp 1600w" sizes="(max-width: 740px) calc(100vw - 36px), 45vw" alt="Version 3.0 of the Evergreen Dynamics BIOBUZZ robot" width="1600" height="1200" loading=lazy><figcaption>Version 3.0: the latest chapter of our BIOBUZZ build.</figcaption></figure></section>
-    <section class="wrap workshop-preview" aria-labelledby="workshop-preview-title"><div><p class="eyebrow">Inside the workshop / Student engineering stories</p><h2 id="workshop-preview-title">Our first custom metal parts.</h2><p>Easton and Lucy designed the foundation of our drivetrain, then made it shorter, more versatile, and easier to build on. Follow their journey from a season goal to custom aluminum parallel plates.</p><a class="text-link" href="workshop-parallel-plates.html">Read the parallel-plate story</a><p class="workshop-browse-link"><a class="text-link" href="workshop.html">Explore Inside the Workshop</a></p></div><a href="workshop-parallel-plates.html" tabindex="-1" aria-hidden="true"><img src="assets/robot/drive-pod.webp" alt="" width="510" height="388" loading="lazy"></a></section>
-    <section class="wrap community-section" aria-labelledby="community-title">
-      <div class="section-intro"><div><p class="eyebrow">Robotics beyond the field</p><h2 id="community-title">Sharing what we've learned.</h2></div><p>From helping a new FLL team find its footing to handing a child the robot controls, we want more people to see a place for themselves in STEM.</p></div>
-      <div class="community-grid">
-        <article class="community-card"><span class="photo-sticker community-sticker">Your turn!</span><img src="assets/team/kids-day-robot.webp" alt="Children and Evergreen Dynamics volunteers using robot controls at PNNL Take Your Kids to Work Day" width="750" height="1000" loading="lazy"><div class="copy"><p class="eyebrow">Hands-on discovery</p><h3>A first turn at the controls.</h3><p>At PNNL Take Your Kids to Work Day, families explored robotics through a drive-a-robot obstacle course. We also bring hands-on FIRST experiences to libraries and the Benton-Franklin County Fair.</p></div></article>
-        <article class="community-card"><span class="photo-sticker community-sticker">STEM is for everyone.</span><img src="assets/team/kids-day-team.webp" alt="Evergreen Dynamics team volunteers together outside at PNNL Kids Day" width="1000" height="750" loading="lazy"><div class="copy"><p class="eyebrow">Growing the FIRST community</p><h3>Learning it. Sharing it.</h3><p>We mentor FIRST LEGO League teams, share practical advice through Coaches Connect, and started the Agnesi League Hub so local teams can exchange dates, resources, and outreach ideas.</p></div></article>
+
+    <section class="hero home-feature" aria-labelledby="engineering-title">
+      <div class="wrap hero-inner">
+        <div>
+          <h2 id="engineering-title" class="reveal">Meet Douglas Fir.</h2>
+          <p class="hero-copy reveal d1">Our students designed, built, and programmed Douglas Fir for BIOBUZZ. Three iterations gave us a better drivetrain and a more reliable path from intake to shooter.</p>
+          <div class="hero-actions reveal d2">
+            <a class="btn btn-primary" href="#robot">Explore the robot builds <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></a>
+            <a class="btn btn-ghost" href="#software">See the software</a>
+          </div>
+        </div>
+        <div class="hero-visual reveal d2">
+          <div class="hero-frame">
+            <div class="hero-frame-inner">
+              <img src="assets/robot/versions/v2-img-2005.webp" alt="The Evergreen Dynamics BIOBUZZ robot with its 30316 number plate, showing the drivetrain motors, wiring and green 3D-printed parts" width="1600" height="1200" loading="lazy">
+              <div class="hud" aria-hidden="true">
+                <span class="hud-corner tl"></span><span class="hud-corner tr"></span><span class="hud-corner bl"></span><span class="hud-corner br"></span>
+                <div class="hud-top mono"><span class="rec">Douglas Fir</span><span>BIOBUZZ 26–27</span></div>
+                <dl class="hud-bottom">
+                  <div><dt>Drive</dt><dd>Mecanum</dd></div>
+                  <div><dt>Shooter</dt><dd>PIDF flywheel</dd></div>
+                  <div><dt>Vision</dt><dd>Limelight</dd></div>
+                </dl>
+              </div>
+            </div>
+          </div>
+          <div class="callout c1 mono" aria-hidden="true"><span class="dot"></span><span class="line"></span><span class="tag">3D-printed parts</span></div>
+          <div class="callout c2 mono" aria-hidden="true"><span class="dot"></span><span class="line"></span><span class="tag">Aluminum side plates</span></div>
+        </div>
       </div>
-      <div class="community-note"><strong>Selected as #FIRSTLikeAGirl ambassadors.</strong> We're helping more girls see themselves in robotics, leadership, and STEM.</div><p class="community-more"><a class="text-link" href="community.html">See our community & outreach in action</a></p>
+      <div class="hero-meta">
+        <dl class="wrap">
+          <div><dt class="mono">Team</dt><dd>FTC 30316</dd></div>
+          <div><dt class="mono">Based in</dt><dd>Richland, Washington</dd></div>
+          <div><dt class="mono">Founded</dt><dd>2025 · community team</dd></div>
+          <div><dt class="mono">Season</dt><dd>BIOBUZZ 2026–27</dd></div>
+        </dl>
+      </div>
     </section>
-    <section class="wrap sponsor-preview" aria-labelledby="sponsor-preview-title"><div><p class="eyebrow">Made possible by our sponsors</p><h2 id="sponsor-preview-title">Helping our ideas<br>take flight.</h2><p>Sponsor support helped us grow our parts inventory and build a second robot, giving more students—especially our coders—access to hardware for testing.</p></div><a class="button" href="sponsors.html">Thank you to our sponsors</a></section>
-    <section class="wrap connections" id="connect" aria-labelledby="connect-title">
-      <div class="section-intro"><div><p class="eyebrow">Follow our journey</p><h2 id="connect-title">See what we're building next.</h2></div><p>Students, families, sponsors, and fellow teams—you're invited to follow along.</p></div>
-      <article class="instagram"><div><p class="eyebrow">@evergreendynamics</p><h3>There’s always a little buzz.</h3><p>Get to know Evergreen Dynamics beyond this page. Follow our team as we build, learn, and take on the next challenge together.</p></div><a class="button" href="https://www.instagram.com/evergreendynamics/"><svg class="instagram-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg>Follow us on Instagram</a></article>
-      <aside class="toolbox" aria-labelledby="toolbox-title"><div><p class="eyebrow">For our team & fellow builders</p><h3 id="toolbox-title">The Evergreen toolbox</h3><p>Find the team dashboard, competition packing list, interview practice questions, and Agnesi Hub.</p></div><a class="button" href="tools.html">Open tools & resources</a></aside>
+
+    <!-- Robot -->
+    <section class="section" id="robot" aria-labelledby="robot-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="robot-title" class="reveal">One season.<br>Three robots.</h2>
+          <p class="reveal d1">Meet Douglas Fir, “Doug” for short. Every version kept what worked and rethought what didn’t. Pick a build to see what changed.</p>
+        </div>
+        <div class="robot-shell">
+          <div class="reveal">
+            <div class="version-tabs" role="tablist" aria-label="Robot versions">
+              <button type="button" role="tab" id="tab-v1" aria-controls="version-panel" aria-selected="false" data-version="v1" tabindex="-1"><span class="mono">V1.0</span>First build</button>
+              <button type="button" role="tab" id="tab-v2" aria-controls="version-panel" aria-selected="false" data-version="v2" tabindex="-1"><span class="mono">V2.0</span>Pollen focus</button>
+              <button type="button" role="tab" id="tab-v3" aria-controls="version-panel" aria-selected="true" data-version="v3"><span class="mono">V3.0</span>Latest</button>
+            </div>
+            <figure class="robot-figure">
+              <div class="img"><img id="version-img" src="assets/robot/versions/v3-img-2363.webp" alt="Version 3.0 chassis with the full-width intake roller and yellow pollen" width="1600" height="1200" loading="lazy"></div>
+              <figcaption id="version-caption">Version 3.0 with its new 14-inch parallel plates and full-width intake.</figcaption>
+            </figure>
+          </div>
+          <div class="version-panel reveal d1" id="version-panel" role="tabpanel" aria-labelledby="tab-v3" tabindex="0">
+            <h3 id="version-title">Make room to improve.</h3>
+            <p id="version-copy">Version 3.0 keeps the best of the first two builds and fixes what held them back: a wider intake, and a shooter that works from more of the field.</p>
+            <dl class="spec" id="version-spec">
+              <div><dt>Parallel plates</dt><dd>14 in, recessed motors</dd></div>
+              <div><dt>Intake</dt><dd>Full-width vector roller</dd></div>
+              <div><dt>Launch angle</dt><dd>Adjustable 65–85°</dd></div>
+              <div><dt>Transition motor</dt><dd>1150 RPM</dd></div>
+            </dl>
+            <p class="lesson" id="version-lesson"><strong>Why it changed:</strong> a raised transition sends shots out higher, over blocking robots.</p>
+            <div class="robot-foot"><a class="link-arrow" href="robot.html">See the full robot story <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-workshop" id="workshop" aria-labelledby="workshop-title">
+      <div class="wrap">
+        <div class="home-engineering-head">
+          <div>
+            <h2 id="workshop-title">Inside the workshop</h2>
+            <p>Explore the parts our students designed, fabricated, and refined.</p>
+          </div>
+          <a class="home-engineering-link" href="blog.html#workshop-stories">Read the build stories <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      <div class="home-parts">
+        <a class="home-part" href="workshop-parallel-plates.html">
+          <div class="home-part-image"><img src="assets/forest-preview/drivetrain.webp" alt="CAD render of green parallel drivetrain plates, wheels, and motors" loading="lazy" width="524" height="480"></div>
+          <div class="home-part-label"><div><h3>Drivetrain</h3><p>Custom aluminum parallel plates</p></div><svg aria-hidden="true"><use href="#arrow"/></svg></div>
+        </a>
+        <a class="home-part" href="workshop-intake-jam.html">
+          <div class="home-part-image"><img src="assets/forest-preview/intake.webp" alt="CAD render of the intake frame with its curved center channel" loading="lazy" width="640" height="356"></div>
+          <div class="home-part-label"><div><h3>Intake</h3><p>Picking up and guiding pollen</p></div><svg aria-hidden="true"><use href="#arrow"/></svg></div>
+        </a>
+        <a class="home-part" href="robot-biobuzz.html#version-3">
+          <div class="home-part-image"><img src="assets/forest-preview/transition.webp" alt="CAD render of the green curved transfer channel" loading="lazy" width="419" height="431"></div>
+          <div class="home-part-label"><div><h3>Transition</h3><p>Feeding game pieces to the shooter</p></div><svg aria-hidden="true"><use href="#arrow"/></svg></div>
+        </a>
+      </div>
+      </div>
+    </section>
+
+    <section class="home-software" id="software" aria-labelledby="software-title">
+      <div class="wrap">
+        <div class="home-engineering-head">
+          <div>
+            <h2 id="software-title">The software behind the robot</h2>
+            <p>Our code turns sensor readings and planned routes into actions the robot can repeat on the field.</p>
+          </div>
+        </div>
+        <div class="home-software-layout">
+          <ul class="home-software-tools" role="list">
+            <li><svg aria-hidden="true" viewBox="0 0 32 32"><use href="assets/forest-preview/software.svg#code"/></svg><div><h3>Java and the FTC SDK</h3><p>We build in Android Studio. Java handles driver controls, flywheel speed, and a virtual bumper that helps drivers avoid field obstacles.</p></div></li>
+            <li><svg aria-hidden="true" viewBox="0 0 32 32"><use href="assets/forest-preview/software.svg#path"/></svg><div><h3>Pedro Pathing</h3><p>We combine planned curves with Pinpoint odometry to track the robot’s position during autonomous.</p></div></li>
+            <li><svg aria-hidden="true" viewBox="0 0 32 32"><use href="assets/forest-preview/software.svg#vision"/></svg><div><h3>Limelight and AprilTags</h3><p>Vision helps the robot line up with the goal. Color sensors help tell our game pieces from the other alliance’s.</p></div></li>
+            <li><svg aria-hidden="true" viewBox="0 0 32 32"><use href="assets/forest-preview/software.svg#git"/></svg><div><h3>GitHub</h3><p>We track changes, review code together, and use version history to compare what worked during testing.</p></div></li>
+          </ul>
+          <figure class="home-route">
+            <svg aria-hidden="true" viewBox="0 0 430 232"><use href="assets/forest-preview/software.svg#field"/></svg>
+            <figcaption><strong>An autonomous route</strong><span>Illustrated example of a curved path with waypoints.</span></figcaption>
+          </figure>
+        </div>
+        <div class="home-software-links">
+          <a class="home-engineering-link" href="autos/index.html">Open the Auto Planner <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="home-engineering-link" href="sim/index.html">Try the driving simulator <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Record -->
+    <section class="section" aria-labelledby="record-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="record-title" class="reveal">A rookie season<br>that went further.</h2>
+          <p class="reveal d1">In DECODE, our first FTC season, we played four events, captained a playoff alliance and advanced to the Asimov Super Qualifier.</p>
+        </div>
+        <div class="record-list">
+          <a class="record reveal" href="seasons.html">
+            <span class="when mono">Dec 2025</span>
+            <h3>Inspire Award <span class="place">2nd place</span></h3>
+            <span class="event">Curie League Tournament · Liberty Lake, WA</span>
+            <span class="arrow" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+          </a>
+          <a class="record reveal" href="seasons.html">
+            <span class="when mono">Jan 2026</span>
+            <h3>Connect Award <span class="place">2nd place</span></h3>
+            <span class="event">Asimov Super Qualifier · Maple Valley, WA</span>
+            <span class="arrow" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+          </a>
+          <a class="record reveal" href="seasons.html">
+            <span class="when mono">Jan 2026</span>
+            <h3>248-point <span class="place">alliance win</span></h3>
+            <span class="event">Our top score of the season, with Quality Control</span>
+            <span class="arrow" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Impact -->
+    <section class="section impact" aria-labelledby="impact-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="impact-title" class="reveal">Robotics beyond<br>the field.</h2>
+          <p class="reveal d1">We go where families already are and put the controller in kids’ hands. We also help new teams get started across the Agnesi League.</p>
+        </div>
+        <div class="numbers reveal">
+          <div><strong data-count="9">9</strong><span>Outreach events</span></div>
+          <div><strong data-count="37">37</strong><span>FLL students mentored on 6 teams</span></div>
+          <div><strong><span data-count="139">139</span>K</strong><span>Instagram views</span></div>
+          <div><strong data-count="7">7</strong><span>Mentors in our network</span></div>
+        </div>
+        <div class="bento">
+          <figure class="tile t1 reveal"><img src="assets/outreach/kids-day-hero.webp" alt="Children trying the Evergreen Dynamics robot on a practice field at PNNL Take Your Kids to Work Day" width="1600" height="1200" loading="lazy"><figcaption class="cap"><h3>A first turn at the controls</h3><p>A drive-a-robot course at PNNL Take Your Kids to Work Day.</p></figcaption></figure>
+          <figure class="tile t2 reveal d1"><img src="assets/outreach/fll-launch-building.webp" alt="Young FLL students building with LEGO at the season launch" width="900" height="1200" loading="lazy" style="object-position:50% 35%"><figcaption class="cap"><h3>Mentoring FLL teams</h3><p>Including a rookie team at White Bluffs Elementary.</p></figcaption></figure>
+          <div class="tile t-text t3 reveal d2"><div><h3>#FIRSTLikeAGirl ambassadors</h3><p>We were selected to help more girls see themselves in robotics, leadership and STEM.</p></div><a class="link-arrow" href="community.html">Our outreach <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></a></div>
+          <div class="tile t-text t4 reveal"><div><h3>Agnesi League Hub</h3><p>A shared place for local teams to swap dates, resources and outreach ideas.</p></div><a class="link-arrow" href="agnesi_hub.html">Visit the hub <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></a></div>
+          <figure class="tile t5 reveal d1"><img src="assets/outreach/pendleton-field-volunteering.webp" alt="Evergreen Dynamics students volunteering at a FIRST LEGO League event" width="1280" height="960" loading="lazy"><figcaption class="cap"><h3>Volunteering at FLL events</h3><p>Field crew, emceeing and judging support at Pendleton.</p></figcaption></figure>
+        </div>
+        <div class="impact-foot reveal">
+          <p class="muted">We also run Coaches Connect, a session that helps new FLL coaches get ready.</p>
+          <a class="btn btn-ghost" href="community.html">See our community work</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team -->
+    <section class="section" aria-labelledby="team-title">
+      <div class="wrap">
+        <div class="team-hero reveal">
+          <img src="assets/team/team-together.webp" alt="Evergreen Dynamics students, coaches and mentors together outdoors in green team shirts" width="1600" height="1067" loading="lazy">
+          <div class="team-copy">
+            <h2 id="team-title">Ten students.<br>One busy team.</h2>
+            <p>We started in 2025, building on our FIRST LEGO League roots. This season, four new members are learning alongside returning teammates. Students own focus areas, veterans support rookies, and everyone helps with outreach and our engineering portfolio.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="about.html">Meet the team <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></a>
+              <a class="btn btn-ghost" href="history.html">Our FLL roots</a>
+            </div>
+          </div>
+        </div>
+        <div class="roles">
+          <article class="role reveal"><span class="mono">01</span><h3>Strategy</h3><p>Understand the game and give every match a plan.</p></article>
+          <article class="role reveal d1"><span class="mono">02</span><h3>Design</h3><p>Turn promising ideas into CAD we can build.</p></article>
+          <article class="role reveal d2"><span class="mono">03</span><h3>Build</h3><p>Make, assemble, test and refine the hardware.</p></article>
+          <article class="role reveal"><span class="mono">04</span><h3>Code</h3><p>Connect software to motion, from driver control to autonomous.</p></article>
+          <article class="role reveal d1"><span class="mono">05</span><h3>Outreach</h3><p>Share what we learn and grow the FIRST community.</p></article>
+          <article class="role reveal d2"><span class="mono">06</span><h3>Drive</h3><p>Practice together and put the strategy to work.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sponsors -->
+    <section class="section sponsors" aria-labelledby="sponsor-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="sponsor-title" class="reveal">Built with help<br>from our sponsors.</h2>
+          <p class="reveal d1">Sponsor support grew our parts inventory and paid for a second robot. That gives more students, especially our coders, real hardware to test on.</p>
+        </div>
+        <div class="logo-grid reveal">
+          <a href="sponsors.html"><img src="assets/sponsors/cadwell-industries.webp" alt="Cadwell Industries" loading="lazy" width="595" height="130"></a>
+          <a href="sponsors.html"><img src="assets/sponsors/benton-rea.webp" alt="Benton REA" loading="lazy" width="789" height="197"></a>
+          <a href="sponsors.html"><img src="assets/sponsors/first-washington.webp" alt="FIRST Washington" loading="lazy" width="663" height="360"></a>
+          <a href="sponsors.html"><img src="assets/sponsors/american-chemical-society.webp" alt="American Chemical Society" loading="lazy" width="623" height="198"></a>
+          <a href="sponsors.html"><img src="assets/sponsors/tri-city-water-follies.webp" alt="Tri-City Water Follies" loading="lazy" width="800" height="251"></a>
+          <a href="sponsors.html"><img src="assets/sponsors/mod-pizza.webp" alt="MOD Pizza" loading="lazy" width="373" height="360"></a>
+          <a href="sponsors.html"><img src="assets/sponsors/papa-johns.webp" alt="Papa Johns" loading="lazy" width="800" height="148"></a>
+          <a href="sponsors.html"><img src="assets/sponsors/numerica-credit-union.webp" alt="Numerica Credit Union" loading="lazy" width="647" height="360"></a>
+        </div>
+        <div class="sponsor-foot reveal">
+          <p>Thank you for investing in our students.</p>
+          <a class="btn btn-dark" href="sponsors.html">Meet our sponsors <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta" aria-labelledby="cta-title">
+      <div class="wrap">
+        <h2 id="cta-title" class="reveal">Follow the build.</h2>
+        <p class="reveal d1">See new mechanisms, match days and outreach on Instagram. Teammates and fellow teams can find our tools and guides in the toolbox.</p>
+        <div class="hero-actions reveal d2">
+          <a class="btn btn-primary home-instagram" href="https://www.instagram.com/evergreendynamics/">
+            <svg class="home-instagram-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg>
+            @evergreendynamics
+            <svg class="home-instagram-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="tools.html">Open the team toolbox</a>
+        </div>
+      </div>
     </section>
   </main>
-  <footer><div class="wrap footer-inner"><span><strong>EVERGREEN DYNAMICS</strong> · FTC #30316</span><a href="https://www.instagram.com/evergreendynamics/">Instagram · @evergreendynamics</a><a href="about.html">About our team</a><a href="robot.html">Our robot</a><a href="workshop.html">Inside the Workshop</a><a href="seasons.html">Our seasons</a><a href="community.html">Community & outreach</a><a href="sponsors.html">Our sponsors</a><a href="tools.html">Tools & resources</a></div></footer>
+
+  <footer class="evergreen-footer" data-evergreen-footer><div class="ef-fallback"><a href="index.html">Evergreen Dynamics</a></div></footer>
+
+  <script>
+  (() => {
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // Reveal on scroll, with count-up numbers
+    const countUp = el => {
+      const target = Number(el.dataset.count);
+      if (reduce || !target) return;
+      const start = performance.now(), dur = 1200;
+      const tick = now => {
+        const p = Math.min((now - start) / dur, 1);
+        el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
+        if (p < 1) requestAnimationFrame(tick);
+      };
+      el.textContent = '0';
+      requestAnimationFrame(tick);
+    };
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('in');
+        entry.target.querySelectorAll('[data-count]').forEach(countUp);
+        io.unobserve(entry.target);
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+    // Robot version tabs
+    const versions = {
+      v1: {
+        img: 'assets/robot/versions/v1-img-1766.webp', alt: 'Version 1.0 of the robot on the competition field with its blue 30316 number plate',
+        caption: 'Version 1.0 on the field: our first pollen-and-nectar robot.',
+        title: 'Prove the core idea.',
+        copy: 'Our first BIOBUZZ robot collected both pollen and nectar with a surgical-tubing intake, then launched them with a compliant underhand shooter.',
+        spec: [['Intake', 'Surgical tubing'], ['Shooter', 'Compliant underhand'], ['Drive motors', '312 RPM + bevel gears'], ['Side plates', 'First custom aluminum']],
+        label: 'What we learned:', lesson: 'The shooter springs were too tight for nectar, and loose game pieces caused misfires.'
+      },
+      v2: {
+        img: 'assets/robot/versions/v2-img-2005.webp', alt: 'Version 2.0 of the robot with its red 30316 number plate',
+        caption: 'Version 2.0: a pollen-only robot built for control.',
+        title: 'Control the game piece.',
+        copy: 'Version 2.0 went pollen-only. A front blocker kept nectar out, and a tight transition gave every pollen a defined path to the shooter.',
+        spec: [['Capacity', '4 pollen max'], ['Intake', '48 mm hook kickers'], ['Transition', '48 mm gecko wheels'], ['Software', 'Virtual bumpers']],
+        label: 'What we learned:', lesson: 'The transition could overpower the gate servos, so the first shot was sometimes inconsistent.'
+      },
+      v3: {
+        img: 'assets/robot/versions/v3-img-2363.webp', alt: 'Version 3.0 chassis with the full-width intake roller and yellow pollen',
+        caption: 'Version 3.0 with its new 14-inch parallel plates and full-width intake.',
+        title: 'Make room to improve.',
+        copy: 'Version 3.0 keeps the best of the first two builds and fixes what held them back: a wider intake, and a shooter that works from more of the field.',
+        spec: [['Parallel plates', '14 in, recessed motors'], ['Intake', 'Full-width vector roller'], ['Launch angle', 'Adjustable 65–85°'], ['Transition motor', '1150 RPM']],
+        label: 'Why it changed:', lesson: 'A raised transition sends shots out higher, over blocking robots.'
+      }
+    };
+    const tabs = [...document.querySelectorAll('[role="tab"]')];
+    const panel = document.getElementById('version-panel');
+    const img = document.getElementById('version-img');
+    const specEl = document.getElementById('version-spec');
+    const lessonEl = document.getElementById('version-lesson');
+    const show = (key, focus) => {
+      const v = versions[key];
+      tabs.forEach(t => {
+        const on = t.dataset.version === key;
+        t.setAttribute('aria-selected', String(on));
+        t.tabIndex = on ? 0 : -1;
+        if (on) { panel.setAttribute('aria-labelledby', t.id); if (focus) t.focus(); }
+      });
+      document.getElementById('version-title').textContent = v.title;
+      document.getElementById('version-copy').textContent = v.copy;
+      document.getElementById('version-caption').textContent = v.caption;
+      specEl.replaceChildren(...v.spec.map(([k, val]) => {
+        const row = document.createElement('div'), dt = document.createElement('dt'), dd = document.createElement('dd');
+        dt.textContent = k; dd.textContent = val; row.append(dt, dd); return row;
+      }));
+      const strong = document.createElement('strong');
+      strong.textContent = v.label;
+      lessonEl.replaceChildren(strong, ' ' + v.lesson);
+      if (img.getAttribute('src') !== v.img) {
+        img.classList.add('swap');
+        const pre = new Image();
+        pre.onload = () => { img.src = v.img; img.alt = v.alt; requestAnimationFrame(() => img.classList.remove('swap')); };
+        pre.src = v.img;
+      }
+    };
+    tabs.forEach((t, i) => {
+      t.addEventListener('click', () => show(t.dataset.version));
+      t.addEventListener('keydown', e => {
+        if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+        e.preventDefault();
+        const n = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
+        show(n.dataset.version, true);
+      });
+    });
+  })();
+  </script>
+<script>
+(() => {
+  const shelf = document.querySelector('.competition-shelf');
+  if (!shelf) return;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const ease = t => 1 - Math.pow(1 - t, 3);
+
+  // Count-up for the stat numbers (keeps the final text for no-JS and reduced motion).
+  const stats = [...shelf.querySelectorAll('.shelf-stats dd')].map(el => {
+    const final = el.textContent.trim();
+    const parts = final.split(/(\d+(?:\.\d+)?)/).filter(Boolean);
+    return {el, final, parts};
+  });
+  function countUp({el, final, parts}, delay) {
+    const nums = parts.map(p => /^\d/.test(p) ? {v: parseFloat(p), d: (p.split('.')[1] || '').length} : null);
+    const start = performance.now() + delay, dur = 1400;
+    el.style.minWidth = el.offsetWidth + 'px';
+    function tick(now) {
+      const t = Math.min(Math.max((now - start) / dur, 0), 1), e = ease(t);
+      el.textContent = parts.map((p, i) => nums[i] ? (nums[i].v * e).toFixed(nums[i].d) : p).join('');
+      if (t < 1) requestAnimationFrame(tick); else el.textContent = final;
+    }
+    requestAnimationFrame(tick);
+  }
+
+  // A small burst of confetti squares from each trophy card.
+  function confetti(card, delay) {
+    const colors = ['#f6bc67', '#ffd66a', '#285e47', '#87a990', '#f6f3e7'];
+    const box = card.getBoundingClientRect();
+    for (let i = 0; i < 16; i++) {
+      const bit = document.createElement('i');
+      bit.className = 'confetti-bit';
+      bit.style.background = colors[i % colors.length];
+      bit.style.left = (box.width * (.3 + Math.random() * .4)) + 'px';
+      bit.style.top = (box.height * .35) + 'px';
+      card.appendChild(bit);
+      const dx = (Math.random() - .5) * box.width * .9, up = 30 + Math.random() * 60, fall = 40 + Math.random() * 50;
+      const spin = (Math.random() - .5) * 540;
+      const anim = bit.animate([
+        {transform: 'translate(0,0) rotate(0deg) scale(.6)', opacity: 0},
+        {transform: `translate(${dx * .5}px,${-up}px) rotate(${spin * .5}deg) scale(1)`, opacity: 1, offset: .35},
+        {transform: `translate(${dx}px,${fall}px) rotate(${spin}deg) scale(.8)`, opacity: 0}
+      ], {duration: 1300 + Math.random() * 500, delay: delay + Math.random() * 200, easing: 'cubic-bezier(.22,.8,.3,1)', fill: 'both'});
+      anim.onfinish = () => bit.remove();
+    }
+  }
+
+  if (reduce || !('IntersectionObserver' in window)) return;
+  stats.forEach(s => { s.el.textContent = s.parts.map(p => /^\d/.test(p) ? (0).toFixed((p.split('.')[1] || '').length) : p).join(''); });
+  new IntersectionObserver((entries, io) => {
+    if (!entries.some(e => e.isIntersecting)) return;
+    io.disconnect();
+    stats.forEach((s, i) => countUp(s, i * 150));
+    shelf.querySelectorAll('.shelf-trophy').forEach((c, i) => confetti(c, 700 + i * 250));
+  }, {threshold: .45}).observe(shelf);
+})();
+</script>
 </body>
 </html>

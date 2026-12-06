@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="inventory" viewBox="0 0 112 84">
+    <g stroke="#3d6d54" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="m12 36 26-15 63 12-26 19Z" fill="#e5efd9"/>
+      <path d="m12 36 12 30 55 10-4-24Z" fill="#9abfa1"/>
+      <path d="m75 52 26-19-8 28-14 15Z" fill="#74a68d"/>
+      <path d="m20 38 21-11 50 9-19 12Z" fill="#65977b"/>
+      <path d="m30 48 5 12m9-10 5 13m10-10 4 13" fill="none"/>
+      <path d="m45 23 2-5 6-1 2-4 6 1 2 5 6 2 5-2 4 4-1 5 4 4-1 5-6 2-3 5-7 1-3-4-7-1-5 2-4-4 2-5-3-5Z" fill="#efcf86"/>
+      <ellipse cx="62" cy="29" rx="7" ry="6" fill="#fbf0ca"/>
+      <path d="m30 31 11 9-4 6-13-9Z" fill="#f4e1ae"/>
+      <path d="m75 37 14 3-5 4-13-3Z" fill="#e7bd74"/>
+      <path d="M85 16h13m-6.5-6.5v13" fill="none"/>
+    </g>
+  </symbol>
+  <symbol id="chassis" viewBox="0 0 112 84">
+    <defs>
+      <linearGradient id="chassis-steel" x2="0%" y2="100%">
+        <stop stop-color="#f1f1d9"/>
+        <stop offset="1" stop-color="#88a796"/>
+      </linearGradient>
+      <radialGradient id="chassis-pollen" cx="32%" cy="27%" r="75%">
+        <stop stop-color="#fff2ae"/>
+        <stop offset=".67" stop-color="#ebc65a"/>
+        <stop offset="1" stop-color="#b8862d"/>
+      </radialGradient>
+      <pattern id="chassis-perforations" width="4" height="4" patternUnits="userSpaceOnUse">
+        <circle cx="2" cy="2" r=".7" fill="#9cac9b"/>
+      </pattern>
+      <g id="chassis-ball">
+        <circle r="10.2" fill="url(#chassis-pollen)" stroke="#a37a37" stroke-width=".8"/>
+        <path d="M-7-5a8 8 0 0 1 8-3" fill="none" stroke="#fff5c1" stroke-width="1.1" stroke-linecap="round"/>
+        <g fill="#9c742d">
+          <ellipse cx="-4" cy="-2" rx="1.3" ry="1.5"/><ellipse cx="2" cy="-4" rx="1.2" ry="1.25"/>
+          <ellipse cx="4" cy="2" rx="1.5" ry="1.6"/><ellipse cx="-2" cy="5" rx="1.3" ry="1.5"/>
+          <ellipse cx="1" cy="8" rx="1.2" ry=".7"/>
+        </g>
+      </g>
+    </defs>
+    <path d="m5 59 66-21 37 15-65 25Z" fill="#e1d7b9"/>
+    <path d="m15 64 64-20 19 7-62 23Z" fill="#726747" opacity=".27"/>
+    <g stroke="#354c42" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round">
+      <path d="m7 31 63-19 29 16-65 20Z" fill="#526b60"/>
+      <path d="m16 32 54-16 19 12-55 17Z" fill="#273a34"/>
+      <path d="m41 28 41-12 2 13-41 13Z" fill="#506458"/>
+      <path d="m42 30 37-11 1 8-37 12Z" fill="url(#chassis-perforations)" stroke="none"/>
+      <path d="m7 31 27 17v17L7 50Z" fill="#475951"/>
+      <path d="m9 34 22 15v12L9 49Z" fill="url(#chassis-perforations)" stroke="none"/>
+      <path d="m34 48 65-20v19L34 67Z" fill="#3c4c44"/>
+      <path d="m38 58 63-19v14L38 73Z" fill="#283c34"/>
+      <path d="m18 35 10-3 11 5-10 4Z" fill="url(#chassis-steel)"/>
+      <path d="m45 23 8-2 10 4-9 3Z" fill="url(#chassis-steel)"/>
+      <path d="M26 32c5-10 12-3 21-9m-14 12c4-6 10-3 20-8" fill="none" stroke="#a55d48"/>
+      <path d="m29 50 1-16 13-4v14m48-13 1-15 11-3v15" fill="none" stroke="#546e60" stroke-width="4.2"/>
+      <path d="m29 50 1-16 13-4v14m48-13 1-15 11-3v15" fill="none" stroke="url(#chassis-steel)" stroke-width="2.8"/>
+      <path d="m31 35 10-3m52-15 8-2" fill="none" stroke="#eef0d7" stroke-dasharray=".1 2.4"/>
+      <path d="m24 47 77-23" fill="none" stroke="#a3b7a6" stroke-width="2.8"/>
+    </g>
+    <use href="#chassis-ball" x="51" y="64"/>
+    <use href="#chassis-ball" x="69" y="59"/>
+    <g transform="translate(31 46) rotate(-17)" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="0" y="-5.8" width="68" height="11.6" rx="5" fill="#34483f" stroke="#23362f" stroke-width="1.2"/>
+      <path d="M7-5 2 4m10-9-6 10m11-10-6 10m11-10-6 10m11-10-6 10m11-10-6 10m25-10-6 10m11-10-6 10m11-10-6 10m11-9-6 9" fill="none" stroke="#82998a" stroke-width="1"/>
+      <path d="M32-5v10m4-10v10m4-10v10m4-10v10" fill="none" stroke="#c1cebb" stroke-width="2"/>
+      <ellipse cx="1.5" cy="0" rx="2.3" ry="4.6" fill="#718c7d" stroke="#34483f" stroke-width="1"/>
+    </g>
+  </symbol>
+  <symbol id="programming" viewBox="0 0 112 84">
+    <g stroke="#3e6a54" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="15" y="15" width="67" height="45" rx="5" fill="#a4c6a7"/>
+      <rect x="20" y="20" width="57" height="35" rx="2.5" fill="#eef2dc"/>
+      <path d="m20 60-12 8q1 6 6 6h69q6 0 6-6l-11-8Z" fill="#d4e6cc"/>
+      <path d="M15 68h67m-40-6h15M32 31l-6 6 6 6m15-12 6 6-6 6m-7-15-4 17" fill="none"/>
+      <path d="M60 32h10m-10 6h7m-7 6h10" fill="none" stroke="#8bad8d"/>
+      <path d="M83 55c20 0 22-17 11-26" fill="none" stroke-dasharray="3 3"/>
+      <circle cx="94" cy="21" r="10" fill="#f2d18a"/>
+      <path d="m90 21 3 3 6-7" fill="none"/>
+    </g>
+  </symbol>
+</svg>

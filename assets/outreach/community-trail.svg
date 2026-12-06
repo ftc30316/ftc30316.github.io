@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="landscape" viewBox="0 0 720 375">
+    <defs>
+      <linearGradient id="valley-sky" x2="0%" y2="100%">
+        <stop stop-color="#e5eddf"/><stop offset="1" stop-color="#f2f1e2" stop-opacity=".25"/>
+      </linearGradient>
+      <g id="valley-fir">
+        <path d="m0 0 9 20-4-1 9 13-6-1 9 12H2v7h-4v-7h-15l9-12-6 1 9-13-4 1Z" fill="currentColor"/>
+      </g>
+    </defs>
+    <path d="M0 0h720v375H0z" fill="url(#valley-sky)"/>
+    <circle cx="526" cy="119" r="50" fill="#ebca86"/>
+    <path d="M0 248 111 169l59 31 131-87 65 43 41-24 145 83 88-30 80 53v137H0Z" fill="#c7dbc3"/>
+    <path d="m0 261 81-33 95 29 144-53 88 30 70-34 100 45 142-19v149H0Z" fill="#aecbb0"/>
+    <path d="M0 306c87-50 148-40 214-27 75 14 121 2 193-34 89-44 174 41 313 7v123H0Z" fill="#91b59c"/>
+    <path d="M0 341c150 12 243-72 386-62 56 4 141 52 200 59 51 6 97-14 134-34v71H0Z" fill="#6f9d83"/>
+    <path d="M0 364c71-33 131-40 217-30 97 11 164 35 235 26 97-13 147-26 268 4v11H0Z" fill="#527e69"/>
+    <g fill="none" stroke="#e5edda" stroke-width="1.25" opacity=".78">
+      <path d="M70 326c115 29 153-36 268-33 102 3 126 65 255 63"/>
+      <path d="M56 335c115 30 168-24 279-27 103-3 125 53 242 56"/>
+      <path d="M45 345c113 24 179-25 285-25 91 0 127 46 222 50"/>
+      <path d="M32 353c113 25 186-25 291-22 88 3 115 41 205 42"/>
+    </g>
+    <g color="#376752">
+      <use href="#valley-fir" transform="translate(25 287) scale(1.15)"/>
+      <use href="#valley-fir" transform="translate(56 302) scale(.72)"/>
+      <use href="#valley-fir" transform="translate(676 282) scale(1.35)"/>
+      <use href="#valley-fir" transform="translate(704 310) scale(.9)"/>
+    </g>
+    <path d="M68 356c96-8 111-58 197-59 67-1 103 35 165 22s78-32 159-24" fill="none" stroke="#f3daa2" stroke-width="2" stroke-dasharray="4 7" stroke-linecap="round"/>
+    <g fill="#f3daa2" stroke="#527e69" stroke-width="2"><circle cx="68" cy="356" r="5"/><circle cx="265" cy="297" r="5"/><circle cx="589" cy="295" r="5"/></g>
+  </symbol>
+
+  <symbol id="spark" viewBox="0 0 48 48">
+    <g stroke="#754d26" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m16 27-4 15 8-4 4 4 1-13m7-2 5 14-8-3-4 4-1-13" fill="#cc8a55"/>
+      <path d="m24 7 5 3 6 1 2 6 3 6-4 5-2 6-6 1-4 3-5-3-6-1-2-6-4-5 3-6 2-6 6-1Z" fill="#f1cf82"/>
+      <circle cx="24" cy="22" r="9.2" fill="#fff1c8"/>
+      <path d="m24 15 2 4.5 5 .5-3.8 3.3 1 5-4.2-2.6-4.2 2.6 1-5-3.8-3.3 5-.5Z" fill="#d99750"/>
+      <path d="M5 9v6m-3-3h6m34 16v6m-3-3h6" fill="none"/>
+    </g>
+  </symbol>
+  <symbol id="book" viewBox="0 0 48 48">
+    <g stroke="#30634e" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7 15q8-4 17 2 9-6 17-2v22q-8-3-17 2-9-5-17-2Z" fill="#91b69a"/>
+      <path d="M10 12q8-3 14 3 6-6 14-3v21q-8-1-14 4-6-5-14-4Z" fill="#fbf4dc"/>
+      <path d="M24 15v21m-10-18q4 0 7 2m-7 3q4 0 7 2m-7 3q4 0 7 2m7-10q3-2 6-2m-6 7q3-2 6-2m-6 7 3-1" fill="none"/>
+      <path d="m36 32 7-15 3 2-7 15-4 2Z" fill="#edc677"/>
+      <path d="m36 32 3 2m-3-24 2-4m-6 3V5" fill="none"/>
+    </g>
+  </symbol>
+  <symbol id="robot" viewBox="0 0 48 48">
+    <g stroke="#29594d" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="m8 23 19-8 13 5-18 9Z" fill="#d9ead1"/>
+      <path d="m8 23 14 6v11L8 34Z" fill="#8cb69e"/><path d="m22 29 18-9v12l-18 8Z" fill="#5a9380"/>
+      <path d="m16 21 2-9 15-3 4 10-15 7Z" fill="#f0d191"/>
+      <path d="m18 12 4 14m1-14 3 11m2-12 3 10m2-11 2 9M33 9l2-4h5" fill="none"/>
+      <ellipse cx="11" cy="34" rx="3.5" ry="5.5" fill="#3c6256"/><ellipse cx="19" cy="37" rx="3.5" ry="5.5" fill="#3c6256"/>
+      <ellipse cx="29" cy="37" rx="3.5" ry="5.5" fill="#3c6256"/><ellipse cx="39" cy="31" rx="3.5" ry="5.5" fill="#3c6256"/>
+      <path d="m11 32 1 4m7-1 1 4m10-4-2 4m12-10-2 4" stroke="#bce0c6"/>
+    </g>
+  </symbol>
+  <symbol id="controller" viewBox="0 0 48 48">
+    <g stroke="#385747" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M24 17v-5c0-4 11-2 10-7" fill="none"/>
+      <path d="M14 17h20c5 0 7 5 9 11l2 6c.5 5-4 7-8 4l-8-7H19l-8 7c-4 3-8.5 1-8-4l2-6c2-6 4-11 9-11Z" fill="#a2c6a4"/>
+      <path d="M12 22h4v4h4v4h-4v4h-4v-4H8v-4h4Z" fill="#f5e9c5"/>
+      <path d="M19 21h9" stroke="#e6f1de"/>
+      <circle cx="35" cy="23" r="2" fill="#ecc87f"/><circle cx="39" cy="27" r="2" fill="#ecaa75"/><circle cx="35" cy="31" r="2" fill="#d8e8c9"/><circle cx="31" cy="27" r="2" fill="#d8e8c9"/>
+    </g>
+  </symbol>
+  <symbol id="network" viewBox="0 0 48 48">
+    <g fill="none" stroke="#346052" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 32q2-13 12-19 10 6 12 19-12 8-24 0Z" stroke-dasharray="2.5 3"/>
+      <path d="M24 5c-9 0-10 9 0 17 10-8 9-17 0-17Z" fill="#edc985"/>
+      <path d="M10 24c-8 0-9 8 0 15 9-7 8-15 0-15Z" fill="#a7caaa"/>
+      <path d="M38 24c-8 0-9 8 0 15 9-7 8-15 0-15Z" fill="#92bbb5"/>
+      <circle cx="24" cy="11.5" r="2.5" fill="#fff1cf"/><circle cx="10" cy="30" r="2.25" fill="#eff4e5"/><circle cx="38" cy="30" r="2.25" fill="#eaf3e8"/>
+      <path d="M15 41h18m-14 3h10"/>
+    </g>
+  </symbol>
+  <symbol id="slice" viewBox="0 0 48 48">
+    <g stroke="#865333" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7 15 20 43 42 14Q25 2 7 15Z" fill="#f3cd78"/>
+      <path d="M7 15q17-12 35-1l-4 5q-14-9-29 1Z" fill="#d39a59"/>
+      <circle cx="17" cy="23" r="2.6" fill="#d38461"/><circle cx="29" cy="22" r="2.6" fill="#d38461"/><circle cx="22" cy="33" r="2.6" fill="#d38461"/>
+      <path d="m22 21 2 2m-6 6-2 1m12-3 2 1" stroke="#648458"/>
+    </g>
+  </symbol>
+  <symbol id="brick" viewBox="0 0 48 48">
+    <g stroke="#346054" stroke-width="1.5" stroke-linejoin="round">
+      <path d="m6 23 21-11 15 8-21 12Z" fill="#d4e8cb"/><path d="m6 23 15 9v10L6 33Z" fill="#97b995"/><path d="m21 32 21-12v11L21 42Z" fill="#62947e"/>
+      <path d="M14 21v5c0 4 10 4 10 0v-5m3-7v5c0 4 10 4 10 0v-5" fill="#dbac61"/>
+      <ellipse cx="19" cy="21" rx="5" ry="2.8" fill="#f2d48f"/><ellipse cx="32" cy="14" rx="5" ry="2.8" fill="#f2d48f"/>
+    </g>
+    <path d="M11 8v7m-3.5-3.5h7m25 24v6m-3-3h6" fill="none" stroke="#688861" stroke-width="1.5" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="waves" viewBox="0 0 48 48">
+    <g stroke="#35626b" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 6h8l12 25H8Z" fill="#e6ad6a"/><path d="M16 14h16l3 6H13Z" fill="#fcf3d8"/><path d="M5 31h38v5H5Z" fill="#afcfc6"/>
+      <path d="M5 41q6-4 12 0t12 0 14 0m-38 4q6-4 12 0t12 0 14 0" fill="none"/>
+    </g>
+  </symbol>
+  <symbol id="mic" viewBox="0 0 48 48">
+    <g stroke="#395c54" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M23 29v10m-9 2h18m-15-8c-5-4-6-11-2-17m17 0c4 5 3 13-2 17" fill="none"/>
+      <rect x="17" y="7" width="13" height="23" rx="6.5" fill="#92bbb4"/>
+      <path d="M17 18h13M21 10v4m5-4v4m-5 7v4m5-4v4" fill="none"/>
+      <path d="m36 9 5-3m-3 9h6m-34-6L5 6m5 9H4" stroke="#a97436"/>
+      <path d="M16 40h14l5 3H11Z" fill="#f2d492"/>
+    </g>
+  </symbol>
+  <symbol id="flask" viewBox="0 0 48 48">
+    <g stroke="#395f4c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M17 9h12m-10 0v13L9 36q-3 6 3 6h22q6 0 3-6L27 22V9" fill="#eef3de"/>
+      <path d="M13 31q6-4 10-1 5 3 10 1l4 6q3 5-3 5H12q-6 0-3-5Z" fill="#a8cba8"/>
+      <circle cx="19" cy="36" r="1.8" fill="#f7d78d"/><circle cx="27" cy="37" r="2.2" fill="#f7d78d"/>
+      <circle cx="34" cy="14" r="2" fill="#f7d78d"/><circle cx="38" cy="9" r="1.5" fill="#f7d78d"/>
+      <path d="M11 15v7m-3.5-3.5h7" stroke="#946835"/>
+    </g>
+  </symbol>
+</svg>

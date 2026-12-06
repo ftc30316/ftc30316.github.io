@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#092e23">
+  <meta name="description" content="Build notes and workshop stories from Evergreen Dynamics, FIRST Tech Challenge Team 30316.">
+  <title>Blog | Evergreen Dynamics</title>
+  <link rel="icon" href="assets/evergreen-favicon.png?v=20261129-transparent" type="image/png" sizes="64x64">
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/evergreen-ui.css">
+  <link rel="stylesheet" href="assets/evergreen-nav.css">
+  <script src="assets/evergreen-nav.js" defer></script>
+  <script src="assets/blog.js" defer></script>
+  <link rel="stylesheet" href="assets/blog.css">
+  <link rel="stylesheet" href="assets/evergreen-footer.css">
+  <script type="module" src="assets/evergreen-footer.js"></script>
+</head>
+<body id="top" class="evergreen-ui blog-page">
+  <a class="skip" href="#workshop-stories">Skip to posts</a>
+  <evergreen-navbar class="evergreen-header" role="banner"></evergreen-navbar>
+  <main>
+    <header class="blog-masthead">
+      <div class="wrap blog-masthead-inner">
+        <div><h1>Blog</h1><p>Build notes and stories from Team 30316.</p></div>
+        <svg class="blog-illustration" viewBox="0 0 360 142" aria-hidden="true"><use href="assets/workshop/blog-illustrations.svg#notebook"/></svg>
+      </div>
+    </header>
+    <section class="wrap blog-feed" id="workshop-stories" aria-label="Blog posts" tabindex="-1">
+      <form class="blog-tools" role="search" aria-label="Blog posts" hidden>
+        <label class="blog-search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+          <input type="search" name="query" aria-label="Search posts" placeholder="Search posts" autocomplete="off">
+        </label>
+        <fieldset class="blog-filters" aria-label="Filter by topic">
+          <label><input type="radio" name="topic" value="all" checked><span>All posts</span></label>
+          <label><input type="radio" name="topic" value="hardware"><span>Hardware</span></label>
+          <label><input type="radio" name="topic" value="software"><span>Software</span></label>
+          <label><input type="radio" name="topic" value="intake"><span>Intake</span></label>
+          <label><input type="radio" name="topic" value="drivetrain"><span>Drivetrain</span></label>
+          <label><input type="radio" name="topic" value="cad"><span>CAD</span></label>
+          <label><input type="radio" name="topic" value="fabrication"><span>Fabrication</span></label>
+        </fieldset>
+        <p class="blog-result-count" role="status"></p>
+      </form>
+      <div class="blog-posts">
+        <article class="blog-post">
+          <a class="blog-post-link" href="workshop-intake-jam.html" aria-labelledby="intake-story-title">
+            <div class="blog-post-art">
+              <img src="assets/workshop/intake-jam/two-pollen-jam-small.jpg" alt="Two yellow pollen pieces caught side by side at the robot intake" width="640" height="480">
+              <svg class="blog-photo-overlay" viewBox="0 0 500 375" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <g class="blog-photo-trace">
+                  <path pathLength="1" d="M169 206H305L314 244H165Z M174 224H307 M156 258L143 301 331 298 316 247"/>
+                  <ellipse pathLength="1" cx="205" cy="269" rx="29" ry="29"/>
+                  <ellipse pathLength="1" cx="259" cy="265" rx="29" ry="24"/>
+                  <path pathLength="1" d="M123 103H139L154 180 180 216 M350 312H320L286 277"/>
+                </g>
+                <g class="blog-photo-labels">
+                  <rect x="22" y="90" width="103" height="26" rx="4"/>
+                  <text x="32" y="108">Intake roller</text>
+                  <rect x="350" y="299" width="116" height="26" rx="4"/>
+                  <text x="360" y="317">Two-pollen jam</text>
+                </g>
+              </svg>
+            </div>
+            <div class="blog-post-copy">
+              <p class="blog-meta"><time datetime="2026-12-01">December 1, 2026</time></p>
+              <h2 id="intake-story-title">Two pollen. One stubborn jam. <span aria-hidden="true">→</span></h2>
+              <p>A tighter pollen-only path introduced a stubborn side-by-side jam. An asymmetric ramp helped, and we’re still refining the handoff with our full-width intake roller.</p>
+              <ul class="blog-tags" aria-label="Topics"><li>Hardware</li><li>Intake</li></ul>
+            </div>
+          </a>
+        </article>
+        <article class="blog-post">
+          <a class="blog-post-link" href="workshop-parallel-plates.html" aria-labelledby="plates-story-title">
+            <div class="blog-post-art">
+              <img src="assets/workshop/parallel-plates/iteration-2-black-assembly-small.jpg" alt="Assembled black aluminum drivetrain plates with wheels, belt, and motors fitted" width="640" height="480">
+              <svg class="blog-photo-overlay" viewBox="0 0 500 375" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <g class="blog-photo-trace">
+                  <path pathLength="1" d="M96 72L395 201 379 345 99 198Z M188 74L452 181 439 305 383 276 M395 216L451 201"/>
+                  <path pathLength="1" d="M224 125L329 187 M231 111L333 181 M258 81H284L274 138 M171 265H205L246 261"/>
+                </g>
+                <g class="blog-photo-labels">
+                  <rect x="177" y="68" width="82" height="26" rx="4"/>
+                  <text x="187" y="86">Belt path</text>
+                  <rect x="30" y="252" width="142" height="26" rx="4"/>
+                  <text x="40" y="270">Aluminum side plate</text>
+                </g>
+              </svg>
+            </div>
+            <div class="blog-post-copy">
+              <p class="blog-meta"><time datetime="2026-11-30">November 30, 2026</time></p>
+              <h2 id="plates-story-title">Our first custom metal parts. <span aria-hidden="true">→</span></h2>
+              <p>Easton and Lucy designed our first aluminum drivetrain plates in SolidWorks, with Noah’s mentorship and fabrication by SendCutSend. The original 17-inch plates worked, and using them showed us how to make a more versatile 14-inch redesign.</p>
+              <ul class="blog-tags" aria-label="Topics"><li>Hardware</li><li>Drivetrain</li><li>CAD</li><li>Fabrication</li></ul>
+            </div>
+          </a>
+        </article>
+      </div>
+      <div class="blog-empty" hidden>
+        <p>Try a different search or topic.</p>
+        <button class="blog-clear" type="button">Clear filters</button>
+      </div>
+    </section>
+  </main>
+  <footer class="evergreen-footer" data-evergreen-footer><div class="ef-fallback"><a href="index.html">Evergreen Dynamics</a></div></footer>
+</body>
+</html>

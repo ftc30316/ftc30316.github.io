@@ -1,0 +1,84 @@
+.roster-page .roster-head {
+  padding-block: clamp(1.25rem, 3.5vw, 2.55rem);
+  background: linear-gradient(108deg, #f6f3e7 12%, #e0ebdb);
+  border-bottom: 1px solid var(--line);
+}
+
+.roster-heading { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 33%); align-items: center; gap: clamp(.55rem, 3vw, 2.2rem); }
+.roster-heading h1 { margin: 0; color: var(--ink); font-size: clamp(2.55rem, 6.1vw, 5.15rem); line-height: .97; }
+.roster-heading p { max-width: 53ch; margin: .65rem 0 0; color: var(--muted); }
+.roster-art { display: block; width: 100%; height: auto; }
+
+.roster-stats { display: flex; flex-wrap: wrap; align-items: stretch; gap: .5rem; margin-top: 1rem; }
+.roster-stats :is(button, a) {
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+  min-height: 44px;
+  padding: .42rem .72rem;
+  border: 1px solid #c1d3bf;
+  border-radius: 8px;
+  background: #fbf9ee;
+  color: var(--ink);
+  font: 650 .875rem/1.16 var(--display);
+  text-decoration: none;
+}
+
+.roster-stats button { cursor: pointer; text-align: start; }
+.roster-stats :is(button, a):hover { border-color: #789d82; }
+.roster-stats :is(button, a):focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+.roster-stats strong { font-size: 1.28rem; font-variant-numeric: tabular-nums; }
+.roster-stats [aria-pressed="true"] { border-color: #6e9a77; background: #d8e8d2; }
+
+.roster-page .people-section { padding-block: clamp(1.4rem, 4vw, 2.75rem) .9rem; scroll-margin-top: 1rem; }
+.roster-page .people-section h2 { margin: 0 0 .5rem; font-size: clamp(1.85rem, 3.8vw, 3rem); }
+.roster-page .people-intro { margin-bottom: .85rem; }
+.roster-result { margin: 0 0 .72rem; color: var(--green); font-size: .88rem; font-weight: 650; }
+.roster-page .people-grid { gap: .85rem; }
+.roster-page .person { background: #fbf9ef; }
+.roster-page .person[hidden] { display: none; }
+.roster-page #student-roster .person > img { aspect-ratio: 1 / 1.1; object-position: center 24%; }
+.roster-page #student-roster .person-copy { padding: .75rem; }
+.roster-page .person-copy h3 { margin-bottom: .4rem; }
+
+.roster-tags { display: flex; flex-wrap: wrap; align-items: start; gap: .27rem; list-style: none; padding: 0; margin: 0; }
+.roster-tag {
+  display: inline-block;
+  max-width: 100%;
+  padding: .22rem .44rem;
+  border: 1px solid #bacdb9;
+  border-radius: 6px;
+  background: #e4ece0;
+  color: #284f3b;
+  font-size: .74rem;
+  font-weight: 650;
+  line-height: 1.25;
+}
+
+.roster-tag[data-area="software"] { background: #e3eeee; border-color: #bad0d1; color: #2d5660; }
+.roster-tag[data-area="strategy"] { background: #f3ead1; border-color: #d9caa4; color: #624f25; }
+.roster-tag[data-area="drive"] { background: #e6ecda; border-color: #c4d1b0; color: #40562c; }
+.roster-tag[data-area="design"] { background: #e9eae1; border-color: #ccd0bf; color: #455445; }
+.roster-role { margin-bottom: .35rem; }
+.roster-role[data-area="mentor"] { background: #f1e7cf; border-color: #d9caa4; color: #624f25; }
+.roster-page .adult-grid .person { padding: clamp(.85rem, 2.5vw, 1.25rem); }
+.roster-page .adult-grid .person > img { width: 85px; height: 85px; border-radius: 12px; border: 1px solid var(--line); }
+.roster-page .adult-grid .person-copy { padding-top: .6rem; }
+.roster-page .adult-grid .background { margin-bottom: .55rem; }
+.roster-page .adult-grid .help { margin-top: .65rem; }
+
+@media (max-width: 740px) {
+  .roster-heading { grid-template-columns: minmax(0, 1fr) minmax(0, 29%); }
+  .roster-heading h1 { font-size: clamp(2.2rem, 7.4vw, 3.5rem); }
+  .roster-heading p { font-size: .94rem; }
+  .roster-stats { gap: .35rem; }
+  .roster-page .adult-grid, .roster-page .mentor-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 470px) {
+  .roster-page .adult-grid, .roster-page .mentor-grid { grid-template-columns: 1fr; }
+  .roster-page .adult-grid .person { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: .8rem; }
+  .roster-page .adult-grid .person > img { width: 64px; height: 64px; }
+  .roster-page .adult-grid .person-copy { padding: 0; }
+  .roster-page .people-grid { gap: .65rem; }
+}

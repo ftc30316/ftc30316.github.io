@@ -8,48 +8,108 @@
   <title>Meet the Evergreens | Evergreen Dynamics</title>
   <link rel="icon" href="assets/evergreen-favicon.png?v=20261129-transparent" type="image/png" sizes="64x64">
   <link rel="stylesheet" href="assets/site.css">
-  <link rel="stylesheet" href="assets/history.css">
-  <link rel="stylesheet" href="assets/navigation.css?v=20261130-color-nav">
-  <script src="assets/navigation.js" defer></script>
+  <link rel="stylesheet" href="assets/evergreen-ui.css">
+  <link rel="stylesheet" href="assets/evergreen-nav.css">
+  <script src="assets/evergreen-nav.js" defer></script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&display=swap">
+  <link rel="stylesheet" href="assets/forest-preview/team.css">
+  <link rel="stylesheet" href="assets/evergreen-footer.css">
+  <script type="module" src="assets/evergreen-footer.js"></script>
 </head>
-<body id="top">
-  <a class="skip" href="#students">Skip to team members</a>
-  <header class="site-header"><div class="wrap header-inner"><a class="brand" href="index.html" aria-label="Evergreen Dynamics home"><img src="evergreen-dynamics-logo.png?v=20261129-transparent" alt="" width="57" height="57"><div class="brand-name">EVERGREEN<span>DYNAMICS</span></div></a><nav class="main-nav" aria-label="Main navigation"><a href="about.html" aria-current="page">Our team</a><a href="robot.html">Our robot</a><a href="workshop.html">Inside the Workshop</a><a href="seasons.html">Seasons</a><a href="community.html">Community</a><a href="sponsors.html">Sponsors</a><a href="tools.html" class="tool-link">Team toolbox</a></nav><button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="site-menu" aria-haspopup="dialog" aria-expanded="false" hidden><span>Menu</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div></header>
-  <dialog class="site-menu" id="site-menu" aria-labelledby="site-menu-title"><div class="menu-content"><div class="menu-heading"><p>Evergreen Dynamics · FTC 30316</p><button class="menu-close" type="button" autofocus><span>Close</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div><h2 id="site-menu-title">Explore our team.</h2><nav class="menu-pages" aria-label="All main pages"><a href="index.html">Home</a><a href="about.html" aria-current="page">Our team</a><a href="robot.html">Our robot</a><a href="workshop.html">Inside the Workshop</a><a href="seasons.html">Seasons</a><a href="community.html">Community</a><a href="sponsors.html">Sponsors</a><a href="tools.html">Team toolbox</a></nav><a class="menu-instagram" href="https://www.instagram.com/evergreendynamics/">Instagram · @evergreendynamics</a></div></dialog>
-  <main>
-    <section class="page-intro" aria-labelledby="team-title"><div class="wrap"><p class="eyebrow">Evergreen Dynamics / Our team</p><h1 id="team-title">Meet the <span>Evergreens.</span></h1><p>Ten students. Different strengths. One shared robot—and a community of coaches and mentors helping us grow along the way.</p></div></section>
-    <section class="wrap team-overview" aria-label="Team overview">
-      <figure><img src="assets/team/students-together.webp" alt="Evergreen Dynamics students in green team shirts posing together outdoors" width="1400" height="933" fetchpriority="high"><figcaption>Community-based in Richland, Washington · FIRST Tech Challenge team 30316 · Established 2025</figcaption></figure>
-      <div class="team-facts"><div><strong>10</strong><span>Student team members</span></div><div><strong>4</strong><span>Coaches</span></div><div><strong>3</strong><span>Core mentors</span></div><div><strong>2026–27</strong><span>Our second season</span></div></div>
-      <nav class="jump-links" aria-label="On this page"><a href="#students">Students</a><a href="#coaches">Coaches</a><a href="#mentors">Mentors</a><a href="#teamwork">How we grow</a><a href="history.html">Our FLL history</a></nav>
+<body id="top" class="evergreen-ui">
+  <a class="skip" href="#main">Skip to content</a>
+  <evergreen-navbar class="evergreen-header" role="banner"></evergreen-navbar>
+  <main id="main" class="team-about">
+    <svg class="team-icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <symbol id="team-sprout" viewBox="0 0 32 32">
+          <path d="M16 27v-9m0 4c-7 0-11-4-11-11 6 0 11 3 11 9m0-3c0-7 4-11 11-12 0 7-3 12-11 12M9 27h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </symbol>
+        <symbol id="team-fir" viewBox="0 0 32 32">
+          <path d="m16 4 7 9h-4l7 8h-7l3 4H10l3-4H6l7-8H9l7-9Zm0 21v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </symbol>
+        <symbol id="team-ring" viewBox="0 0 32 32">
+          <path d="M28 15c0 8-6 13-13 13S3 22 3 16 8 4 15 4s13 4 13 11Zm-4 1c0 5-4 8-9 8-4 0-8-3-8-8s4-8 8-8c6 0 9 4 9 8Zm-4-1c0 3-2 5-5 5-2 0-4-2-4-4 0-3 2-4 4-4 3 0 5 1 5 3Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <path d="m16 16 10-7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </symbol>
+        <symbol id="team-arrow" viewBox="0 0 24 24">
+          <path d="M5 12h13m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+        </symbol>
+      </defs>
+    </svg>
+    <section class="team-mast" aria-labelledby="team-title">
+      <div class="wrap team-mast-grid">
+        <div class="team-heading">
+          <p class="team-label">FTC Team 30316 <span>Richland, WA</span></p>
+          <h1 id="team-title">Meet the <span>Evergreens.</span></h1>
+          <p class="team-lead">Ten students. Different strengths. One shared robot—and a community of coaches and mentors helping us grow along the way.</p>
+          <a class="team-hero-link" href="members.html">Meet our members <svg aria-hidden="true"><use href="#team-arrow"/></svg></a>
+        </div>
+        <img class="team-landscape" src="assets/forest-preview/team-forest.svg" alt="" width="720" height="420" fetchpriority="high">
+      </div>
+      <dl class="wrap team-summary">
+        <div><dt>Student team members</dt><dd>10</dd></div>
+        <div><dt>Coaches</dt><dd>4</dd></div>
+        <div><dt>Core mentors</dt><dd>3</dd></div>
+        <div><dt>Our second season</dt><dd>2026–27</dd></div>
+      </dl>
     </section>
-    <section class="wrap history-preview" aria-labelledby="history-preview-title"><div><p class="eyebrow">Our FIRST LEGO League roots / Team 46665</p><h2 id="history-preview-title">Before the Evergreens.</h2><p>Meet the Intelligent Mademoiselles and Intelligent Mavericks. Explore the projects, community connections, and World Festival experiences that helped shape Evergreen Dynamics.</p></div><a class="button" href="history.html">Discover our FLL history</a></section>
-    <section class="wrap people-section" id="students" aria-labelledby="students-title"><p class="eyebrow">The people building the robot</p><h2 id="students-title">Our student team</h2><p class="people-intro">These are our focus areas for the 2026–27 season. Everyone also contributes to outreach and the engineering portfolio, and returning students help new teammates learn the ropes.</p><div class="people-grid">
-<article class="person"><img src="assets/team/aadhya.webp" alt="Aadhya" width="220" height="300" loading="lazy"><div class="person-copy"><h3>Aadhya</h3><p class="focus">Strategy · Hardware · Drive team</p></div></article>
-<article class="person"><img src="assets/team/adi.webp" alt="Adi" width="220" height="300" loading="lazy"><div class="person-copy"><h3>Adi</h3><p class="focus">Strategy · Software · Drive team</p></div></article>
-<article class="person"><img src="assets/team/bianca.webp" alt="Bianca" width="220" height="300" loading="lazy"><div class="person-copy"><h3>Bianca</h3><p class="focus">Software</p></div></article>
-<article class="person"><img src="assets/team/easton.webp" alt="Easton" width="220" height="300" loading="lazy"><div class="person-copy"><h3>Easton</h3><p class="focus">3D design · Hardware</p></div></article>
-<article class="person"><img src="assets/team/isaac.webp" alt="Isaac" width="220" height="300" loading="lazy"><div class="person-copy"><h3>Isaac</h3><p class="focus">Hardware · Drive team · Strategy</p></div></article>
-<article class="person"><img src="assets/team/krithi.webp" alt="Krithi" width="220" height="300" loading="lazy"><div class="person-copy"><h3>Krithi</h3><p class="focus">Software</p></div></article>
-<article class="person"><img src="assets/team/leo.webp" alt="Leo" width="220" height="300" loading="lazy"><div class="person-copy"><h3>Leo</h3><p class="focus">Software · Strategy</p></div></article>
-<article class="person"><img src="assets/team/lucy.webp" alt="Lucy" width="220" height="300" loading="lazy"><div class="person-copy"><h3>Lucy</h3><p class="focus">3D design · Hardware · Drive team</p></div></article>
-<article class="person"><img src="assets/team/sam.webp" alt="Sam" width="220" height="300" loading="lazy"><div class="person-copy"><h3>Sam</h3><p class="focus">3D design · Hardware · Drive team</p></div></article>
-<article class="person"><img src="assets/team/sami.webp" alt="Sami" width="220" height="300" loading="lazy"><div class="person-copy"><h3>Sami</h3><p class="focus">Hardware · Drive team · Strategy</p></div></article>
-    </div></section>
-    <section class="wrap people-section" id="coaches" aria-labelledby="coaches-title"><p class="eyebrow">Guidance that helps us grow</p><h2 id="coaches-title">Our coaches</h2><p class="people-intro">Our four coaches bring experience from Pacific Northwest National Laboratory (PNNL), supporting technical learning, team planning, and communication.</p><div class="people-grid adult-grid">
-<article class="person"><img src="assets/team/nick.webp" alt="Nick" width="116" height="116" loading="lazy"><div class="person-copy"><p class="role-label">Coach</p><h3>Nick</h3><p class="background">PNNL · Senior software engineer</p><p class="help">Software, hardware, and the engineering process. Helps students develop autonomous routines, driver shortcuts, and a systematic approach to testing.</p></div></article>
-<article class="person"><img src="assets/team/carolyn.webp" alt="Carolyn" width="116" height="116" loading="lazy"><div class="person-copy"><p class="role-label">Coach</p><h3>Carolyn</h3><p class="background">PNNL · Project manager & team lead</p><p class="help">Outreach coordination, project planning, and communication. Helps the team organize its work and grow the skills needed to work well together.</p></div></article>
-<article class="person"><img src="assets/team/rajiv.webp" alt="Rajiv" width="116" height="116" loading="lazy"><div class="person-copy"><p class="role-label">Coach</p><h3>Rajiv</h3><p class="background">PNNL · Civil engineer</p><p class="help">Robot building and design, match strategy, and drive-team preparation. Connects engineering decisions to how the robot performs on the field.</p></div></article>
-<article class="person"><img src="assets/team/eric.webp" alt="Eric" width="116" height="116" loading="lazy"><div class="person-copy"><p class="role-label">Coach</p><h3>Eric</h3><p class="background">PNNL · Senior software engineer</p><p class="help">Software structure, version control, and GitHub. Helps students build programming habits that make the code easier to understand and maintain.</p></div></article>
-    </div></section>
-    <section class="wrap people-section" id="mentors" aria-labelledby="mentors-title"><p class="eyebrow">Experience shared with the next generation</p><h2 id="mentors-title">Our mentors</h2><p class="people-intro">We connect with professionals in our community to build specific skills—from CAD and 3D printing to explaining our work to judges.</p><div class="people-grid adult-grid mentor-grid">
-<article class="person"><img src="assets/team/doug.webp" alt="Doug" width="116" height="116" loading="lazy"><div class="person-copy"><p class="role-label">Mentor</p><h3>Doug</h3><p class="background">Retired software developer · PNNL, Starlight & Climate</p><p class="help">SolidWorks, robot design, and measurement relationships. Guides CAD practice and helps students turn an idea into a workable mechanical design.</p></div></article>
-<article class="person"><img src="assets/team/noah.webp" alt="Noah" width="116" height="116" loading="lazy"><div class="person-copy"><p class="role-label">Mentor</p><h3>Noah</h3><p class="background">PNNL · Chemical engineer / physicist</p><p class="help">Robot design, 3D-printing materials, and effective use of SolidWorks. Helps students understand how materials and design choices work together.</p></div></article>
-<article class="person"><img src="assets/team/erika.webp" alt="Erika" width="116" height="116" loading="lazy"><div class="person-copy"><p class="role-label">Mentor</p><h3>Erika</h3><p class="background">Pay Plus Benefits · Operations</p><p class="help">Public speaking and question-and-answer preparation. Helps students explain their decisions and share their engineering story with confidence.</p></div></article>
-    </div></section>
-    <section class="wrap team-values" id="teamwork" aria-labelledby="values-title"><p class="eyebrow">How we work together</p><h2 id="values-title">Room to learn. Room to lead.</h2><div class="values-grid"><article class="value"><h3>Rookies learn with veterans.</h3><p>New students pair with returning teammates. Each student owns a focus area while building confidence through practice.</p></article><article class="value"><h3>Knowledge is for sharing.</h3><p>Through FLL mentoring, Coaches Connect, and the Agnesi League Hub, we share what helps us with other students and teams.</p></article><article class="value"><h3>Gracious Professionalism in action.</h3><p>We volunteer as emcees, judges, and field resetters, and help fellow teams in the pits. The community matters as much as the match.</p></article></div><p class="source-note">2026–27 team roster. Focus areas reflect this season's engineering portfolio.</p></section>
-    <div class="wrap team-follow"><aside class="instagram"><div><p class="eyebrow">@evergreendynamics</p><h3>Follow the people behind the robot.</h3><p>Keep up with our team as we build, learn, and compete together.</p></div><a class="button" href="https://www.instagram.com/evergreendynamics/">Follow us on Instagram</a></aside></div>
+
+    <div class="wrap team-content">
+      <section class="team-directory" aria-labelledby="directory-title">
+        <h2 id="directory-title">People behind the robot</h2>
+        <div class="team-roles">
+          <article class="team-role" id="students" aria-labelledby="students-title">
+            <svg class="team-role-mark" aria-hidden="true"><use href="#team-sprout"/></svg>
+            <h3 id="students-title">Our student team</h3>
+            <p>These are our focus areas for the 2026–27 season. Everyone also contributes to outreach and the engineering portfolio, and returning students help new teammates learn the ropes.</p>
+            <a href="members.html">Meet all members <svg aria-hidden="true"><use href="#team-arrow"/></svg></a>
+          </article>
+          <article class="team-role" id="coaches" aria-labelledby="coaches-title">
+            <svg class="team-role-mark" aria-hidden="true"><use href="#team-fir"/></svg>
+            <h3 id="coaches-title">Our coaches</h3>
+            <p>Our four coaches bring experience from Pacific Northwest National Laboratory (PNNL), supporting technical learning, team planning, and communication.</p>
+            <a href="mentors.html#coaches">Meet our coaches <svg aria-hidden="true"><use href="#team-arrow"/></svg></a>
+          </article>
+          <article class="team-role" id="mentors" aria-labelledby="mentors-title">
+            <svg class="team-role-mark" aria-hidden="true"><use href="#team-ring"/></svg>
+            <h3 id="mentors-title">Our mentors</h3>
+            <p>We connect with professionals in our community to build specific skills—from CAD and 3D printing to explaining our work to judges.</p>
+            <a href="mentors.html#mentors">Meet all mentors <svg aria-hidden="true"><use href="#team-arrow"/></svg></a>
+          </article>
+        </div>
+      </section>
+
+      <div class="team-story">
+        <section class="team-origin" aria-labelledby="history-preview-title">
+          <p class="team-label">Our FIRST LEGO League roots / Team 46665</p>
+          <h2 id="history-preview-title">Before the Evergreens.</h2>
+          <p>Meet the Intelligent Mademoiselles and Intelligent Mavericks. Explore the projects, community connections, and World Festival experiences that helped shape Evergreen Dynamics.</p>
+          <a href="history.html">Discover our FLL history <svg aria-hidden="true"><use href="#team-arrow"/></svg></a>
+        </section>
+        <section class="team-principles" id="teamwork" aria-labelledby="values-title">
+          <p class="team-label">How we work together</p>
+          <h2 id="values-title">Room to learn. Room to lead.</h2>
+          <div>
+            <article><h3>Rookies learn with veterans.</h3><p>New students pair with returning teammates. Each student owns a focus area while building confidence through practice.</p></article>
+            <article><h3>Knowledge is for sharing.</h3><p>Through FLL mentoring, Coaches Connect, and the Agnesi League Hub, we share what helps us with other students and teams.</p></article>
+            <article><h3>Gracious Professionalism in action.</h3><p>We volunteer as emcees, judges, and field resetters, and help fellow teams in the pits. The community matters as much as the match.</p></article>
+          </div>
+          <p class="team-roster-note">2026–27 team roster. Focus areas reflect this season's engineering portfolio.</p>
+        </section>
+      </div>
+
+      <aside class="team-social">
+        <div><h2>Follow the people behind the robot.</h2><p>Keep up with our team as we build, learn, and compete together.</p></div>
+        <a href="https://www.instagram.com/evergreendynamics/">@evergreendynamics <svg aria-hidden="true"><use href="#team-arrow"/></svg></a>
+      </aside>
+    </div>
+
+    <figure class="team-finale">
+      <img src="assets/team/students-together.webp" alt="Evergreen Dynamics students in green team shirts posing together outdoors" width="1400" height="933" loading="lazy">
+      <figcaption class="wrap">Community-based in Richland, Washington · FIRST Tech Challenge team 30316 · Established 2025</figcaption>
+    </figure>
   </main>
-  <footer><div class="wrap footer-inner"><span><strong>EVERGREEN DYNAMICS</strong> · FTC #30316</span><a href="https://www.instagram.com/evergreendynamics/">Instagram · @evergreendynamics</a><a href="about.html">About our team</a><a href="robot.html">Our robot</a><a href="workshop.html">Inside the Workshop</a><a href="seasons.html">Our seasons</a><a href="community.html">Community & outreach</a><a href="sponsors.html">Our sponsors</a><a href="tools.html">Tools & resources</a></div></footer>
+  <footer class="evergreen-footer" data-evergreen-footer><div class="ef-fallback"><a href="index.html">Evergreen Dynamics</a></div></footer>
 </body>
 </html>

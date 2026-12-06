@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="roster-grid" width="14" height="14" patternUnits="userSpaceOnUse">
+      <path d="M14 0H0v14" fill="none" stroke="#8dac90" stroke-opacity=".35"/>
+    </pattern>
+    <g id="roster-card" stroke="#577d65" stroke-width="1.5">
+      <rect width="86" height="98" rx="10" fill="#fbf8e9"/>
+      <circle cx="43" cy="35" r="21" fill="currentColor"/>
+      <path d="M27 49c1-11 29-11 32 0" fill="#779d83"/>
+      <circle cx="43" cy="33" r="8" fill="#efce91"/>
+      <path d="M22 70h42m-35 10h28" stroke="#86a691" stroke-linecap="round"/>
+    </g>
+    <g id="roster-tree">
+      <path d="m0 0 11 20-5-1 11 16-7-2 9 13H2v7h-4v-7h-17l9-13-7 2 11-16-5 1Z" fill="currentColor"/>
+    </g>
+  </defs>
+  <symbol id="members" viewBox="0 0 390 173">
+    <path d="M24 18h342v139H24z" fill="url(#roster-grid)"/>
+    <path d="M20 109h37l34 31h211l33-28h35m-1-59h-77l-25-21H105L82 55H33" stroke="#7c9f85" stroke-width="1.5" fill="none" stroke-dasharray="3 4"/>
+    <use href="#roster-tree" transform="translate(41 75) scale(.95)" color="#9ebfa0"/>
+    <use href="#roster-tree" transform="translate(338 91) scale(.7)" color="#84ad96"/>
+    <use href="#roster-card" transform="translate(81 51) rotate(-12 43 49)" color="#e5eccf"/>
+    <use href="#roster-card" transform="translate(223 48) rotate(11 43 49)" color="#cfe6df"/>
+    <use href="#roster-card" transform="translate(148 26) scale(1.15)" color="#d8e8ce"/>
+    <path d="M16 115h15m-7.5-7.5v15M351 45h16m-8-8v16" fill="none" stroke="#9d783e" stroke-width="1.5" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="mentors" viewBox="0 0 390 173">
+    <path d="M24 18h342v139H24z" fill="url(#roster-grid)"/>
+    <path d="M28 115h55l34 28h168l24-20h55M38 57h43l28-30h164l26 32h63" fill="none" stroke="#7c9f85" stroke-width="1.5" stroke-dasharray="3 4"/>
+    <use href="#roster-tree" transform="translate(59 60) scale(.95)" color="#9ebfa0"/>
+    <use href="#roster-tree" transform="translate(337 68) scale(.8)" color="#84ad96"/>
+    <g stroke="#557d62" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M99 54q48-11 96 10 47-29 98-12l8 78q-59-10-106 13-49-23-103-13Z" fill="#93b197"/>
+      <path d="M103 46q54-10 92 12 38-27 94-14l4 76q-51-6-98 16-49-22-96-16Z" fill="#fbf8e8"/>
+      <path d="M195 58v78m-78-70q32-5 62 9m-62 4q32-5 62 9m-62 4q32-5 62 9m-62 4q32-5 62 9" fill="none"/>
+      <path d="m218 79 28-15 26 13-27 17Zm0 0v17l27 15 27-17V77m-27 17v17" fill="#d5e5cd"/>
+      <path d="m277 119 32-73 8 4-33 72-10 8Z" fill="#efce91"/>
+    </g>
+  </symbol>
+</svg>

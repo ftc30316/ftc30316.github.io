@@ -9,7 +9,7 @@
 .dashboard { padding-block: 36px 48px; }
 .dashboard h2 { font-size: clamp(1.4rem,2vw,1.75rem); line-height: 1.2; letter-spacing: -.035em; margin: 8px 0 0; }
 .dashboard .panel { border: 1px solid var(--line); background: white; border-radius: 10px; min-width: 0; padding: 26px; }
-.dashboard .section-label { color: var(--green); font: 700 .8125rem/1.5 ui-monospace,monospace; letter-spacing: .1em; text-transform: uppercase; }
+.dashboard .section-label { color: var(--green); font: 700 .8125rem/1.5 "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: .1em; text-transform: uppercase; }
 .dashboard .subtle,.dashboard .next-date { color: var(--muted); font-size: .9375rem; }
 .dashboard-overview { display: grid; grid-template-columns: 1.15fr 1fr; gap: 20px; }
 .dashboard .panel.next { background: var(--pine); color: white; border-color: var(--pine); }

@@ -26,7 +26,7 @@
 .registration-steps { list-style: none; padding: 0; margin: 32px 0 0; }
 .guide-step { padding: 28px 0; border-top: 1px solid var(--line); scroll-margin-top: 24px; }
 .step-heading { display: flex; align-items: start; gap: 15px; margin-bottom: 18px; }
-.step-number { display: grid; place-items: center; width: 38px; height: 38px; flex-shrink: 0; border-radius: 8px; background: var(--pine); color: var(--gold); font: 700 .875rem/1.5 ui-monospace,monospace; }
+.step-number { display: grid; place-items: center; width: 38px; height: 38px; flex-shrink: 0; border-radius: 8px; background: var(--pine); color: var(--gold); font: 700 .875rem/1.5 "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace; }
 .step-heading h3 { margin: 3px 0 0; font-size: 1.5rem; line-height: 1.25; letter-spacing: -.035em; }
 .step-content { padding-left: 53px; color: var(--muted); font-size: .9375rem; }
 .step-content strong { color: var(--ink); font-weight: 650; }
@@ -54,8 +54,8 @@
 #storage-note { color: var(--muted); font-size: .75rem; line-height: 1.7; }
 .guide-steps-nav { display: flex; flex-direction: column; align-items: stretch; gap: 0; margin-top: 20px; }
 .guide-steps-nav a { display: flex; align-items: baseline; gap: 12px; border-top: 1px solid var(--line); padding-block: 12px; text-decoration: none; font-size: .8125rem; line-height: 1.5; }
-.guide-steps-nav a span { color: var(--green); font: .6875rem/1.5 ui-monospace,monospace; }
-.reset-progress { margin-top: 18px; background: transparent; border: 1px solid var(--line); padding: 9px 12px; min-height: 42px; border-radius: 6px; font: .8125rem/1.5 "Segoe UI",system-ui,sans-serif; color: var(--muted); cursor: pointer; }
+.guide-steps-nav a span { color: var(--green); font: .6875rem/1.5 "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace; }
+.reset-progress { margin-top: 18px; background: transparent; border: 1px solid var(--line); padding: 9px 12px; min-height: 42px; border-radius: 6px; font: .8125rem/1.5 Geist, ui-sans-serif, system-ui, -apple-system, "Helvetica Neue", sans-serif; color: var(--muted); cursor: pointer; }
 #completion-note { margin-top: 18px; margin-bottom: 0; font-size: .8125rem; color: var(--green); border-top: 1px solid var(--line); padding-top: 16px; }
 .volunteer-help { padding-bottom: 56px; }
 .volunteer-help h2 { max-width: 740px; }

@@ -4,9 +4,9 @@
 .hive-introduction { min-width: 0; position: relative; z-index: 1; }
 .hive-introduction > .eyebrow { margin-bottom: 16px; font-size: .75rem; }
 .hive-introduction h1 { font-size: clamp(3rem,5.5vw,4.5rem); margin-top: 22px; }
-.season-sticker { display: inline-block; background: #f3c55418; border: 1px solid #f3c55460; color: var(--gold); padding: 6px 12px; border-radius: 100px; font: 600 .6875rem/1.5 ui-monospace,monospace; letter-spacing: .07em; text-transform: uppercase; margin: 0; }
+.season-sticker { display: inline-block; background: #f3c55418; border: 1px solid #f3c55460; color: var(--gold); padding: 6px 12px; border-radius: 100px; font: 600 .6875rem/1.5 "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: .07em; text-transform: uppercase; margin: 0; }
 .hive-introduction .hero-copy { max-width: 470px; }
-.hive-motto { margin: 26px 0 0; font: .75rem/1.6 ui-monospace,monospace; color: #a5c0ae; }
+.hive-motto { margin: 26px 0 0; font: .75rem/1.6 "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace; color: #a5c0ae; }
 .hive-photo-scene { position: relative; min-width: 0; padding-block: 40px 42px; }
 .hive-home .hive-snapshot { position: relative; padding: 10px 10px 0; border-radius: 18px; background: #fcfff8; transform: rotate(-2deg); box-shadow: 10px 15px 0 #001c1750; }
 .hive-home .hive-snapshot img { border: 0; border-radius: 11px; }
@@ -20,7 +20,7 @@
 .bee-paused .hero-bee { animation-play-state: paused; }
 @keyframes hive-flight { 0%,100% { transform: translate(0,0) rotate(5deg); } 35% { transform: translate(-17px,-9px) rotate(-5deg); } 70% { transform: translate(-6px,7px) rotate(1deg); } }
 .flight-trail { position: absolute; color: #f3c55470; top: -16px; left: -30px; width: calc(100% + 40px); height: 100%; pointer-events: none; }
-.bee-motion { position: absolute; left: 6px; bottom: 0; min-height: 32px; border: 0; background: transparent; color: #c0d3c7; padding: 4px 0; font: .6875rem/1.5 ui-monospace,monospace; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.bee-motion { position: absolute; left: 6px; bottom: 0; min-height: 32px; border: 0; background: transparent; color: #c0d3c7; padding: 4px 0; font: .6875rem/1.5 "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
 .bee-motion[hidden] { display: none; }
 .bee-motion:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
 .hive-home .identity { background: #05271c8c; }
@@ -42,7 +42,7 @@
 .buzz-copy > p:not(.eyebrow) { max-width: 660px; color: #586445; margin-bottom: 17px; }
 .buzz-copy .text-link { font-size: .9375rem; }
 .buzz-date { display: flex; flex-direction: column; justify-content: center; gap: 4px; text-align: center; width: 180px; min-height: 180px; padding: 28px 18px; background: var(--gold); color: var(--pine); clip-path: polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%); }
-.buzz-date span { font: 700 .6875rem/1.5 ui-monospace,monospace; }
+.buzz-date span { font: 700 .6875rem/1.5 "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace; }
 .buzz-date strong { font-size: 3.75rem; line-height: 1; letter-spacing: -.06em; }
 .buzz-date.buzz-season strong { font-size: 1.75rem; letter-spacing: -.04em; }
 .hive-home .story { padding-block: 62px; }

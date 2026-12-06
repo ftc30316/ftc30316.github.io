@@ -27,7 +27,7 @@
 .request-steps strong { display: block; }
 .fll-support h3 { line-height: 1.35; letter-spacing: -.02em; }
 .fll-support label { display: flex; flex-direction: column; gap: 7px; font-size: .9375rem; font-weight: 650; }
-.fll-support input,.fll-support textarea,.fll-support select { border: 1px solid #93a99a; background: white; color: var(--ink); border-radius: 6px; padding: 11px 12px; font: 1rem/1.5 "Segoe UI",system-ui,sans-serif; width: 100%; min-width: 0; }
+.fll-support input,.fll-support textarea,.fll-support select { border: 1px solid #93a99a; background: white; color: var(--ink); border-radius: 6px; padding: 11px 12px; font: 1rem/1.5 Geist, ui-sans-serif, system-ui, -apple-system, "Helvetica Neue", sans-serif; width: 100%; min-width: 0; }
 .fll-support textarea { resize: vertical; }
 .fll-support select { appearance: none; padding-right: 36px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='10' viewBox='0 0 14 10'%3E%3Cpath d='m2 2 5 5 5-5' fill='none' stroke='%2317372b' stroke-width='2'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 13px center; }
 .fll-support button { font-family: inherit; cursor: pointer; }
@@ -46,7 +46,7 @@
 .fll-support details li { margin-block: 12px; }
 .judging-flow { list-style: none; padding: 0; margin: 28px 0 20px; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px; }
 .judging-flow li { padding: 24px; border: 1px solid var(--line); border-radius: 9px; background: white; }
-.flow-time { display: inline-block; color: var(--green); font: 750 1rem/1.5 ui-monospace,monospace; margin-bottom: 12px; }
+.flow-time { display: inline-block; color: var(--green); font: 750 1rem/1.5 "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace; margin-bottom: 12px; }
 .judging-flow h3 { font-size: 1.25rem; margin: 0 0 10px; }
 .judging-flow p { margin: 0; color: var(--muted); }
 .flow-source { color: var(--muted); font-size: .9375rem; }

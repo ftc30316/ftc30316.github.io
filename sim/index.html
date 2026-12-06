@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BIOBUZZ Driver Practice | Evergreen Dynamics 30316</title>
+<meta name="description" content="3D driver practice simulator for FTC team 30316 Evergreen Dynamics' BIOBUZZ robot.">
+<link rel="icon" href="../assets/evergreen-favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/sim.css">
+<script type="importmap">
+{ "imports": { "three": "./vendor/three.module.min.js", "three/addons/": "./vendor/addons/" } }
+</script>
+<link rel="stylesheet" href="../assets/evergreen-footer.css">
+  <link rel="stylesheet" href="../assets/evergreen-nav.css">
+  <script src="../assets/evergreen-nav.js" defer></script>
+</head>
+<body>
+  <evergreen-navbar class="evergreen-header" role="banner"></evergreen-navbar>
+  <div class="sim-stage">
+    <canvas id="view" tabindex="-1"></canvas>
+    <div id="app"></div>
+    <noscript><p style="padding:2rem">This simulator needs JavaScript and WebGL.</p></noscript>
+  </div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

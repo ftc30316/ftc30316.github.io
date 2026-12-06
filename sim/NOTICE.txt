@@ -1,0 +1,21 @@
+BIOBUZZ Driver Practice Sim, Evergreen Dynamics (FTC 30316)
+
+FIELD MODELS FROM DSIM
+The 3D field (models/biobuzz/field.glb, field-low.glb, elements.glb, field-colliders.json,
+field-measurements.json, elements-measurements.json), the measured field dimensions and the
+HIVE tip table come from DSIM (https://github.com/genius0412/dsim), licensed under the
+PolyForm Noncommercial License 1.0.0. See models/biobuzz/DSIM-LICENSE.txt and
+models/biobuzz/DSIM-NOTICE.txt. DSIM's source code is not copied; the game logic, robot,
+physics and UI in this folder were written from scratch.
+
+Required Notice: Copyright 2026 Dohun Kim (https://github.com/genius0412)
+
+The field models are derived from FIRST's official field CAD. FIRST's terms limit its content
+to personal, non-commercial use. Keep this tool for team practice only, and remove the model
+files if FIRST objects.
+
+This tool is for team practice and is not for commercial use.
+
+Third party: three.js (MIT), in vendor/. See vendor/three-LICENSE.txt.
+FIRST, FIRST Tech Challenge and BIOBUZZ are trademarks of their owners. This project is
+not affiliated with or endorsed by FIRST or DSIM.

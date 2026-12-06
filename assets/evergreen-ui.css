@@ -1,0 +1,125 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@400..800&display=swap");
+
+/* Color and typography shared by the editorial pages and team resources. */
+.evergreen-ui {
+  --pine: #102b22;
+  --green: #285e47;
+  --gold: #f6bc67;
+  --pine-deep: #0a2119;
+  --cream: #f6f3e7;
+  --mint: #b8dbbb;
+  --sage: #dce9d8;
+  --ink: #153a2c;
+  --muted: #4c6557;
+  --paper: var(--cream);
+  --line: #cdd8c9;
+  --display: "Outfit", "Avenir Next", system-ui, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--display);
+}
+.evergreen-ui :is(h1, h2, h3, h4) { font-family: var(--display); }
+.evergreen-ui :is(.hero:not(.home-feature), .page-intro) {
+  background-color: var(--pine);
+  background-image: url("forest-preview/contours.svg"), linear-gradient(115deg, #102b22 25%, #225541);
+  background-position: right center;
+  background-repeat: no-repeat;
+  background-size: min(72%, 900px) auto, cover;
+  color: var(--cream);
+}
+.evergreen-ui :is(.hero, .page-intro) h1 {
+  font-size: clamp(2.95rem, 6.7vw, 6.25rem);
+  line-height: .98;
+  letter-spacing: -.06em;
+  text-wrap: balance;
+}
+.evergreen-ui .page-intro { padding-block: clamp(3.4rem, 8vw, 7rem); }
+.evergreen-ui .page-intro a { color: inherit; text-underline-offset: .2em; }
+.evergreen-ui .page-intro h1:last-child { margin-bottom: 0; }
+.evergreen-ui :is(.hero, .page-intro) h1 span { color: var(--mint); }
+.evergreen-ui :is(.hero-copy, .page-intro p:last-child) { color: #e1ecdf; }
+.evergreen-ui :is(.person, .team-facts, .season-stats, .community-card, .value, .history-preview, .season-upcoming) {
+  background-color: #fbf9ef;
+  border-color: var(--line);
+  border-radius: 10px;
+}
+.evergreen-ui :is(.history-preview, .rookie-band, .workshop-section-note, .volunteer-roles-band, .timeline-next) { background-color: #e4eddf; }
+.evergreen-ui :is(.text-link, .event-source-links a, .person .focus) { text-underline-offset: .24em; }
+.evergreen-ui :where(a, button, summary):focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+
+.people-page .people-section { padding-block: clamp(2.4rem, 6vw, 5rem) 1.25rem; }
+.people-page h2 { font-size: clamp(2rem, 4.5vw, 4rem); letter-spacing: -.05em; line-height: 1.02; }
+.people-page .person-copy h3 { font-size: clamp(1.13rem, 2.25vw, 1.6rem); letter-spacing: -.025em; }
+.people-page .people-next { margin: 2rem auto clamp(3rem, 6vw, 5rem); }
+.evergreen-ui .people-section:has(> .text-link) { padding-block: 2rem; border-top: 1px solid var(--line); }
+
+.season-award-art { float: right; width: clamp(58px, 23%, 128px); margin: -.3rem 0 0 .75rem; }
+.evergreen-ui .award-highlights :is(.season-award-inspire, .season-award-connect) { border: 1px solid #809a8061; color: var(--ink); background: #e3ede1; }
+.evergreen-ui .award-highlights .season-award-inspire { background: #f5e7c8; border-color: #bd95576b; }
+.evergreen-ui .award-highlights :is(.eyebrow, a, h3 span) { color: #385848; }
+
+.evergreen-home {
+  --bg: #102b22;
+  --bg-2: #15392c;
+  --surface: #1c4334;
+  --surface-2: #265442;
+  --text: #f2f5e9;
+  --muted: #bed0c2;
+  --dim: #b2c8b9;
+  --line: #a8c9ae42;
+  --line-strong: #a8c9ae70;
+  --sans: var(--display);
+  background: var(--bg);
+  color: var(--text);
+}
+.evergreen-home .forest-hero .button { display: inline-flex; align-items: center; justify-content: center; gap: .65rem; min-height: 47px; padding: .65rem 1rem; border-radius: 5px; text-decoration: none; white-space: nowrap; font-weight: 650; }
+.evergreen-home .forest-hero :is(.button, .hero-resources) svg { width: 1.125em; height: 1.125em; }
+.home-forest-bridge { position: relative; z-index: 3; pointer-events: none; }
+.home-forest-bridge svg { display: block; width: 100%; height: clamp(110px, 12vw, 190px); }
+.has-forest-motion .home-forest-bridge { margin-top: -105px; }
+.evergreen-home .home-feature { background: var(--pine); color: var(--cream); min-height: auto; padding-top: 0; }
+.evergreen-home .home-feature h2 { font-size: clamp(2.6rem, 5.7vw, 5.4rem); line-height: .97; letter-spacing: -.055em; }
+.evergreen-home .cta { background-color: var(--pine); }
+
+.league-hub {
+  --first-blue: #285e47;
+  --dark-blue: #102b22;
+  --light-blue: #e4eddf;
+  --orange: #b4652c;
+  --text: #153a2c;
+  --border: #cdd8c9;
+  --card: #fbf9ef;
+  --bg: #f6f3e7;
+}
+.league-hub > header { background: var(--cream); border-color: var(--line); color: var(--ink); }
+.league-hub > header nav a { color: var(--ink); }
+.league-hub .triangle-logo::before { border-color: var(--green); }
+.league-hub .hero h1 { color: var(--cream); }
+.league-hub .hero .subtitle { color: var(--mint); }
+
+/* The planner retains alliance colors and its compact controls. */
+:root[data-theme="light"] .evergreen-planner {
+  --bg-base: #f2f0e5;
+  --bg-panel: #fbf9ef;
+  --bg-inner: #e9efe2;
+  --bg-elevated: #dce9d8;
+  --bg-card: #fbf9ef;
+  --border: #cbd8ca;
+  --border-mid: #b9cbb9;
+  --border-hover: #88a58f;
+  --text-primary: #153a2c;
+  --text-secondary: #4c6557;
+  --accent: #285e47;
+  --accent-soft: #5b9072;
+  --accent-bg: #285e4714;
+  --accent-border: #285e4759;
+}
+@media (max-width: 680px) {
+  .evergreen-ui :is(.hero:not(.home-feature), .page-intro) { background-size: auto 90%, cover; }
+  .evergreen-ui :is(.hero, .page-intro) h1 { font-size: clamp(2.45rem, 10.6vw, 4rem); }
+  .has-forest-motion .home-forest-bridge { margin-top: -90px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .has-forest-motion .home-forest-bridge { margin-top: 0; }
+}

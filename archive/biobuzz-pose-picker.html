@@ -92,8 +92,11 @@
   @media (max-width:750px) { .layout { grid-template-columns:1fr; } .controls { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); align-items:start; } .controls .wide { grid-column:span 2; } .top { margin-bottom:13px; } }
   @media (max-width:540px) { .controls { display:flex; } .field-panel { padding:8px; } .field-head { padding:5px 5px 10px; } .logo { width:40px; height:40px; } .top-controls { width:100%; } .top-controls select { flex:1; } .field-bottom { padding:0 6px; } .app { padding-inline:9px; } }
 </style>
+  <link rel="stylesheet" href="../assets/evergreen-nav.css">
+  <script src="../assets/evergreen-nav.js" defer></script>
 </head>
 <body>
+  <evergreen-navbar class="evergreen-header" role="banner"></evergreen-navbar>
 <div class="app">
   <header class="top">
     <div class="brand"><div class="logo" aria-hidden="true">⌖</div><div><h1>BIOBUZZ Pose Picker</h1><p class="subtitle">FTC • 144 × 144 in field • 18 × 18 in robot</p></div></div>
@@ -449,6 +452,7 @@
     saved=[];selected=-1;current=null;mode='placing';elements.poseName.value='';persist();updateList();updateAll();toast('Saved poses cleared');
   });
   window.addEventListener('keydown',e=>{
+    if(e.defaultPrevented||e.target.closest?.('evergreen-navbar'))return;
     if(e.target instanceof HTMLInputElement||e.target instanceof HTMLSelectElement)return;
     if(e.key==='Escape')newPose();
     else if(e.key==='Enter'&&mode==='aiming')endHeading();

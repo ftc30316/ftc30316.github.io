@@ -9,6 +9,7 @@
             margin: 0;
             padding: 0;
             display: flex;
+            flex-direction: column;
             height: 100vh;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #2c2c2c;
@@ -20,7 +21,8 @@
         #main-layout {
             display: flex;
             width: 100%;
-            height: 100%;
+            flex: 1;
+            min-height: 0;
         }
 
         /* Left Side: Field Display */
@@ -230,8 +232,11 @@
         }
 
     </style>
+  <link rel="stylesheet" href="../../assets/evergreen-nav.css">
+  <script src="../../assets/evergreen-nav.js" defer></script>
 </head>
 <body>
+  <evergreen-navbar class="evergreen-header" role="banner"></evergreen-navbar>
 
 <div id="main-layout">
     <div id="field-container">
@@ -419,6 +424,7 @@
 
     // Keyboard
     window.addEventListener('keydown', (e) => {
+        if (e.defaultPrevented || e.target.closest?.('evergreen-navbar')) return;
         if (e.key === 'ArrowLeft') rotateRobot('left');
         if (e.key === 'ArrowRight') rotateRobot('right');
     });

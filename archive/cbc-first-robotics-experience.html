@@ -89,7 +89,7 @@
       box-shadow: var(--shadow);
     }
 
-    nav ul {
+    .main-nav nav ul {
       display: flex;
       align-items: center;
       gap: 1.35rem;
@@ -581,7 +581,7 @@
         grid-template-columns: 1fr;
       }
 
-      nav ul {
+      .main-nav nav ul {
         display: none;
       }
 
@@ -647,6 +647,8 @@
     }
 
   </style>
+  <link rel="stylesheet" href="../assets/evergreen-nav.css">
+  <script src="../assets/evergreen-nav.js" defer></script>
 </head>
 <body>
   <div class="top-strip">
@@ -656,6 +658,7 @@
     </div>
   </div>
 
+  <evergreen-navbar class="evergreen-header" role="banner"></evergreen-navbar>
   <header class="main-nav">
     <div class="container">
       <div class="brand">

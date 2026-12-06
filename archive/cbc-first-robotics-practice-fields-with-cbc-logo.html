@@ -84,7 +84,7 @@
       box-shadow: var(--shadow);
     }
 
-    nav ul {
+    .main-nav nav ul {
       display: flex;
       align-items: center;
       gap: 1.35rem;
@@ -623,12 +623,14 @@
     @media (max-width: 980px) {
       .hero-content, .split, .cta-band { grid-template-columns: 1fr; }
       .grid-2, .grid-4 { grid-template-columns: 1fr; }
-      nav ul { display: none; }
+      .main-nav nav ul { display: none; }
       .calendar-shell { overflow-x: auto; }
       .calendar-grid { min-width: 850px; }
       .form-row, .reservation { grid-template-columns: 1fr; }
     }
   </style>
+  <link rel="stylesheet" href="../assets/evergreen-nav.css">
+  <script src="../assets/evergreen-nav.js" defer></script>
 </head>
 <body>
   <div class="top-strip">
@@ -638,6 +640,7 @@
     </div>
   </div>
 
+  <evergreen-navbar class="evergreen-header" role="banner"></evergreen-navbar>
   <header class="main-nav">
     <div class="container">
       <div class="brand">

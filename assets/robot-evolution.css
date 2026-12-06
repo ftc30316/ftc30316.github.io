@@ -8,7 +8,7 @@
 .version-card:hover { color: var(--ink); border-color: #89aa92; box-shadow: 0 8px 22px #143c2510; }
 .version-card img { display: block; width: 100%; height: auto; aspect-ratio: 4/3; object-fit: contain; background: #eaf0e8; }
 .version-card > div { padding: 23px; }
-.version-label { font: 700 .8125rem/1.5 ui-monospace, monospace; color: var(--green); text-transform: uppercase; letter-spacing: .04em; }
+.version-label { font: 700 .8125rem/1.5 "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace; color: var(--green); text-transform: uppercase; letter-spacing: .04em; }
 .version-card h3 { font-size: 1.375rem; line-height: 1.3; margin: 12px 0; letter-spacing: -.035em; }
 .version-card p { color: var(--muted); font-size: .9375rem; margin: 0; }
 .version-story { padding-block: 56px; }
@@ -85,3 +85,123 @@
 .version-build-notes p { margin: 0; color: var(--muted); }
 @media(max-width:740px) { .version-build-notes { grid-template-columns: 1fr; gap: 16px; } }
 @media(max-width:540px) { .version-gallery-pair { columns: 1; } }
+
+/* Individual season pages use a compact technical layout. */
+.robot-detail .robot-masthead {
+  border-bottom: 1px solid var(--line);
+  background: linear-gradient(110deg, #f6f3e7 12%, #e0ebdc);
+  color: var(--ink);
+}
+
+.robot-masthead-inner { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); align-items: center; gap: clamp(1rem, 5vw, 3rem); padding-block: clamp(1.4rem, 4vw, 2.8rem); }
+.robot-masthead h1 { margin: 0; font-size: clamp(2.35rem, 5vw, 4.5rem); line-height: .98; }
+.robot-crumb { display: flex; flex-wrap: wrap; gap: .4rem; margin: 0 0 .6rem; color: var(--muted); font-size: .875rem; }
+.robot-crumb a, .robot-detail .text-link { color: #285e47; text-underline-offset: .2em; }
+.robot-summary { max-width: 57ch; margin: .7rem 0 0; color: var(--muted); }
+.robot-masthead-specs { display: flex; flex-wrap: wrap; gap: .34rem; list-style: none; padding: 0; margin: .75rem 0 0; }
+.robot-masthead-specs li { padding: .2rem .48rem; border-radius: 5px; border: 1px solid #beceba; background: #e7efdf; color: #28523e; font-size: .8rem; font-weight: 600; }
+.robot-masthead .actions { margin-top: .85rem; gap: .5rem 1rem; }
+.robot-masthead .button { min-height: 42px; background: #295843; border-color: #295843; color: #f8f5e8; }
+.robot-masthead .button:hover { background: #1d4835; }
+.robot-masthead .version-photo { margin: 0; background: #f7f7ed; }
+.robot-masthead .version-photo img { max-height: 263px; aspect-ratio: 1.88; object-fit: cover; object-position: center 43%; }
+
+.robot-detail :is(.evolution-overview, .evolution-comparison, .version-story) { padding-block: clamp(1.45rem, 4vw, 3rem); scroll-margin-top: 1rem; }
+.robot-detail :is(.evolution-overview, .evolution-comparison) .section-intro { align-items: start; flex-direction: column; gap: .4rem; margin-bottom: 1rem; }
+.robot-detail .section-intro > p { margin: 0; max-width: 63ch; }
+.robot-detail h2 { margin: 0 0 .55rem; font-size: clamp(1.6rem, 3vw, 2.65rem); line-height: 1.1; }
+.robot-detail .version-cards { gap: .8rem; }
+.robot-detail .version-card { background: #fbf9ed; transition: border-color 150ms ease; }
+.robot-detail .version-card:hover { box-shadow: none; }
+.robot-detail .version-card img { aspect-ratio: 1.92; object-fit: cover; }
+.robot-detail .version-card > div { padding: .72rem .85rem .9rem; }
+.robot-detail .version-card h3 { margin: .2rem 0 .28rem; font-size: 1.18rem; }
+.robot-detail .version-card p { font-size: .89rem; line-height: 1.45; }
+.robot-detail .version-label { font: 650 .78rem/1.3 var(--display); text-transform: none; }
+.robot-detail .photo-hint { margin: .7rem 0 0; color: var(--muted); font-size: .85rem; }
+
+.robot-detail .robot-band { background: #e7eee2; }
+.robot-detail .version-feature { gap: clamp(1rem, 4vw, 2.6rem); grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); }
+.robot-detail .version-copy .eyebrow { margin: 0 0 .3rem; font: 650 .85rem/1.3 var(--display); text-transform: none; letter-spacing: normal; }
+.robot-detail .version-copy h3 { margin: .95rem 0 .35rem; font-size: 1.1rem; }
+.robot-detail .version-copy > p { margin: 0 0 .62rem; }
+.robot-detail .version-copy li { margin-bottom: .3rem; }
+.robot-detail .version-lesson { margin-top: .8rem; padding: .75rem .85rem; border: 1px solid #ccd8c8; border-radius: 8px; background: #fbf9ef; }
+.robot-detail .version-lesson h3 { margin: 0 0 .35rem; }
+.robot-detail .version-lesson p + p { margin-top: .35rem; }
+.robot-detail .version-photo { margin: 0; }
+.robot-detail .version-photo figcaption { padding: .5rem .65rem; font-size: .82rem; }
+.robot-detail .version-photo img { background: #e2ebe1; }
+.robot-detail .version-feature > .version-photo img, .robot-detail .version-media > .version-photo img { max-height: 350px; object-fit: contain; }
+.robot-detail .version-gallery-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; margin-top: .5rem; }
+.robot-detail .version-gallery-pair img { aspect-ratio: 4 / 3; object-fit: contain; }
+.robot-detail .version-build-notes { gap: .7rem; margin-top: .8rem; }
+.robot-detail .version-build-notes article { padding: .8rem .95rem; background: #faf8ee; }
+.robot-detail .version-build-notes h3 { margin: 0 0 .35rem; font-size: 1.08rem; }
+.robot-detail .version-build-notes p + p { margin-top: .4rem; }
+.robot-detail .version-takeaway { margin-top: .8rem; padding: .62rem .82rem; border-radius: 8px; }
+.robot-detail .version-specs { margin-block: .8rem; }
+.robot-detail .version-specs > div { padding: .6rem .65rem; }
+.robot-detail .version-specs strong { font-size: clamp(1rem, 2vw, 1.28rem); }
+.robot-detail .version-specs span { font-size: .79rem; margin-top: .2rem; }
+.robot-detail .version-comparison { min-width: 640px; font-size: .875rem; line-height: 1.45; }
+.robot-detail .version-comparison :is(th, td, caption) { padding: .65rem .8rem; }
+.robot-detail .version-comparison thead th { background: #dce9d8; color: var(--ink); }
+.robot-detail .version-comparison thead th:last-child { background: #d0e2ce; }
+
+@media (max-width: 740px) {
+  .robot-masthead-inner, .robot-detail .version-feature { grid-template-columns: minmax(0, 1fr); }
+  .robot-masthead .version-photo { max-width: 560px; }
+  .robot-detail .version-cards { gap: .55rem; }
+  .robot-detail .version-card { display: grid; grid-template-columns: minmax(0, 36%) minmax(0, 1fr); }
+  .robot-detail .version-card img { height: 100%; aspect-ratio: auto; object-fit: contain; }
+}
+
+.robot-evolution .robot-follow { margin-block: clamp(1.1rem, 3.2vw, 2.25rem); padding: 0; }
+
+.robot-follow .robot-follow-panel {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .75rem 1rem;
+  padding: clamp(.85rem, 2.7vw, 1.35rem);
+  border: 1px solid #bfd2bd;
+  border-radius: 12px;
+  background: #e5eee0;
+  color: #16392b;
+}
+
+.robot-follow .robot-follow-icon { display: grid; place-items: center; width: 46px; height: 46px; border: 1px solid #bfd2bd; border-radius: 10px; background: #f1f5e9; color: #275940; }
+.robot-follow .robot-follow-copy h2 { margin: 0; color: #16392b; font-size: clamp(1.16rem, 2.1vw, 1.45rem); line-height: 1.2; letter-spacing: -.025em; }
+.robot-follow .robot-follow-copy p { margin: .24rem 0 0; color: #3f5e4d; font-size: .94rem; }
+.robot-follow-copy span { overflow-wrap: anywhere; }
+
+.robot-follow :is(.robot-follow-button, .robot-follow-links a) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  gap: .55rem;
+  padding: .42rem .7rem;
+  border-radius: 7px;
+  color: #244e3a;
+  font-size: .9rem;
+  font-weight: 650;
+  text-decoration: none;
+  transition: background-color 150ms ease;
+}
+
+.robot-follow a.robot-follow-button { background: #295841; color: #f7f8ee; }
+.robot-follow a.robot-follow-button:hover { background: #204a36; color: #f7f8ee; }
+.robot-follow .robot-follow-links { gap: .35rem .5rem; flex-wrap: wrap; padding-top: .32rem; }
+.robot-follow .robot-follow-links a:hover { background: #e5eee0; color: #244e3a; }
+.robot-follow :is(.robot-follow-button, .robot-follow-links a) svg { flex: 0 0 auto; }
+
+@media (max-width: 640px) {
+  .robot-follow .robot-follow-panel { grid-template-columns: auto minmax(0, 1fr); gap: .62rem .7rem; }
+  .robot-follow .robot-follow-button { grid-column: 1 / -1; justify-self: start; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .robot-follow :is(.robot-follow-button, .robot-follow-links a) { transition: none; }
+}

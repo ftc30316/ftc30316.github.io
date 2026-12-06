@@ -3,77 +3,207 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#092e23">
-  <meta name="description" content="Follow Evergreen Dynamics' BIOBUZZ robot from version 1.0 to 3.0: the first dual-game-piece build, a pollen-focused redesign, and a wider intake with adjustable shooting.">
-  <title>Our Robot: Versions 1.0–3.0 | Evergreen Dynamics</title>
+  <meta name="theme-color" content="#050807">
+  <meta name="description" content="Evergreen Dynamics robots by season: the BIOBUZZ 2026–27 robot and our DECODE 2025–26 rookie robot, with photos and technical specifications.">
+  <title>Our Robots by Season: BIOBUZZ and DECODE | Evergreen Dynamics</title>
   <link rel="icon" href="assets/evergreen-favicon.png?v=20261129-transparent" type="image/png" sizes="64x64">
-  <link rel="stylesheet" href="assets/site.css">
-  <link rel="stylesheet" href="assets/robot-evolution.css">
-  <link rel="stylesheet" href="assets/navigation.css?v=20261130-color-nav">
-  <script src="assets/navigation.js" defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/robot-page.css">
+  <link rel="stylesheet" href="assets/evergreen-nav.css">
+  <script src="assets/evergreen-nav.js" defer></script>
+  <link rel="stylesheet" href="assets/evergreen-footer.css">
+  <script type="module" src="assets/evergreen-footer.js"></script>
 </head>
-<body id="top" class="robot-evolution">
-  <a class="skip" href="#versions">Skip to robot versions</a>
-  <header class="site-header"><div class="wrap header-inner"><a class="brand" href="index.html" aria-label="Evergreen Dynamics home"><img src="evergreen-dynamics-logo.png?v=20261129-transparent" alt="" width="57" height="57"><div class="brand-name">EVERGREEN<span>DYNAMICS</span></div></a><nav class="main-nav" aria-label="Main navigation"><a href="about.html">Our team</a><a href="robot.html" aria-current="page">Our robot</a><a href="workshop.html">Inside the Workshop</a><a href="seasons.html">Seasons</a><a href="community.html">Community</a><a href="sponsors.html">Sponsors</a><a href="tools.html" class="tool-link">Team toolbox</a></nav><button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="site-menu" aria-haspopup="dialog" aria-expanded="false" hidden><span>Menu</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div></header>
-  <dialog class="site-menu" id="site-menu" aria-labelledby="site-menu-title"><div class="menu-content"><div class="menu-heading"><p>Evergreen Dynamics · FTC 30316</p><button class="menu-close" type="button" autofocus><span>Close</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div><h2 id="site-menu-title">Explore our team.</h2><nav class="menu-pages" aria-label="All main pages"><a href="index.html">Home</a><a href="about.html">Our team</a><a href="robot.html" aria-current="page">Our robot</a><a href="workshop.html">Inside the Workshop</a><a href="seasons.html">Seasons</a><a href="community.html">Community</a><a href="sponsors.html">Sponsors</a><a href="tools.html">Team toolbox</a></nav><a class="menu-instagram" href="https://www.instagram.com/evergreendynamics/">Instagram · @evergreendynamics</a></div></dialog>
+<body id="top" class="robot-page">
+  <script>document.documentElement.classList.add('js');</script>
+  <a class="skip" href="#seasons">Skip to the robots</a>
+  <evergreen-navbar class="evergreen-header" role="banner"></evergreen-navbar>
   <main>
-    <section class="hero evolution-hero" aria-labelledby="robot-title"><div class="wrap hero-inner"><div><p class="eyebrow">Our robot / BIOBUZZ 2026–27</p><h1 id="robot-title">One season.<br><span>Three versions.</span></h1><p class="hero-copy">Every build taught us something. From a robot that collected pollen and nectar to a pollen-focused redesign, then a wider intake and adjustable shooter, here's how our BIOBUZZ robot evolved.</p><div class="actions"><a class="button" href="#version-3">Explore version 3.0</a><a class="secondary" href="#comparison">Compare the builds</a></div></div>
-<figure class="version-photo"><img src="assets/robot/versions/v3-img-2363-small.webp" srcset="assets/robot/versions/v3-img-2363-small.webp 640w, assets/robot/versions/v3-img-2363.webp 1600w" sizes="(max-width: 740px) calc(100vw - 36px), 55vw" alt="Version 3.0: the latest build, with a full-width intake and redesigned chassis." width="1600" height="1200" fetchpriority=high><figcaption>Version 3.0: the latest build, with a full-width intake and redesigned chassis.</figcaption></figure>
-    </div><div class="identity"><div class="wrap identity-inner"><span><strong>FTC 30316</strong> · Evergreen Dynamics</span><span>Student designed. <strong>Student built.</strong></span><span>Learn. Test. <strong>Iterate.</strong></span></div></div></section>
-    <section class="wrap evolution-overview" id="versions" aria-labelledby="versions-title"><div class="section-intro"><div><p class="eyebrow">The season, build by build</p><h2 id="versions-title">Keep what works.<br>Rethink what doesn't.</h2></div><p>Each version carried lessons into the next. Explore the three builds, the changes we made, and the problems that pushed us to try another approach.</p></div><nav class="version-cards" aria-label="Explore robot versions">
-      <a class="version-card" href="#version-1"><img src="assets/robot/versions/v1-img-1766-small.webp" srcset="assets/robot/versions/v1-img-1766-small.webp 640w, assets/robot/versions/v1-img-1766.webp 1600w" sizes="(max-width: 540px) calc(100vw - 36px), (max-width: 950px) 45vw, 30vw" alt="Robot version 1.0 on the field" width="1600" height="1200" loading=lazy><div><span class="version-label">Version 1.0 / First build</span><h3>Prove the core idea.</h3><p>Collect both pollen and nectar, then launch them with a compliant underhand shooter.</p></div></a>
-      <a class="version-card" href="#version-2"><img src="assets/robot/versions/v2-img-2005-small.webp" srcset="assets/robot/versions/v2-img-2005-small.webp 640w, assets/robot/versions/v2-img-2005.webp 1600w" sizes="(max-width: 540px) calc(100vw - 36px), (max-width: 950px) 45vw, 30vw" alt="Robot version 2.0 with red alliance number plates" width="1600" height="1200" loading=lazy><div><span class="version-label">Version 2.0 / Pollen focus</span><h3>Control the game piece.</h3><p>Constrain the pollen path and refine the shooter for more consistent feeding and shooting.</p></div></a>
-      <a class="version-card" href="#version-3"><img src="assets/robot/versions/v3-img-2363-small.webp" srcset="assets/robot/versions/v3-img-2363-small.webp 640w, assets/robot/versions/v3-img-2363.webp 1600w" sizes="(max-width: 540px) calc(100vw - 36px), (max-width: 950px) 45vw, 30vw" alt="Robot version 3.0 with its wider intake and parallel-plate chassis" width="1600" height="1200" loading=lazy><div><span class="version-label">Version 3.0 / Latest design</span><h3>Make room to improve.</h3><p>A full-width intake, a centered transition, and a raised, adjustable shooter.</p></div></a>
-    </nav><p class="photo-hint">Select a photo in the version stories to see it larger.</p></section>
-    <section class="robot-band" id="version-1" aria-labelledby="v1-title"><div class="wrap version-story"><div class="version-feature"><div class="version-copy"><p class="eyebrow">Version 1.0 / The starting point</p><h2 id="v1-title">One intake.<br>Two game-piece types.</h2><p>Our first robot used a surgical-tubing intake to pull in both pollen and nectar. A spring-loaded, compliant underhand shooter was designed to adapt to both types.</p><h3>What worked</h3><ul><li>The flywheel shot pollen consistently.</li><li>The underhand shot added topspin, helping pollen stay in the hive.</li><li>A flower-picking wedge gave us access to more pollen during matches.</li><li>Autonomous routines often resulted in a hive tip during matches.</li></ul><div class="version-lesson"><h3>What we learned</h3><p>The shooter springs were too tight for nectar, making those shots inconsistent. Game pieces also had too much freedom to move inside the robot, which caused misfires.</p></div></div>
-<figure class="version-photo"><a href="assets/robot/versions/v1-img-1766.webp" data-photo data-caption="Version 1.0 on the field: our first pollen-and-nectar robot." aria-label="View larger photo: Version 1.0 on the field: our first pollen-and-nectar robot."><img src="assets/robot/versions/v1-img-1766-small.webp" srcset="assets/robot/versions/v1-img-1766-small.webp 640w, assets/robot/versions/v1-img-1766.webp 1600w" sizes="(max-width: 540px) calc(100vw - 36px), (max-width: 950px) 45vw, 33vw" alt="Version 1.0 on the field: our first pollen-and-nectar robot." width="1600" height="1200" loading=lazy></a><figcaption>Version 1.0 on the field: our first pollen-and-nectar robot.</figcaption></figure>
-    </div><div class="version-build-notes"><article><h3>Making room for the shooter</h3><p>The drivetrain used 312 RPM goBILDA motors. Space constraints meant rotating the drive motors and using bevel gears to transfer their motion to the wheels. The arrangement was loud and the gears sometimes jammed, but it created the room needed for the shooter.</p></article><article><h3>Our first custom aluminum plates</h3><p>This was our first robot with custom-fabricated aluminum parallel plates designed by the students. Fabricating our own metal parts was one of the team's goals for the season.</p><p><a class="text-link" href="workshop-parallel-plates.html">Inside the workshop: our first custom metal parts</a></p></article></div><p class="version-takeaway"><strong>The next question:</strong> Could a tighter, pollen-only path make the robot more predictable?</p></div></section>
-    <section class="wrap version-story" id="version-2" aria-labelledby="v2-title"><div class="version-feature"><div class="version-copy"><p class="eyebrow">Version 2.0 / A more focused robot</p><h2 id="v2-title">Pollen only.<br>A more controlled path.</h2><p>The second version deliberately excluded nectar. A front blocker kept it out, while a tightly constrained transition gave pollen a defined path through the robot.</p><h3>Intake, transition, and gate</h3><p>The intake used evenly spaced 48 mm goBILDA hook kickers. We biased the intake ramp toward one side to help combat jams when two pollen arrived together.</p><p>Inside the robot, 48 mm goBILDA gecko wheels moved pollen through the transition. Two goBILDA speed servos moved beams that held pollen back until shoot time.</p><h3>What changed</h3><ul><li>The robot could physically hold only four pollen, helping prevent over-possession penalties.</li><li>Added shooter weight increased rotational inertia for faster shooting.</li><li>Careful compression testing improved shooting consistency, though gate behavior still affected feeding.</li><li>Intake wedges helped collect pollen in the garden.</li></ul><div class="version-lesson"><h3>Where consistency broke down</h3><p>The transition could overpower the gate servos and push pollen into the shooter prematurely. We balanced the system before competition, but shooting remained inconsistent, especially with the first pollen exiting the robot or when only one pollen was loaded.</p><p>Two-pollen intake jams also remained a challenge. The next design needed to improve both collection and controlled feeding.</p><p><a class="text-link" href="workshop-intake-jam.html">Inside the workshop: working through the two-ball jam</a></p></div></div>
-<figure class="version-photo"><a href="assets/robot/versions/v2-img-2005.webp" data-photo data-caption="Version 2.0: the pollen-only build, with a constrained internal path." aria-label="View larger photo: Version 2.0: the pollen-only build, with a constrained internal path."><img src="assets/robot/versions/v2-img-2005-small.webp" srcset="assets/robot/versions/v2-img-2005-small.webp 640w, assets/robot/versions/v2-img-2005.webp 1600w" sizes="(max-width: 540px) calc(100vw - 36px), (max-width: 950px) 45vw, 33vw" alt="Version 2.0: the pollen-only build, with a constrained internal path." width="1600" height="1200" loading=lazy></a><figcaption>Version 2.0: the pollen-only build, with a constrained internal path.</figcaption></figure>
-    </div><div class="gallery-heading"><h3>Three views of version 2.0</h3><p>A three-quarter view above, plus an internal view and a head-on intake view below.</p></div><div class="version-gallery version-gallery-pair"><figure class="version-photo"><a href="assets/robot/versions/v2-img-2009.webp" data-photo data-caption="Version 2.0: an internal view of the transition and shooter assembly." aria-label="View larger photo: Version 2.0: an internal view of the transition and shooter assembly."><img src="assets/robot/versions/v2-img-2009-small.webp" srcset="assets/robot/versions/v2-img-2009-small.webp 640w, assets/robot/versions/v2-img-2009.webp 1600w" sizes="(max-width: 740px) calc(100vw - 36px), 45vw" alt="Version 2.0: an internal view of the transition and shooter assembly." width="1600" height="1200" loading="lazy"></a><figcaption>Version 2.0: an internal view of the transition and shooter assembly.</figcaption></figure><figure class="version-photo"><a href="assets/robot/versions/v2-img-2014.webp" data-photo data-caption="Version 2.0: a head-on view of the pollen intake." aria-label="View larger photo: Version 2.0: a head-on view of the pollen intake."><img src="assets/robot/versions/v2-img-2014-small.webp" srcset="assets/robot/versions/v2-img-2014-small.webp 640w, assets/robot/versions/v2-img-2014.webp 1600w" sizes="(max-width: 740px) calc(100vw - 36px), 45vw" alt="Version 2.0: a head-on view of the pollen intake." width="1600" height="1200" loading="lazy"></a><figcaption>Version 2.0: a head-on view of the pollen intake.</figcaption></figure></div>
-    <p class="version-takeaway"><strong>The next question:</strong> How could we widen pickup, reduce intake jams, improve gate control, and shoot from more field positions?</p></section>
-    <section class="robot-band" id="version-3" aria-labelledby="v3-title"><div class="wrap version-story"><div class="version-feature"><div class="version-copy"><p class="eyebrow">Version 3.0 / The latest design</p><h2 id="v3-title">Wider pickup.<br>More ways to shoot.</h2><p>Version 3.0 keeps the successful ideas from the first two builds while reworking the space available for the intake, transition, and rear underhand shooter.</p><p>New 14-inch parallel plates add goBILDA-compatible mounting positions and recess the drive motors. That opens room for a full-width roller with vector wheels directing pollen toward a central transition channel.</p><div class="version-specs" aria-label="Version 3.0 design specifications"><div><strong>14 in</strong><span>Parallel-plate length</span></div><div><strong>65–85°</strong><span>Adjustable launch angle</span></div><div><strong>1150 RPM</strong><span>Transition motor</span></div></div><h3>Designed around the next challenge</h3><ul><li>A full-width vector-wheel intake directs game pieces toward the center.</li><li>The adjustable shooter supports a wider range of field positions.</li><li>A rising transition gives shots a higher release point to help clear blocker robots.</li><li>The faster transition motor and stronger gate improve control of pollen for faster shooting.</li></ul></div>
-<figure class="version-photo"><a href="assets/robot/versions/v3-img-2363.webp" data-photo data-caption="Version 3.0: a three-quarter view of the full-width intake and redesigned chassis." aria-label="View larger photo: Version 3.0: a three-quarter view of the full-width intake and redesigned chassis."><img src="assets/robot/versions/v3-img-2363-small.webp" srcset="assets/robot/versions/v3-img-2363-small.webp 640w, assets/robot/versions/v3-img-2363.webp 1600w" sizes="(max-width: 740px) calc(100vw - 36px), 45vw" alt="Version 3.0: a three-quarter view of the full-width intake and redesigned chassis." width="1600" height="1200" loading="lazy"></a><figcaption>Version 3.0: a three-quarter view of the full-width intake and redesigned chassis.</figcaption></figure>
-    </div><div class="gallery-heading"><h3>Three views of version 3.0</h3><p>A three-quarter view above, plus front and side views below.</p></div><div class="version-gallery version-gallery-pair"><figure class="version-photo"><a href="assets/robot/versions/v3-img-2313.webp" data-photo data-caption="Version 3.0: a head-on view of the full-width vector-wheel intake." aria-label="View larger photo: Version 3.0: a head-on view of the full-width vector-wheel intake."><img src="assets/robot/versions/v3-img-2313-small.webp" srcset="assets/robot/versions/v3-img-2313-small.webp 640w, assets/robot/versions/v3-img-2313.webp 1600w" sizes="(max-width: 740px) calc(100vw - 36px), 45vw" alt="Version 3.0: a head-on view of the full-width vector-wheel intake." width="1600" height="1200" loading="lazy"></a><figcaption>Version 3.0: a head-on view of the full-width vector-wheel intake.</figcaption></figure><figure class="version-photo"><a href="assets/robot/versions/v3-img-2362.webp" data-photo data-caption="Version 3.0: a side view of the parallel-plate chassis and intake." aria-label="View larger photo: Version 3.0: a side view of the parallel-plate chassis and intake."><img src="assets/robot/versions/v3-img-2362-small.webp" srcset="assets/robot/versions/v3-img-2362-small.webp 640w, assets/robot/versions/v3-img-2362.webp 1600w" sizes="(max-width: 740px) calc(100vw - 36px), 45vw" alt="Version 3.0: a side view of the parallel-plate chassis and intake." width="1600" height="1200" loading="lazy"></a><figcaption>Version 3.0: a side view of the parallel-plate chassis and intake.</figcaption></figure></div>
-    <p class="version-takeaway"><strong>The continuing process:</strong> Build on the lessons, test the changes, and let what happens on the field guide the next iteration.</p></div></section>
-    <section class="wrap evolution-comparison" id="comparison" aria-labelledby="comparison-title"><div class="section-intro"><div><p class="eyebrow">The changes at a glance</p><h2 id="comparison-title">Three versions.<br>Different design decisions.</h2></div><p>Each build reflects what we learned from the one before it. This is the progression of our mechanical design through BIOBUZZ.</p></div><p class="comparison-hint">Scroll across the table to compare all three versions.</p><div class="comparison-scroll" role="region" aria-label="Robot version comparison" tabindex="0"><table class="version-comparison"><caption>How the BIOBUZZ robot changed from 1.0 to 3.0</caption><thead><tr><th scope="col">Design area</th><th scope="col">Version 1.0</th><th scope="col">Version 2.0</th><th scope="col">Version 3.0</th></tr></thead><tbody><tr><th scope="row">Packaging</th><td>First student-designed custom aluminum plates. Rotated 312 RPM drive motors and bevel gears made room for the shooter.</td><td>A constrained, pollen-only path with room for four pollen.</td><td>14-inch parallel plates, more mounting positions, and recessed drive motors.</td></tr><tr><th scope="row">Collection</th><td>Surgical tubing intake for pollen and nectar.</td><td>48 mm hook kickers, a side-biased ramp, garden wedges, and a nectar blocker.</td><td>Full-width vector-wheel roller directing pieces toward the center.</td></tr><tr><th scope="row">Game-piece control</th><td>Pieces could move too freely, causing misfires.</td><td>48 mm gecko-wheel transition and a two-servo beam gate; capacity limited to four pollen.</td><td>A centered transition, 1150 RPM motor, and stronger gate.</td></tr><tr><th scope="row">Shooting</th><td>Spring-loaded underhand shooter; pollen worked better than nectar.</td><td>Added shooter weight and tuned compression; premature feeding still affected first-pollen and single-pollen shots.</td><td>Raised release point and a 65–85° adjustable underhand shooter.</td></tr><tr><th scope="row">What drove the next change</th><td>Nectar inconsistency and movement inside the robot.</td><td>Two-pollen jams, premature feeding, and a need for more shooting positions.</td><td>More room for intake, transfer, and shooter development.</td></tr></tbody></table></div></section>
-    <section class="wrap robot-follow"><aside class="instagram"><div><p class="eyebrow">@evergreendynamics</p><h3>The story keeps evolving.</h3><p>Follow our team for build updates, testing, and the next chapter of our BIOBUZZ season.</p></div><a class="button" href="https://www.instagram.com/evergreendynamics/">Follow us on Instagram</a></aside><p><a class="text-link" href="about.html">Meet the students behind all three builds</a></p></section>
+    <section class="rb-hero" aria-labelledby="robot-title">
+      <img src="assets/robot/versions/v3-img-2363.webp" srcset="assets/robot/versions/v3-img-2363-small.webp 640w, assets/robot/versions/v3-img-2363.webp 1600w" sizes="100vw" alt="BIOBUZZ version 3.0 with its full-width intake and redesigned chassis." width="1600" height="1200" fetchpriority="high">
+      <div class="rb-hero-grid" aria-hidden="true"></div>
+      <div class="wrap rb-hero-inner">
+        <h1 id="robot-title">Every season. A <em>new robot.</em></h1>
+        <p class="lede">Each FTC game sets a new problem. We design, print, cut and wire the answer ourselves, then rebuild it until it works.</p>
+        <div class="rb-actions">
+          <a class="rb-btn primary" href="#biobuzz">BIOBUZZ 2026–27 <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 15 10-10M8 5h7v7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a class="rb-btn ghost" href="#decode">DECODE 2025–26 <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 15 10-10M8 5h7v7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </div>
+      <p class="mono rb-hero-caption">BIOBUZZ v3.0 / Latest build</p>
+    </section>
+
+    <section class="rb-stats rb-light" aria-label="Robots at a glance">
+      <div class="wrap">
+        <ul>
+          <li class="rb-reveal"><b>3</b><span>BIOBUZZ versions built so far</span></li>
+          <li class="rb-reveal"><b>65–85<small>°</small></b><span>BIOBUZZ v3.0 adjustable launch angle</span></li>
+          <li class="rb-reveal"><b>21 → 67</b><span>DECODE offensive power rating, first league meet to Curie</span></li>
+          <li class="rb-reveal"><b>2</b><span>Seasons, all student designed and built</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <div id="seasons" class="rb-light">
+    <!-- BIOBUZZ -->
+    <section class="wrap rb-robot" id="biobuzz" aria-labelledby="biobuzz-title">
+      <div class="rb-robot-head rb-reveal">
+        <div>
+          <span class="mono rb-season">2026–27 · Current season</span>
+          <h2 id="biobuzz-title">BIOBUZZ <svg class="rb-title-pollen" viewBox="0 0 64 64" role="img" aria-label="A pollen game piece"><defs><clipPath id="pc"><circle cx="32" cy="32" r="29"/></clipPath></defs><circle cx="32" cy="32" r="29" fill="#f2c94c"/><g clip-path="url(#pc)"><circle cx="44" cy="46" r="30" fill="#d9a82a"/><circle cx="26" cy="24" r="27" fill="#f2c94c"/></g><g fill="#a97a12"><ellipse cx="18" cy="17" rx="4" ry="5.2" transform="rotate(0 18 17)"/><ellipse cx="42" cy="13" rx="4" ry="5.2" transform="rotate(37 42 13)"/><ellipse cx="51" cy="34" rx="4" ry="5.2" transform="rotate(74 51 34)"/><ellipse cx="13" cy="37" rx="4" ry="5.2" transform="rotate(111 13 37)"/><ellipse cx="32" cy="40" rx="4" ry="5.2" transform="rotate(148 32 40)"/><ellipse cx="42" cy="53" rx="4" ry="5.2" transform="rotate(185 42 53)"/><ellipse cx="22" cy="54" rx="4" ry="5.2" transform="rotate(222 22 54)"/></g><ellipse cx="21" cy="17" rx="7" ry="3.6" fill="#fff" opacity=".45" transform="rotate(-35 21 17)"/><circle cx="32" cy="32" r="29" fill="none" stroke="#7a560a" stroke-width="2"/></svg></h2>
+        </div>
+        <div>
+          <p>Three builds took the robot from a dual-piece intake to a pollen-only design with a full-width roller and an adjustable shooter.</p>
+          <div class="rb-actions">
+            <a class="rb-btn primary" href="robot-biobuzz.html">Full build story <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 15 10-10M8 5h7v7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="rb-gallery rb-plus rb-reveal">
+        <figure><img src="assets/robot/versions/v3-img-2294.webp" srcset="assets/robot/versions/v3-img-2294-small.webp 640w, assets/robot/versions/v3-img-2294.webp 1600w" sizes="(max-width: 700px) 100vw, 62vw" alt="BIOBUZZ version 3.0, three-quarter view of the full-width intake and chassis." width="1600" height="1200" loading="lazy"><figcaption>Version 3.0, three-quarter view</figcaption></figure>
+        <figure><img src="assets/robot/versions/v3-img-2296-small.webp" srcset="assets/robot/versions/v3-img-2296-small.webp 640w, assets/robot/versions/v3-img-2296.webp 1600w" sizes="(max-width: 700px) 50vw, 30vw" alt="BIOBUZZ version 3.0, head-on view of the vector-wheel intake." width="1600" height="1200" loading="lazy"><figcaption>Full-width vector-wheel intake</figcaption></figure>
+        <figure><img src="assets/robot/versions/v2-img-2005-small.webp" srcset="assets/robot/versions/v2-img-2005-small.webp 640w, assets/robot/versions/v2-img-2005.webp 1600w" sizes="(max-width: 700px) 50vw, 30vw" alt="BIOBUZZ version 2.0, the pollen-only build." width="1600" height="1200" loading="lazy"><figcaption>Version 2.0, the pollen-only build</figcaption></figure>
+      </div>
+
+      <div class="rb-specs rb-reveal">
+        <div class="rb-specs-title">
+          <h3>Technical specifications</h3>
+          <p>BIOBUZZ version 3.0. Rows in italics are not confirmed yet.</p>
+        </div>
+        <div class="rb-spec-groups">
+          <section class="rb-spec-group rb-plus" aria-label="Chassis and drive">
+            <h4 data-n="01">Chassis and drive</h4>
+            <dl>
+              <div><dt>Frame</dt><dd>Aluminum channel<small>18 in, confirm</small></dd></div>
+              <div><dt>Plates</dt><dd>14 in parallel plates<small>goBILDA-compatible holes</small></dd></div>
+              <div><dt>Drive</dt><dd>Mecanum<small>confirm</small></dd></div>
+              <div><dt>Motors</dt><dd>goBILDA, recessed in plates<small>312 RPM on v1.0, confirm v3.0</small></dd></div>
+            </dl>
+          </section>
+          <section class="rb-spec-group rb-plus" aria-label="Intake and transfer">
+            <h4 data-n="02">Intake and transfer</h4>
+            <dl>
+              <div><dt>Intake</dt><dd>Full-width vector-wheel roller</dd></div>
+              <div><dt>Pickup</dt><dd>Guides pollen to center</dd></div>
+              <div><dt>Transition</dt><dd>Centered, rising<small>1150 RPM motor</small></dd></div>
+              <div><dt>Gate</dt><dd>Strengthened from v2.0</dd></div>
+            </dl>
+          </section>
+          <section class="rb-spec-group rb-plus" aria-label="Shooter">
+            <h4 data-n="03">Shooter</h4>
+            <dl>
+              <div><dt>Type</dt><dd>Flywheel, raised release<small>rear-mounted, confirm</small></dd></div>
+              <div><dt>Launch angle</dt><dd>65–85° adjustable</dd></div>
+              <div><dt>Flywheel speed</dt><dd class="tbc">To confirm</dd></div>
+            </dl>
+          </section>
+          <section class="rb-spec-group rb-plus" aria-label="Sensing and control">
+            <h4 data-n="04">Sensing and control</h4>
+            <dl>
+              <div><dt>Vision</dt><dd>Limelight<small>confirm</small></dd></div>
+              <div><dt>Capacity</dt><dd>4 pollen on v2.0<small>confirm v3.0</small></dd></div>
+              <div><dt>Weight</dt><dd class="tbc">To confirm</dd></div>
+            </dl>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- DECODE -->
+    <section class="wrap rb-robot" id="decode" aria-labelledby="decode-title">
+      <div class="rb-robot-head rb-reveal">
+        <div>
+          <span class="mono rb-season">2025–26 · Rookie season</span>
+          <h2 id="decode-title">DECODE <svg class="rb-title-pieces" viewBox="0 0 220 120" role="img" aria-label="A purple and a green DECODE game ball."><circle cx="64" cy="64" r="48" fill="#8a5ad6"/><ellipse cx="50" cy="42" rx="5" ry="6.5" fill="#5f37a6"/><ellipse cx="74" cy="36" rx="5" ry="6.5" fill="#5f37a6"/><ellipse cx="84" cy="62" rx="5" ry="6.5" fill="#5f37a6"/><ellipse cx="40" cy="66" rx="5" ry="6.5" fill="#5f37a6"/><ellipse cx="62" cy="70" rx="5" ry="6.5" fill="#5f37a6"/><ellipse cx="72" cy="86" rx="5" ry="6.5" fill="#5f37a6"/><ellipse cx="52" cy="88" rx="5" ry="6.5" fill="#5f37a6"/><ellipse cx="46" cy="40" rx="12" ry="7" fill="#fff" opacity=".25" transform="rotate(-35 46 40)"/><circle cx="158" cy="64" r="48" fill="#3fb06f"/><ellipse cx="144" cy="42" rx="5" ry="6.5" fill="#237a49"/><ellipse cx="168" cy="36" rx="5" ry="6.5" fill="#237a49"/><ellipse cx="178" cy="62" rx="5" ry="6.5" fill="#237a49"/><ellipse cx="134" cy="66" rx="5" ry="6.5" fill="#237a49"/><ellipse cx="156" cy="70" rx="5" ry="6.5" fill="#237a49"/><ellipse cx="166" cy="86" rx="5" ry="6.5" fill="#237a49"/><ellipse cx="146" cy="88" rx="5" ry="6.5" fill="#237a49"/><ellipse cx="140" cy="40" rx="12" ry="7" fill="#fff" opacity=".25" transform="rotate(-35 140 40)"/></svg></h2>
+        </div>
+        <div>
+          <p>Our first FTC robot paired a goBILDA drivetrain with a sorting intake and a turret-mounted flywheel shooter that locked on to the goal with AprilTags.</p>
+          <div class="rb-actions">
+            <a class="rb-btn primary" href="robot-decode.html">Full build story <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 15 10-10M8 5h7v7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="rb-gallery rb-plus rb-reveal">
+        <figure><img src="assets/gallery/decode/decode-0057-l.webp" alt="Team members holding up a drivetrain frame and a long channel during the DECODE build." width="1800" height="1350" loading="lazy"><figcaption>Building the DECODE drivetrain frame</figcaption></figure>
+        <figure><img src="assets/gallery/decode/decode-0014-t.webp" srcset="assets/gallery/decode/decode-0014-t.webp 540w, assets/gallery/decode/decode-0014-l.webp 1350w" sizes="(max-width: 700px) 50vw, 30vw" alt="A goBILDA mecanum wheel with yellow hub." width="540" height="720" loading="lazy"><figcaption>Mecanum wheel</figcaption></figure>
+        <figure><img src="assets/gallery/decode/decode-0185-t.webp" srcset="assets/gallery/decode/decode-0185-t.webp 540w, assets/gallery/decode/decode-0185-l.webp 1350w" sizes="(max-width: 700px) 50vw, 30vw" alt="A goBILDA Pinpoint odometry computer mounted on the robot." width="540" height="720" loading="lazy"><figcaption>goBILDA Pinpoint odometry computer</figcaption></figure>
+      </div>
+
+      <div class="rb-specs rb-reveal">
+        <div class="rb-specs-title">
+          <h3>Technical specifications</h3>
+          <p>DECODE rookie robot. Rows in italics are not confirmed yet.</p>
+        </div>
+        <div class="rb-spec-groups">
+          <section class="rb-spec-group rb-plus" aria-label="Chassis and drive">
+            <h4 data-n="01">Chassis and drive</h4>
+            <dl>
+              <div><dt>Frame</dt><dd>goBILDA drivetrain kit</dd></div>
+              <div><dt>Drive</dt><dd>Mecanum<small>confirm</small></dd></div>
+              <div><dt>Odometry</dt><dd>goBILDA Pinpoint</dd></div>
+              <div><dt>Weight</dt><dd class="tbc">To confirm</dd></div>
+            </dl>
+          </section>
+          <section class="rb-spec-group rb-plus" aria-label="Intake and sorting">
+            <h4 data-n="02">Intake and sorting</h4>
+            <dl>
+              <div><dt>Intake</dt><dd>Roller, then a second tier</dd></div>
+              <div><dt>Sorting</dt><dd>Flickers and gates</dd></div>
+              <div><dt>Endgame</dt><dd>Lift mechanism</dd></div>
+            </dl>
+          </section>
+          <section class="rb-spec-group rb-plus" aria-label="Shooter">
+            <h4 data-n="03">Shooter</h4>
+            <dl>
+              <div><dt>Type</dt><dd>Turret-mounted flywheel</dd></div>
+              <div><dt>Flywheels</dt><dd>Double flywheel</dd></div>
+              <div><dt>Speed</dt><dd>Variable, software controlled</dd></div>
+              <div><dt>Flywheel RPM</dt><dd class="tbc">To confirm</dd></div>
+            </dl>
+          </section>
+          <section class="rb-spec-group rb-plus" aria-label="Targeting">
+            <h4 data-n="04">Targeting</h4>
+            <dl>
+              <div><dt>Vision</dt><dd>Camera, AprilTag tracking</dd></div>
+              <div><dt>Turret</dt><dd>Auto-locking on the goal</dd></div>
+              <div><dt>Tools</dt><dd>Field angle and distance calculator</dd></div>
+              <div><dt>Result</dt><dd>Power rating 21 → 67</dd></div>
+            </dl>
+          </section>
+        </div>
+      </div>
+    </section>
+    </div>
+
+    <section class="rb-follow rb-light">
+      <div class="wrap">
+        <div class="rb-follow-panel rb-plus rb-reveal">
+          <div>
+            <h2>Follow our builds</h2>
+            <p>Robot photos and test updates from <span>@evergreendynamics</span>.</p>
+          </div>
+          <div class="rb-actions" style="margin:0">
+            <a class="rb-btn primary" href="https://www.instagram.com/evergreendynamics/">Follow on Instagram <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 15 10-10M8 5h7v7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <a class="rb-btn ghost" href="about.html">Meet the team</a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
-  <footer><div class="wrap footer-inner"><span><strong>EVERGREEN DYNAMICS</strong> · FTC #30316</span><a href="https://www.instagram.com/evergreendynamics/">Instagram · @evergreendynamics</a><a href="about.html">About our team</a><a href="robot.html">Our robot</a><a href="workshop.html">Inside the Workshop</a><a href="seasons.html">Our seasons</a><a href="community.html">Community & outreach</a><a href="sponsors.html">Our sponsors</a><a href="tools.html">Tools & resources</a></div></footer>
-  <dialog class="photo-viewer" id="photo-viewer" aria-labelledby="viewer-caption"><div class="viewer-toolbar"><span id="viewer-count" aria-live="polite"></span><button type="button" id="viewer-close" autofocus>Close photo</button></div><img id="viewer-image" alt="" width="1600" height="1067"><p id="viewer-caption"></p><div class="viewer-navigation"><button type="button" id="viewer-previous">Previous photo</button><button type="button" id="viewer-next">Next photo</button></div></dialog>
+  <footer class="evergreen-footer" data-evergreen-footer><div class="ef-fallback"><a href="index.html">Evergreen Dynamics</a></div></footer>
   <script>
-    const photoLinks = [...document.querySelectorAll('[data-photo]')];
-    const viewer = document.getElementById('photo-viewer');
-    const viewerImage = document.getElementById('viewer-image');
-    const previous = document.getElementById('viewer-previous');
-    const next = document.getElementById('viewer-next');
-    let current = 0;
-    let opener = null;
-    function showPhoto(index) {
-      current = index;
-      const link = photoLinks[current];
-      viewerImage.src = link.href;
-      viewerImage.alt = link.querySelector('img').alt;
-      document.getElementById('viewer-caption').textContent = link.dataset.caption;
-      document.getElementById('viewer-count').textContent = `Photo ${current + 1} of ${photoLinks.length}`;
-      previous.disabled = current === 0;
-      next.disabled = current === photoLinks.length - 1;
-    }
-    photoLinks.forEach((link,index) => link.addEventListener('click',event => {
-      if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || typeof viewer.showModal !== 'function') return;
-      event.preventDefault();
-      opener = link;
-      showPhoto(index);
-      viewer.showModal();
-    }));
-    document.getElementById('viewer-close').addEventListener('click',() => viewer.close());
-    previous.addEventListener('click',() => { if(current > 0) showPhoto(current - 1); });
-    next.addEventListener('click',() => { if(current < photoLinks.length - 1) showPhoto(current + 1); });
-    viewer.addEventListener('keydown',event => {
-      if(event.key === 'ArrowLeft' && current > 0) { event.preventDefault(); showPhoto(current - 1); }
-      if(event.key === 'ArrowRight' && current < photoLinks.length - 1) { event.preventDefault(); showPhoto(current + 1); }
-    });
-    viewer.addEventListener('close',() => opener?.focus({preventScroll:true}));
-    </script>
+    (function () {
+      var items = document.querySelectorAll('.rb-reveal');
+      if (!('IntersectionObserver' in window)) { items.forEach(function (el) { el.classList.add('in'); }); return; }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+      }, { rootMargin: '0px 0px -8% 0px' });
+      items.forEach(function (el) { io.observe(el); });
+    })();
+  </script>
 </body>
 </html>

@@ -7,8 +7,13 @@
   <link rel="icon" href="assets/logo-256.png">
   <link rel="stylesheet" href="assets/fonts.css">
   <link rel="stylesheet" href="css/style.css?v=24">
+  <link rel="stylesheet" href="../assets/evergreen-ui.css">
+  <link rel="stylesheet" href="../assets/evergreen-footer.css">
+  <script type="module" src="../assets/evergreen-footer.js"></script>
+  <link rel="stylesheet" href="../assets/evergreen-nav.css">
+  <script src="../assets/evergreen-nav.js" defer></script>
 </head>
-<body>
+<body class="evergreen-planner">
   <!-- the BuzzBot: one drawing, reused with <use> -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <defs>
@@ -44,6 +49,7 @@
   </svg>
 
   <div class="page">
+    <evergreen-navbar class="evergreen-header" role="banner"></evergreen-navbar>
     <header class="header">
       <div class="crumbs">
         <a class="homeLink" href="../index.html" title="Evergreen Dynamics home"><img class="logo" src="assets/logo-256.png" alt="Evergreen Dynamics logo"><span class="crumbRoot">Evergreen Dynamics</span></a>
@@ -234,5 +240,6 @@
   <script src="js/field2d.js?v=24"></script>
   <script src="js/view3d.js?v=24"></script>
   <script src="js/app.js?v=24"></script>
+  <footer class="evergreen-footer" data-evergreen-footer><div class="ef-fallback"><a href="../index.html">Evergreen Dynamics</a></div></footer>
 </body>
 </html>

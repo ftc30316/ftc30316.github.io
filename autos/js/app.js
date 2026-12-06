@@ -377,6 +377,7 @@
       setTimeout(() => { $('copyBtn').textContent = 'Copy'; }, 1500);
     });
     document.addEventListener('keydown', (e) => {
+      if (e.defaultPrevented || e.target.closest?.('evergreen-navbar')) return;
       if (['INPUT', 'SELECT', 'BUTTON'].includes(e.target.tagName) && e.code === 'Space') return;
       if ($('exportDlg').open) return;
       if (e.code === 'Space') { e.preventDefault(); playing ? pause() : play(); }

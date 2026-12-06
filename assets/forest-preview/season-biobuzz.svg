@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" fill="none">
+  <defs>
+    <linearGradient id="arena" x1="0" y1="0" x2="640" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#183429"/><stop offset=".7" stop-color="#537158"/><stop offset="1" stop-color="#263f34"/>
+    </linearGradient>
+    <linearGradient id="tiles" x1="322" y1="157" x2="322" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5b6960"/><stop offset="1" stop-color="#263e34"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="228" y1="149" x2="512" y2="250" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#afbcac"/><stop offset=".5" stop-color="#f0eee0"/><stop offset="1" stop-color="#8c9d91"/>
+    </linearGradient>
+    <radialGradient id="yellow" cx=".32" cy=".27" r=".73">
+      <stop stop-color="#ffeca9"/><stop offset=".55" stop-color="#f6c665"/><stop offset="1" stop-color="#b98436"/>
+    </radialGradient>
+    <pattern id="cells" width="40" height="34" patternUnits="userSpaceOnUse">
+      <path d="M0 9 10 3l10 6v12l-10 6-10-6ZM20 21l10-6 10 6v12l-10 6-10-6Z" stroke="#e6cd86" stroke-opacity=".25"/>
+    </pattern>
+    <symbol id="tag" viewBox="0 0 12 12">
+      <path d="M0 0h12v12H0z" fill="#e9e8d9"/>
+      <path d="M1 1h10v10H1z" fill="#172923"/>
+      <path d="M3 3h2v2H3zm5 0h1v3H7v2H5V6h1V4h2zM3 8h2v1H3zm5 0h1v1H8z" fill="#e9e8d9"/>
+    </symbol>
+    <symbol id="cell" viewBox="0 0 106 83">
+      <path d="m16 17 34-14 33 5 18 20-1 37-35 12-29-9Z" fill="currentColor" fill-opacity=".24" stroke="currentColor" stroke-width="3.1" stroke-linejoin="round"/>
+      <path d="m9 30 26-18 30 10 11 11-1 42-36 6-30-14Z" fill="#d9eadc" fill-opacity=".2" stroke="currentColor" stroke-width="3.6" stroke-linejoin="round"/>
+      <path d="m9 30 29 9 38-6m-38 6 1 42m26-59 18-14M9 67l27 1m39 7 25-10m-24-32 25-5" stroke="currentColor" stroke-opacity=".76" stroke-width="1.9" stroke-linejoin="round"/>
+      <path d="m13 55 26 11 32-6v13l-32 6-26-12Z" fill="#26352e" fill-opacity=".78"/>
+      <g opacity=".86">
+        <use href="#tag" x="22" y="62" width="8" height="8"/><use href="#tag" x="33" y="66" width="8" height="8"/>
+        <use href="#tag" x="44" y="65" width="8" height="8"/><use href="#tag" x="55" y="62" width="8" height="8"/>
+      </g>
+    </symbol>
+    <symbol id="flower" viewBox="0 0 42 90">
+      <ellipse cx="21" cy="81" rx="17" ry="6" fill="#2a4735" stroke="#91bd71" stroke-width="3"/>
+      <path d="M7 35v45m28-45v45" stroke="#679854" stroke-width="4"/>
+      <path d="M7 12v36m9-34v34m10-35v34m9-36v37" stroke="#a7cd83" stroke-width="4"/>
+      <ellipse cx="21" cy="47" rx="15" ry="5" fill="#477747" stroke="#a6c983" stroke-width="3.4"/>
+      <ellipse cx="21" cy="11" rx="16" ry="6" fill="#344e35" stroke="#b7d892" stroke-width="4.6"/>
+      <path d="M5 13V9c1-6 17-10 29-5" stroke="#d1e9a6" stroke-width="2.6" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="pollen" viewBox="0 0 40 40">
+      <circle cx="20" cy="20" r="18.5" fill="url(#yellow)" stroke="#eec77b" stroke-width="1"/>
+      <g fill="#8a5d2c"><ellipse cx="13" cy="13" rx="2.8" ry="2.6"/><ellipse cx="24" cy="10" rx="2.7" ry="2.3"/><circle cx="29" cy="21" r="3"/><circle cx="18" cy="22" r="3.6"/><ellipse cx="10" cy="25" rx="2.5" ry="3"/><circle cx="23" cy="31" r="2.6"/></g>
+    </symbol>
+    <symbol id="bee" viewBox="0 0 64 52">
+      <path d="M28 25C11 23 8 6 17 3c8-3 15 8 17 20M33 24c1-16 15-22 19-15 5 8-6 16-15 18" fill="#eef3df" fill-opacity=".89" stroke="#d6dfbd" stroke-width="1.4"/>
+      <ellipse cx="31" cy="32" rx="16" ry="12" fill="#f4bc67" stroke="#443925" stroke-width="1.8"/>
+      <path d="M22 22c-5 8-4 15 0 20m7-21c-4 8-3 16 0 22" stroke="#443925" stroke-width="4.5"/>
+      <path d="m17 31-7 2 7 3" fill="#443925"/>
+      <circle cx="44" cy="31" r="8" fill="#f4bc67" stroke="#443925" stroke-width="1.7"/>
+      <path d="M43 24c0-5 1-7 3-9m3 10c2-4 4-4 6-5" stroke="#443925" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="47" cy="31" r="1.5" fill="#443925"/>
+    </symbol>
+  </defs>
+  <path d="M0 0h640v320H0Z" fill="url(#arena)"/>
+  <path d="M0 0h640v168H0Z" fill="url(#cells)" opacity=".69"/>
+  <path d="M0 151 514 122l126 34v164H0Z" fill="url(#tiles)"/>
+  <path d="M0 154 515 122l125 34M0 166l515-35 125 35" stroke="#adc0a6" stroke-opacity=".44" stroke-width="4"/>
+  <path d="M0 172l640 52M0 192l640 65M0 217l640 76M0 246l591 74M0 283l252 37M90 320l285-186m-116 186 163-189m14 189 36-193m129 193-74-191M0 297l331-157" stroke="#bbc9b4" stroke-opacity=".3"/>
+  <path d="m68 278 111 18 65-43-104-16Zm439-87 58 10 22-15-47-10Z" stroke="#cf776b" stroke-opacity=".76" stroke-width="2.4"/>
+  <path d="m529 241 80 13 27-22-64-13Z" stroke="#77aace" stroke-opacity=".9" stroke-width="2.7"/>
+  <use href="#flower" x="72" y="131" width="38" height="81"/>
+  <use href="#flower" x="555" y="119" width="39" height="84"/>
+  <path d="m187 257 169-31 162 26-163 31Z" fill="#172c25" opacity=".53"/>
+  <!-- The two triangular stands, mounting strips, crossbar, and mirrored pivots. -->
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="m196 249 145 32m59-76 120 32" stroke="#233930" stroke-width="11"/>
+    <path d="m195 248 140 30 185-43-119-31" stroke="#b4c0ae" stroke-width="6"/>
+    <path d="m401 204 41-109 78 140m-325 13 94-115 46 145m-46-145 153-38" stroke="#43584b" stroke-width="12"/>
+    <path d="m401 204 41-109 78 140m-325 13 94-115 46 145m-46-145 153-38" stroke="url(#metal)" stroke-width="6.5"/>
+    <path d="m237 197 79 18m102-54 68 13" stroke="#b8c6b4" stroke-width="4"/>
+    <path d="m292 145 126-32 4 13-124 32Z" fill="#e5c379" stroke="#846d43" stroke-width="1.5"/>
+    <circle cx="290" cy="132" r="9" fill="#738b7a" stroke="#e3e6d3" stroke-width="2"/>
+    <circle cx="442" cy="95" r="9" fill="#738b7a" stroke="#e3e6d3" stroke-width="2"/>
+    <path d="m248 157 42-25 42-48m71-17 39 28 31 45" stroke="#a8bab0" stroke-width="5"/>
+    <path d="m248 157 42-25 42-48m71-17 39 28 31 45" stroke="#e0e6d4" stroke-width="1.4"/>
+  </g>
+  <g color="#d57665">
+    <use href="#cell" x="284" y="44" width="80" height="63" transform="rotate(-17 324 75)"/>
+    <use href="#cell" x="200" y="119" width="86" height="67" transform="rotate(-20 243 151)"/>
+  </g>
+  <g color="#72aad6">
+    <use href="#cell" x="362" y="26" width="87" height="68" transform="rotate(16 405 60)"/>
+    <use href="#cell" x="453" y="109" width="88" height="69" transform="rotate(20 497 143)"/>
+  </g>
+  <path d="M59 90c36 17 46 4 59-6 16-13 40-15 55-5m338-43c24-14 41-9 51 4 8 9 7 16-1 22" stroke="#f5d385" stroke-opacity=".8" stroke-width="1.7" stroke-dasharray="3 5" stroke-linecap="round"/>
+  <use href="#bee" x="171" y="47" width="45" height="37" transform="rotate(-11 195 65)"/>
+  <use href="#bee" x="565" y="20" width="41" height="34" transform="rotate(-18 586 37)"/>
+  <use href="#pollen" x="353" y="101" width="25" height="25"/>
+  <use href="#pollen" x="123" y="191" width="28" height="28"/>
+  <use href="#pollen" x="177" y="233" width="25" height="25"/>
+  <use href="#pollen" x="618" y="246" width="28" height="28"/>
+</svg>

@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" fill="none">
+  <defs>
+    <linearGradient id="wall" x1="42" y1="20" x2="638" y2="317" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#213c32"/><stop offset=".61" stop-color="#53685b"/><stop offset="1" stop-color="#6b7165"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="312" y1="132" x2="312" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#626c61"/><stop offset="1" stop-color="#32433b"/>
+    </linearGradient>
+    <linearGradient id="goal" x1="321" y1="72" x2="433" y2="231" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c77266"/><stop offset=".55" stop-color="#a9524e"/><stop offset="1" stop-color="#724140"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="346" y1="150" x2="493" y2="252" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#dce2d2"/><stop offset=".55" stop-color="#899f91"/><stop offset="1" stop-color="#4e6b61"/>
+    </linearGradient>
+    <linearGradient id="plate" x1="391" y1="228" x2="530" y2="268" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#547357"/><stop offset="1" stop-color="#263f36"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0v28" stroke="#dce5cf" stroke-opacity=".17"/>
+    </pattern>
+    <pattern id="corrugation" width="5" height="5" patternUnits="userSpaceOnUse">
+      <path d="M1 0v5" stroke="#dba093" stroke-opacity=".24" stroke-width=".65"/>
+    </pattern>
+    <symbol id="wheel" viewBox="0 0 60 54">
+      <ellipse cx="30" cy="27" rx="26" ry="22" transform="rotate(-25 30 27)" fill="#192e28" stroke="#607a6a" stroke-width="2"/>
+      <path d="m11 14 8 5m2-11 7 5m3-8 7 5m3-7 7 5M8 27l8 4M10 39l7 4m23-1 8 4" stroke="#768b74" stroke-width="2.4" stroke-linecap="round"/>
+      <ellipse cx="30" cy="27" rx="13" ry="10" transform="rotate(-25 30 27)" fill="#536b5f" stroke="#92a999" stroke-width="1.5"/>
+      <circle cx="30" cy="27" r="4" fill="#d0d9cc"/>
+    </symbol>
+    <symbol id="tag" viewBox="0 0 28 28">
+      <path d="M0 0h28v28H0Z" fill="#eee9d4"/>
+      <path d="M3 3h22v22H3Z" fill="#222c28"/>
+      <path d="M7 7h4v4H7Zm11 0h3v5h-4v7h-4v-6h2v-3h3Zm-11 10h4v4H7Zm11 1h3v3h-3Z" fill="#eee9d4"/>
+    </symbol>
+    <symbol id="artifact" viewBox="0 0 34 34">
+      <circle cx="17" cy="17" r="15" fill="currentColor" stroke="#d5dbc7" stroke-opacity=".62" stroke-width="1.3"/>
+      <path d="M7 14a11 11 0 0 1 11-8" stroke="#f3f1dc" stroke-opacity=".66" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M3 19c6-4 17-1 26 6" stroke="#eeeeda" stroke-opacity=".27"/>
+    </symbol>
+  </defs>
+  <path d="M0 0h640v320H0Z" fill="url(#wall)"/>
+  <path d="M0 0h640v184H0Z" fill="url(#grid)"/>
+  <path d="M0 140 423 101l217 39v180H0Z" fill="url(#floor)"/>
+  <path d="M0 140 423 101l217 39m-640 11 423-39 217 39" stroke="#b2c4b1" stroke-width="3.5" stroke-opacity=".53"/>
+  <path d="m0 175 640 31M0 197l640 40M0 227l640 53M0 269l554 51M12 320l342-205m-163 205 209-205m-26 205 78-204m102 204-47-196" stroke="#d4e0cb" stroke-opacity=".3"/>
+  <path d="m8 252 117-67 88 10-113 74Zm478-57 56 10 40-35-55-8Z" stroke="#d67572" stroke-opacity=".76" stroke-width="2.5"/>
+  <path d="m0 282 116-71 53 7M477 278l87 16 52-44-91-16Z" stroke="#86a8cf" stroke-opacity=".83" stroke-width="2.5"/>
+  <path d="M228 245 339 197l214 43-91 37Z" fill="#192d27" opacity=".45"/>
+
+  <!-- Far blue goal and classifier. -->
+  <g opacity=".68" stroke-linejoin="round">
+    <path d="m458 104 36-27 4-5 5 2 3 8 27 16v55l-75 15Z" fill="#4c6686" stroke="#8cabc3" stroke-width="2"/>
+    <path d="m458 104 36 7 39-13-39-21Z" fill="#5d78a0" stroke="#9cb8cc" stroke-width="1.6"/>
+    <path d="m466 106 27 3 29-11-28-14Z" fill="#293c4f"/>
+    <path d="m528 133 69 26-3 13-68-15Z" fill="#57738a" stroke="#a4b5b4" stroke-width="2"/>
+    <path d="m527 134 70 26m-70-20 70 24" stroke="#c7d3c2" stroke-width="1.8"/>
+    <use href="#tag" x="479" y="119" width="15" height="15"/>
+  </g>
+
+  <!-- Three faces of the triangular motif obelisk, with reduced tag motifs. -->
+  <g stroke-linejoin="round">
+    <path d="m565 57 44 6-31 14-27-9Z" fill="#c4cbbd" stroke="#e3e5d2" stroke-width="1.2"/>
+    <path d="m551 68 27 9v103l-28-12Z" fill="#7a8a7d" stroke="#b8c7b7" stroke-width="1.4"/>
+    <path d="m578 77 31-14v101l-31 16Z" fill="#a0aa9b" stroke="#d3d9c9" stroke-width="1.4"/>
+    <use href="#tag" x="555" y="83" width="17" height="17" transform="rotate(10 563 91)"/>
+    <use href="#tag" x="584" y="79" width="20" height="20" transform="rotate(-16 594 89)"/>
+    <g stroke="#d7ddca" stroke-width="1">
+      <circle cx="585" cy="107" r="2.6" fill="#a48db4"/><circle cx="592" cy="104" r="2.6" fill="#87af72"/><circle cx="599" cy="101" r="2.6" fill="#a48db4"/>
+    </g>
+    <path d="M555 128v32m49-43v37" stroke="#cad2c1" stroke-opacity=".64"/>
+  </g>
+
+  <!-- The red goal has stepped backboards, a triangular mouth and a side arch into the classifier. -->
+  <g stroke-linejoin="round">
+    <path d="m301 104 9-3v-5l9-3v-5l9-3v-5l9-3v-5l9-3v-5l9-3v-5l9-3v-5l8-2V34l19-7 12 3v13l8 5v5l8 5v5l8 5v5l8 5v5l8 5v5l8 5v5l12 7v131l-82-20Z" fill="#ad5d56" stroke="#e0a39b" stroke-width="2"/>
+    <path d="m383 136 80-26v119l-80 20Z" fill="#794745" stroke="#d29088" stroke-width="2.2"/>
+    <path d="m301 104 82 32v113l-82-32Z" fill="url(#goal)" stroke="#d68e82" stroke-width="2.2"/>
+    <path d="m301 104 82 32v113l-82-32Z" fill="url(#corrugation)"/>
+    <path d="m308 104 75 28 72-23-64-29Z" fill="#372d2c" stroke="#e0a096" stroke-width="2.8"/>
+    <path d="m308 104 75 28 8-52Z" fill="#543936"/>
+    <path d="m383 132 8-52 64 29Z" fill="#6a413c"/>
+    <path d="M390 30v49m-84 34v96m153-92v104m-68-77v96" stroke="#e0a095" stroke-opacity=".57"/>
+    <path d="M431 202v-43c0-12 7-23 15-25 9-3 14 3 14 13v45Z" fill="#312c2b" stroke="#c17569" stroke-width="2"/>
+    <path d="m329 124 32 12v43l-32-13Z" fill="#e2c993" stroke="#f5dfad" stroke-width="1.4"/>
+    <use href="#tag" x="334" y="138" width="23" height="23" transform="rotate(18 345 150)"/>
+    <g fill="#e5a598"><circle cx="309" cy="132" r="1.5"/><circle cx="309" cy="168" r="1.5"/><circle cx="309" cy="201" r="1.5"/><circle cx="377" cy="152" r="1.5"/><circle cx="377" cy="231" r="1.5"/></g>
+  </g>
+  <!-- Open aluminum classifier rails and low hinged gate. -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="m438 170 129 55-14 37-133-17Z" fill="#9d514c" stroke="#c47b6d" stroke-width="2"/>
+    <path d="m438 170 22-8 131 56-24 7Z" fill="#c4cbc1" stroke="#e0e4d7" stroke-width="1.7"/>
+    <path d="m438 170 129 55m-132-43 127 54m-122-73 139 59m-133-66 145 62" stroke="#dce5d6" stroke-width="2.3"/>
+    <path d="m436 167-15 78m22-75-16 76m140-21-14 37m37-44-13 34m-150-8 124 17" stroke="#aab8a9" stroke-width="2.2"/>
+    <path d="m558 227 25-9-9 31-24 7Z" fill="#45524b" stroke="#d2ddca" stroke-width="1.6"/>
+    <path d="m556 234 23-8m-25 15 23-8m-25 16 21-7" stroke="#9cafa2" stroke-width="1.4"/>
+    <path d="m437 169 22-8-4 10-20 8Z" fill="#6a776b" stroke="#d4d8ce" stroke-width="1.3"/>
+  </g>
+  <g color="#a48bb4"><use href="#artifact" x="458" y="168" width="23" height="23"/><use href="#artifact" x="501" y="185" width="23" height="23"/><use href="#artifact" x="604" y="263" width="26" height="26"/></g>
+  <g color="#86a96d"><use href="#artifact" x="480" y="176" width="23" height="23"/><use href="#artifact" x="574" y="263" width="27" height="27"/></g>
+  <g transform="translate(127 136) scale(.55)">
+  <!-- DECODE robot illustration: turret-mounted flywheel and sorting intake. -->
+  <ellipse cx="422" cy="281" rx="141" ry="23" fill="#233e31" opacity=".62"/>
+  <use href="#wheel" x="282" y="215" width="57" height="52"/>
+  <use href="#wheel" x="496" y="221" width="61" height="55"/>
+  <path d="m289 209 106-35 157 34-127 46Z" fill="url(#metal)" stroke="#29604d" stroke-width="2"/>
+  <path d="M289 209v29l136 44v-28Z" fill="#6b8373" stroke="#234739" stroke-width="2"/>
+  <path d="m425 254 127-46v28l-127 46Z" fill="url(#plate)" stroke="#234739" stroke-width="2"/>
+  <path d="m315 221 80-25 107 23-93 33Z" fill="#253e34" stroke="#b3bfa9" stroke-width="2"/>
+  <path d="m326 235 61 21 32-10-60-20Z" fill="#ab9bbb" stroke="#3e5249" stroke-width="1.5"/>
+  <path d="m333 233 59 20m-39-25 59 20" stroke="#77658c" stroke-width="3"/>
+  <use href="#wheel" x="388" y="245" width="60" height="54"/>
+  <path d="M336 209v-34l13-6v36m126 28v-40l13-5v39" stroke="#afc0ac" stroke-width="8" stroke-linejoin="round"/>
+  <path d="m376 182 24-14 64 8 15 27-33 17-64-12Z" fill="#648676" stroke="#bdd0ba" stroke-width="2"/>
+  <ellipse cx="419" cy="180" rx="53" ry="16" transform="rotate(-8 419 180)" fill="#8da69a" stroke="#d1d9c9" stroke-width="2"/>
+  <path d="m379 173 9-32 64-17 18 27-5 23-64 16Z" fill="url(#metal)" stroke="#3e6454" stroke-width="2"/>
+  <path d="m388 141 65-17 18 24-66 19Z" fill="#cad7c6" stroke="#587866" stroke-width="2"/>
+  <path d="m404 166 54-15v14l-54 15Z" fill="#273e35" stroke="#688674" stroke-width="1.5"/>
+  <circle cx="420" cy="144" r="10" fill="#5d5171" stroke="#a89cb7" stroke-width="2"/>
+  <path d="m464 230 64-23v17l-64 23Z" fill="#486286" stroke="#c0caba" stroke-width="1.3"/>
+  <path d="m442 258 79-29" stroke="#dbe0cc" stroke-width="1.6" stroke-dasharray="3 5"/>
+  <path d="m395 138 19-29 8-2m44 33 12-18-8-11" stroke="#304d3f" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="m429 110 31-7 13 7-31 8Z" fill="#506d73" stroke="#c3d1bf" stroke-width="1.2"/>
+  </g>
+</svg>

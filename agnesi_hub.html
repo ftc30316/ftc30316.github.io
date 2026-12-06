@@ -21,7 +21,7 @@
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      font-family: Arial, Helvetica, sans-serif;
+      font-family: Geist, ui-sans-serif, system-ui, -apple-system, "Helvetica Neue", sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.5;
@@ -78,7 +78,7 @@
       border-radius: 50%;
     }
 
-    nav a {
+    header nav a {
       color: white;
       text-decoration: none;
       margin-left: 18px;
@@ -255,15 +255,15 @@
     .yes li::marker { color: #0f9f4a; }
     .no li::marker { color: var(--first-red); }
 
-    details {
+    main details {
       background: white;
       border: 1px solid var(--border);
       border-radius: 10px;
       padding: 14px 16px;
     }
-    details + details { margin-top: 10px; }
-    summary { cursor: pointer; font-weight: 800; color: var(--first-blue); }
-    details p { margin-bottom: 0; }
+    main details + details { margin-top: 10px; }
+    main summary { cursor: pointer; font-weight: 800; color: var(--first-blue); }
+    main details p { margin-bottom: 0; }
 
     footer {
       background: var(--dark-blue);
@@ -273,7 +273,7 @@
     }
 
     @media (max-width: 850px) {
-      nav { display: none; }
+      header nav { display: none; }
       .hero-inner { grid-template-columns: 1fr; }
       .grid.three, .grid.two, .chat-wrap { grid-template-columns: 1fr; }
       .members { border-right: none; border-bottom: 1px solid #2d3748; }
@@ -281,8 +281,14 @@
     }
   </style>
 <link rel="icon" href="assets/evergreen-favicon.png?v=20261129-transparent" type="image/png" sizes="64x64">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght;500;600;700;800&family=Geist+Mono:wght;500;600;700&display=swap">  <link rel="stylesheet" href="assets/evergreen-ui.css">
+  <link rel="stylesheet" href="assets/evergreen-footer.css">
+  <script type="module" src="assets/evergreen-footer.js"></script>
+  <link rel="stylesheet" href="assets/evergreen-nav.css">
+  <script src="assets/evergreen-nav.js" defer></script>
 </head>
-<body>
+<body class="evergreen-ui league-hub">
+  <evergreen-navbar class="evergreen-header" role="banner"></evergreen-navbar>
   <header>
     <div class="nav">
       <div class="brand"><span class="triangle-logo"></span><span>FIRST FTC | Agnesi Hub</span></div>
@@ -450,9 +456,6 @@
     </section>
   </main>
 
-  <footer>
-    <strong>Agnesi Hub</strong><br />
-    Building a stronger FTC community across the Agnesi League.
-  </footer>
+  <footer class="evergreen-footer" data-evergreen-footer><div class="ef-fallback"><a href="index.html">Evergreen Dynamics</a></div><p data-footer-note>Building a stronger FTC community across the Agnesi League.</p></footer>
 </body>
 </html>

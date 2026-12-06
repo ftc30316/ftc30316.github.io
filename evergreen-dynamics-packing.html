@@ -9,7 +9,7 @@
 :root { color-scheme: light; --pine: #092e23; --green: #155c42; --gold: #f3c554; --ink: #17372b; --muted: #5b6d63; --line: #dae3dc; --paper: #f5f7f3; --amber: #925410; }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.6 Inter, "Segoe UI", system-ui, sans-serif; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.6 Geist, ui-sans-serif, system-ui, -apple-system, "Helvetica Neue", sans-serif; }
 a { color: inherit; }
 button, input { font: inherit; }
 button { cursor: pointer; min-height: 44px; }
@@ -27,11 +27,11 @@ header { background: var(--pine); color: white; border-bottom: 1px solid #ffffff
 .header-links { display: flex; align-items: center; gap: 30px; font-size: .875rem; }
 .header-links a { text-decoration: none; padding: 8px 0; }
 .header-links a:hover { color: var(--gold); }
-.team-tag { border-left: 1px solid #ffffff30; padding-left: 30px; color: var(--gold); font-family: ui-monospace, monospace; }
+.team-tag { border-left: 1px solid #ffffff30; padding-left: 30px; color: var(--gold); font-family: "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace; }
 .hero { background: var(--pine); color: white; position: relative; overflow: hidden; }
 .hero::before { content: ""; position: absolute; inset: 0; background-image: linear-gradient(#ffffff05 1px, transparent 1px), linear-gradient(90deg, #ffffff05 1px, transparent 1px); background-size: 56px 56px; mask-image: linear-gradient(90deg, transparent 20%, black); pointer-events: none; }
 .hero-inner { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 48px; padding-block: 44px 48px; }
-.eyebrow { margin: 0 0 14px; color: var(--gold); font: 700 .8125rem/1.5 ui-monospace, monospace; letter-spacing: .14em; text-transform: uppercase; }
+.eyebrow { margin: 0 0 14px; color: var(--gold); font: 700 .8125rem/1.5 "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: .14em; text-transform: uppercase; }
 h1 { margin: 0 0 18px; font-size: clamp(2.75rem, 5.6vw, 4.5rem); line-height: 1.07; letter-spacing: -.055em; font-weight: 750; }
 h1 span { color: var(--gold); }
 .subtitle { max-width: 550px; margin: 0; color: #c0d3c7; font-size: 1.0625rem; }
@@ -39,7 +39,7 @@ h1 span { color: var(--gold); }
 .hero-art::before, .hero-art::after { content: ""; position: absolute; border: 1px solid #d9bd6338; border-radius: 50%; inset: -14px; }
 .hero-art::after { inset: -29px; border-style: dashed; border-color: #d9bd6322; }
 .hero-art img { width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 14px 24px #001c1766); }
-.hero-caption { display: flex; justify-content: space-between; gap: 20px; padding-block: 13px; border-top: 1px solid #ffffff18; color: #bacdc0; font: .8125rem/1.6 ui-monospace, monospace; letter-spacing: .04em; }
+.hero-caption { display: flex; justify-content: space-between; gap: 20px; padding-block: 13px; border-top: 1px solid #ffffff18; color: #bacdc0; font: .8125rem/1.6 "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: .04em; }
 main { padding-block: 36px 56px; scroll-margin-top: 24px; }
 .intro { display: flex; justify-content: space-between; align-items: center; gap: 24px; }
 h2 { font-size: 1.875rem; letter-spacing: -.04em; line-height: 1.3; margin: 0; }
@@ -69,8 +69,8 @@ h2 { font-size: 1.875rem; letter-spacing: -.04em; line-height: 1.3; margin: 0; }
 .text-btn { border: 0; background: none; color: var(--green); font-size: .875rem; padding: 4px; }
 .text-btn:hover { text-decoration: underline; text-underline-offset: 4px; }
 .section-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 26px 0 14px; }
-.section-heading h3 { font: 600 .8125rem/1.6 ui-monospace, monospace; text-transform: uppercase; letter-spacing: .08em; margin: 0; }
-.section-heading span { font: .8125rem/1.6 ui-monospace, monospace; color: var(--muted); }
+.section-heading h3 { font: 600 .8125rem/1.6 "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace; text-transform: uppercase; letter-spacing: .08em; margin: 0; }
+.section-heading span { font: .8125rem/1.6 "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace; color: var(--muted); }
 .category { background: white; border: 1px solid var(--line); border-radius: 10px; margin-bottom: 12px; overflow: hidden; transition: border-color .18s; }
 .category:hover { border-color: #89aa92; }
 .category summary { list-style: none; display: flex; align-items: center; gap: 16px; padding: 22px 24px; cursor: pointer; min-height: 94px; }
@@ -150,13 +150,17 @@ dialog p { color: var(--muted); }
 
 .brand img, .hero-art img { border-radius: 0; }
 </style>
-  <link rel="stylesheet" href="assets/navigation.css?v=20261130-color-nav">
-  <script src="assets/navigation.js" defer></script>
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght;500;600;700;800&family=Geist+Mono:wght;500;600;700&display=swap">  <link rel="stylesheet" href="assets/evergreen-ui.css">
+  <link rel="stylesheet" href="assets/evergreen-nav.css">
+  <script src="assets/evergreen-nav.js" defer></script>
+  <link rel="stylesheet" href="assets/evergreen-footer.css">
+  <script type="module" src="assets/evergreen-footer.js"></script>
 </head>
-<body id="top">
+<body id="top" class="evergreen-ui">
 <a class="skip" href="#packing">Skip to packing list</a>
-<header class="site-header"><div class="wrap header-inner"><a class="brand" href="index.html" aria-label="Evergreen Dynamics home"><img src="evergreen-dynamics-logo.png?v=20261129-transparent" alt="" width="57" height="57"><div class="brand-name">EVERGREEN<span>DYNAMICS</span></div></a><nav class="main-nav" aria-label="Main navigation"><a href="about.html">Our team</a><a href="robot.html">Our robot</a><a href="workshop.html">Inside the Workshop</a><a href="seasons.html">Seasons</a><a href="community.html">Community</a><a href="sponsors.html">Sponsors</a><a href="tools.html" class="tool-link">Team toolbox</a></nav><button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="site-menu" aria-haspopup="dialog" aria-expanded="false" hidden><span>Menu</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div></header>
-  <dialog class="site-menu" id="site-menu" aria-labelledby="site-menu-title"><div class="menu-content"><div class="menu-heading"><p>Evergreen Dynamics · FTC 30316</p><button class="menu-close" type="button" autofocus><span>Close</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div><h2 id="site-menu-title">Explore our team.</h2><nav class="menu-pages" aria-label="All main pages"><a href="index.html">Home</a><a href="about.html">Our team</a><a href="robot.html">Our robot</a><a href="workshop.html">Inside the Workshop</a><a href="seasons.html">Seasons</a><a href="community.html">Community</a><a href="sponsors.html">Sponsors</a><a href="tools.html">Team toolbox</a></nav><a class="menu-instagram" href="https://www.instagram.com/evergreendynamics/">Instagram · @evergreendynamics</a></div></dialog>
+<evergreen-navbar class="evergreen-header" role="banner"></evergreen-navbar>
 <section class="hero" aria-labelledby="page-title">
   <div class="wrap hero-inner">
     <div><p class="eyebrow">Evergreen Dynamics / Competition operations</p><h1 id="page-title">Competition <span>packing.</span></h1><p class="subtitle">Every part. Every tool. Every match.<br>Get the team packed and competition ready.</p></div>
@@ -172,7 +176,7 @@ dialog p { color: var(--muted); }
 <div class="section-heading"><h3>Packing categories</h3><span id="category-count"></span></div>
 <div id="categories"></div><div class="empty" id="empty" hidden><strong id="empty-title"></strong><p id="empty-copy"></p></div>
 </main>
-<footer><div class="wrap footer-inner"><span><strong>EVERGREEN DYNAMICS</strong> · FTC #30316</span><span>Saved on this browser only · No team sync</span><a href="tools.html">Back to toolbox</a></div></footer>
+<footer class="evergreen-footer" data-evergreen-footer><div class="ef-fallback"><a href="index.html">Evergreen Dynamics</a></div><p data-footer-note>Saved on this browser only · No team sync</p></footer>
 <dialog id="reset-dialog" aria-labelledby="reset-title"><h2 id="reset-title">Start a fresh packing list?</h2><p>All checked items will be marked missing. This resets every category, including items hidden by the current filter.</p><div class="dialog-actions"><button id="cancel-reset">Keep progress</button><button class="confirm" id="confirm-reset">Clear all</button></div></dialog><div class="toast" role="status" id="toast" hidden>All selections cleared.</div>
 <script>
 const categories = [

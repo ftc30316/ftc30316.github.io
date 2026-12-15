@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b22">
+  <meta name="description" content="Watch Evergreen Dynamics FTC matches, review alliance scoring, and save timestamped driving and engineering observations.">
+  <title>Match Review | Evergreen Dynamics</title>
+  <link rel="icon" href="assets/evergreen-favicon.png?v=20261129-transparent" type="image/png" sizes="64x64">
+  <link rel="stylesheet" href="assets/evergreen-ui.css">
+  <link rel="stylesheet" href="assets/evergreen-nav.css">
+  <link rel="stylesheet" href="assets/evergreen-footer.css">
+  <link rel="stylesheet" href="assets/match-review/review.css">
+  <script src="assets/evergreen-nav.js" defer></script>
+  <script src="assets/evergreen-footer.js" type="module"></script>
+  <script src="assets/match-review/app.mjs" type="module"></script>
+</head>
+<body id="top" class="evergreen-ui match-review-page">
+  <a class="mr-skip" href="#main">Skip to content</a>
+  <evergreen-navbar class="evergreen-header" role="banner"></evergreen-navbar>
+  <main id="main">
+    <section class="mr-hero" aria-labelledby="tool-title">
+      <div class="mr-wrap mr-hero-layout">
+        <div>
+          <a class="mr-back" href="tools.html">← Team Toolbox</a>
+          <h1 id="tool-title">Match Review</h1>
+          <p>Find your match, watch it back, and capture what to practice next.</p>
+        </div>
+        <div class="mr-event" hidden>
+          <p class="mr-kicker" id="event-season"></p>
+          <h2 id="event-name"></h2>
+          <p id="event-location"></p>
+          <a id="event-source" target="_blank" rel="noopener">FIRST event results ↗</a>
+        </div>
+      </div>
+    </section>
+    <noscript><p class="mr-wrap">Enable JavaScript to browse match footage and save reviews.</p></noscript>
+    <div class="mr-wrap mr-workspace" id="workspace" hidden>
+      <section id="browser-view" aria-labelledby="browser-title">
+        <div id="event-stats" class="mr-stats" aria-label="Tournament summary"></div>
+        <p id="event-achievements" class="mr-achievements"></p>
+        <details class="mr-advancement">
+          <summary>Advancement point breakdown</summary>
+          <dl id="advancement-points"></dl>
+        </details>
+        <div class="mr-section-heading">
+          <div><h2 id="browser-title" tabindex="-1">Matches</h2><p id="match-count" role="status"></p></div>
+          <label id="tournament-control" hidden>Tournament <select id="tournament-select"></select></label>
+        </div>
+        <p id="route-message" class="mr-message" hidden></p>
+        <form id="match-filters" class="mr-filters" aria-label="Match filters">
+          <label>Driver <select name="driver"></select></label>
+          <label>Phase <select name="phase"></select></label>
+          <label>Result <select name="result"></select></label>
+          <label>Alliance partner <select name="partner"></select></label>
+          <label>Opponent <select name="opponent"></select></label>
+          <label>Review status <select name="status"></select></label>
+        </form>
+        <ul class="mr-matches" id="match-list"></ul>
+        <section class="mr-panel mr-chart-panel" aria-labelledby="chart-title">
+          <div class="mr-section-heading">
+            <div><h2 id="chart-title">Match scoring</h2><p>Alliance totals for the matches shown above. Select a match to watch it.</p></div>
+          </div>
+          <div class="mr-legend" aria-hidden="true"><span>Evergreen alliance</span><span>Opposing alliance</span></div>
+          <ul id="match-chart" class="mr-chart"></ul>
+        </section>
+      </section>
+
+      <section id="review-view" aria-labelledby="review-title" hidden>
+        <div class="mr-review-nav">
+          <a class="mr-button mr-secondary" id="back-to-matches" href="?">← All matches</a>
+          <div class="mr-actions">
+            <a class="mr-button mr-secondary" id="previous-match">← Previous</a>
+            <a class="mr-button mr-secondary" id="next-match">Next →</a>
+            <button type="button" class="mr-button mr-secondary" id="copy-match">Copy match link</button>
+          </div>
+        </div>
+        <div class="mr-section-heading">
+          <div><p id="review-subtitle" class="mr-kicker"></p><h2 id="review-title" tabindex="-1"></h2></div>
+          <label>Review status <select id="review-status"></select></label>
+        </div>
+        <div class="mr-review-grid">
+          <div>
+            <div id="player-frame" class="mr-player"></div>
+            <p id="player-message" class="mr-message" role="status" hidden></p>
+            <div class="mr-player-toolbar">
+              <div class="mr-actions" aria-label="Playback controls" role="group">
+                <button class="mr-button mr-secondary" id="restart" type="button" data-player disabled>Restart match</button>
+                <button class="mr-button mr-secondary" type="button" data-player data-skip="-5" aria-label="Back 5 seconds" disabled>−5s</button>
+                <button class="mr-button mr-secondary" type="button" data-player data-skip="10" aria-label="Forward 10 seconds" disabled>+10s</button>
+                <span class="mr-clock" id="elapsed" aria-label="Time from match start">—</span>
+              </div>
+              <a id="watch-youtube" target="_blank" rel="noopener">Open on YouTube ↗</a>
+            </div>
+            <section class="mr-panel mr-timeline" aria-labelledby="timeline-title">
+              <div class="mr-section-heading">
+                <div><h3 id="timeline-title">Match timeline</h3><p>Bookmark plays or mark a phase change as you watch.</p></div>
+                <button type="button" id="mark-moment" class="mr-button mr-primary">Mark current moment</button>
+              </div>
+              <div id="timeline-track" class="mr-timeline-track" hidden></div>
+              <ul id="bookmark-list" class="mr-bookmarks"></ul>
+            </section>
+          </div>
+          <aside class="mr-panel mr-score-panel" id="match-details" aria-label="Match details"></aside>
+        </div>
+        <div class="mr-notes-grid">
+          <form class="mr-panel" id="notes-form">
+            <h3>Review notes</h3>
+            <div class="mr-field-grid">
+              <label>What went well? <textarea name="strengths" rows="3" maxlength="4000"></textarea></label>
+              <label>What could improve? <textarea name="improvements" rows="3" maxlength="4000"></textarea></label>
+              <label>What did we learn? <textarea name="lessons" rows="3" maxlength="4000"></textarea></label>
+              <label>What should we practice or change? <textarea name="practice" rows="3" maxlength="4000"></textarea></label>
+            </div>
+            <button type="submit" class="mr-button mr-primary">Save notes</button>
+          </form>
+          <section class="mr-panel" aria-labelledby="actions-title">
+            <h3 id="actions-title">Follow-up actions</h3>
+            <ul id="action-list" class="mr-followups"></ul>
+            <form id="action-form" class="mr-form">
+              <label>Action <input name="text" required maxlength="300" placeholder="e.g. Practice recovering from a missed pickup"></label>
+              <label>Type <select name="kind"><option>Engineering</option><option>Driver practice</option><option>Strategy</option></select></label>
+              <button type="submit" class="mr-button mr-secondary">Add action</button>
+            </form>
+          </section>
+        </div>
+      </section>
+
+      <section class="mr-panel mr-storage" aria-labelledby="storage-title">
+        <div><h2 id="storage-title">Review backups</h2><p>Reviews are saved in this browser. Export a backup to move them to another device or share them.</p></div>
+        <div class="mr-actions">
+          <button class="mr-button mr-secondary" type="button" id="export-reviews">Export JSON</button>
+          <button class="mr-button mr-secondary" type="button" id="import-reviews">Import JSON</button>
+          <button class="mr-button mr-secondary" type="button" id="delete-review" hidden>Delete this review</button>
+          <input type="file" id="backup-file" accept=".json,application/json" hidden>
+        </div>
+      </section>
+      <p class="mr-storage-warning mr-message" id="storage-warning" role="status" hidden></p>
+      <p id="feedback" class="mr-feedback" role="status" hidden></p>
+    </div>
+  </main>
+  <footer class="evergreen-footer" data-evergreen-footer><div class="ef-fallback"><a href="index.html">Evergreen Dynamics</a></div></footer>
+
+  <dialog id="bookmark-dialog" class="mr-dialog" aria-labelledby="bookmark-title">
+    <form id="bookmark-form" class="mr-form">
+      <h2 id="bookmark-title">Bookmark a moment</h2>
+      <label>Title <input name="title" maxlength="120" required autofocus></label>
+      <div class="mr-field-grid">
+        <label>Video timestamp <input name="timestamp" inputmode="text" required aria-describedby="timestamp-help"></label>
+        <label>Category <select name="category"></select></label>
+      </div>
+      <p id="timestamp-help" class="mr-help">Enter seconds or a timestamp such as 2:22:20.</p>
+      <label>Observation <textarea name="detail" rows="3" maxlength="4000"></textarea></label>
+      <div class="mr-field-grid">
+        <label>Severity <select name="severity"><option value="">None</option><option>Low</option><option>Moderate</option><option>High</option></select></label>
+        <label>Reviewer <input name="reviewer" maxlength="80"></label>
+      </div>
+      <label>Follow-up action <input name="followUp" maxlength="300"></label>
+      <div class="mr-actions">
+        <button type="submit" class="mr-button mr-primary">Save bookmark</button>
+        <button type="button" class="mr-button mr-secondary" data-close-dialog>Cancel</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="import-dialog" class="mr-dialog" aria-labelledby="import-title">
+    <form id="import-form" class="mr-form">
+      <h2 id="import-title">Import review backup</h2>
+      <p id="import-preview"></p>
+      <label class="mr-check"><input type="checkbox" name="replace"> Replace existing reviews for matches in this backup</label>
+      <div class="mr-actions">
+        <button type="submit" class="mr-button mr-primary">Import reviews</button>
+        <button type="button" class="mr-button mr-secondary" data-close-dialog>Cancel</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>

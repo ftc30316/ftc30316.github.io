@@ -48,6 +48,27 @@ test('Curie totals use the complete alliance scores including Q3 and the tiebrea
   }
 });
 
+test('official hive tips are retained by alliance and phase, including zero counts', () => {
+  // FIRST USWACULT scorecards: red Auto, red TeleOp, blue Auto, blue TeleOp.
+  const expected = {
+    Q3: [1, 0, 1, 8],
+    Q10: [0, 1, 1, 4],
+    Q13: [0, 1, 1, 4],
+    Q18: [0, 2, 1, 2],
+    Q25: [0, 4, 1, 3],
+    M4: [1, 1, 1, 0],
+    M7: [1, 5, 2, 4],
+    M10: [1, 2, 1, 8],
+    M11: [1, 3, 1, 4],
+    M11TB: [1, 4, 1, 8],
+  };
+  const actual = Object.fromEntries(matches.map(({ label, hiveTips: { red, blue } }) =>
+    [label, [red.auto, red.teleop, blue.auto, blue.teleop]]));
+  assert.deepEqual(actual, expected);
+  assert.equal(q3.scoring.teleopDetail, 0);
+  assert.equal(matches[1].scoring.teleopDetail, 80);
+});
+
 test('filters can combine driver, phase, result, partner, opponent and review status', () => {
   assert.equal(filterMatches(matches, { driver: 'isaac' }, {}).length, 7);
   assert.equal(filterMatches(matches, { driver: 'sami' }, {}).length, 3);

@@ -10,6 +10,7 @@ The first event is in [curie-2026.mjs](../assets/match-review/curie-2026.mjs). T
 - To update a driver assignment, set the match’s `driver` to the corresponding ID in `drivers`. Add a first-name display entry to that directory for a new driver.
 - For a new tournament, add a data module using Curie’s event structure and register it in the event list in [model.mjs](../assets/match-review/model.mjs). Use a unique event ID and match labels unique within the event. Keep published IDs and labels stable so existing links and review backups keep working. Reference the shared team directory by number and add any new teams there.
 - Give each match its red and blue lineups and official final scores. Store the team alliance’s Autonomous, TeleOp, and points from opponent penalties in `scoring`. If the season has a TeleOp scoring subset, set the event’s label and fill in `teleopDetail`. The subset is part of the TeleOp total. Use `scheduled` only for a known scheduled local match time.
+- For BIOBUZZ matches, copy the official scorecard’s Auto and TeleOp `TIPS` rows into `hiveTips.red` and `hiveTips.blue`. Enter `0` for a recorded zero. These counts are separate from hive points in `scoring`.
 
 ## Review storage and playback
 

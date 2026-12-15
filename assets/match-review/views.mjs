@@ -83,7 +83,7 @@ export function scoreDetails(match, tournament) {
   const rows = [
     ['Autonomous', match.scoring.auto],
     ['TeleOp', match.scoring.teleop],
-    [`${tournament.teleopDetailLabel} (included in TeleOp)`, match.scoring.teleopDetail],
+    [`${tournament.teleopDetailLabel} points (included in TeleOp)`, match.scoring.teleopDetail],
     ['Points from opponent penalties', match.scoring.penalties],
   ];
   for (const [label, value] of rows) {
@@ -93,8 +93,31 @@ export function scoreDetails(match, tournament) {
     stats.append(row);
   }
   view.append(heading, alliances(match), el('p', 'mr-help', 'Evergreen alliance breakdown'), stats);
+  if (match.hiveTips) view.append(hiveTipTable(match));
   if (match.context) view.append(el('p', 'mr-message', match.context));
   return view;
+}
+
+function hiveTipTable(match) {
+  const table = el('table', 'mr-hive-tips');
+  table.createCaption().textContent = 'Hive-tip counts';
+  const heading = table.createTHead().insertRow();
+  for (const label of ['Alliance', 'Auto', 'TeleOp']) {
+    const cell = el('th', null, label);
+    cell.scope = 'col';
+    heading.append(cell);
+  }
+  const body = table.createTBody();
+  for (const [color, label] of [['red', 'Red'], ['blue', 'Blue']]) {
+    const row = body.insertRow();
+    const alliance = el('th', null, label);
+    alliance.scope = 'row';
+    row.append(alliance);
+    for (const phase of ['auto', 'teleop']) {
+      row.insertCell().textContent = match.hiveTips[color]?.[phase] ?? '—';
+    }
+  }
+  return table;
 }
 
 export function tournamentStats(tournament, reviews) {

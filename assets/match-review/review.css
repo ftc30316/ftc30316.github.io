@@ -113,6 +113,11 @@
 .mr-score-panel dt { color: var(--muted); }
 .mr-score-panel dl div { display: flex; justify-content: space-between; gap: .5rem; padding-block: .27rem; border-bottom: 1px solid var(--line); }
 .mr-score-panel dd { font-weight: 700; }
+.mr-hive-tips { width: 100%; margin-top: .85rem; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.mr-hive-tips caption { padding-bottom: .25rem; text-align: left; font-weight: 700; }
+.mr-hive-tips :is(th, td) { padding: .3rem .4rem; border-bottom: 1px solid var(--line); text-align: right; }
+.mr-hive-tips th:first-child { text-align: left; }
+.mr-hive-tips thead { background: var(--sage); color: var(--pine); font-size: .86rem; }
 .mr-score-panel .mr-message { margin-top: .75rem; }
 .mr-notes-grid { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); margin-top: 1rem; }
 .mr-field-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; }

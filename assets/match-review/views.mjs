@@ -65,13 +65,15 @@ export function matchCard(match, tournament, review) {
     el('span', null, `TeleOp ${match.scoring.teleop}`),
   );
   if (match.scoring.teleopDetail !== undefined) {
-    breakdown.append(el('span', null, `${tournament.teleopDetailLabel} ${match.scoring.teleopDetail}`));
+    breakdown.append(el('span', null, `${tournament.teleopDetailLabel} ${match.scoring.teleopDetail} pts`));
   }
   const footer = el('div', 'mr-card-footer');
   const link = matchLink(match, 'mr-button mr-primary', 'Watch / review');
   link.setAttribute('aria-label', `Watch or review ${match.name}`);
   footer.append(link, el('p', null, review?.status ?? statuses[0]));
-  card.append(header, meta, alliances(match), breakdown, footer);
+  card.append(header, meta, alliances(match), breakdown);
+  if (match.hiveTips) card.append(hiveTipTable(match));
+  card.append(footer);
   return card;
 }
 
@@ -112,6 +114,9 @@ function hiveTipTable(match) {
     const row = body.insertRow();
     const alliance = el('th', null, label);
     alliance.scope = 'row';
+    if (color === match.alliance) {
+      alliance.append(' ', el('span', 'mr-hive-tip-team', String(teamNumber)));
+    }
     row.append(alliance);
     for (const phase of ['auto', 'teleop']) {
       row.insertCell().textContent = match.hiveTips[color]?.[phase] ?? '—';

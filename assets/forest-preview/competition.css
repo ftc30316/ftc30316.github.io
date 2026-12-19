@@ -1,3 +1,20 @@
+.competition-history .curie-feature {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  align-items: center;
+  gap: clamp(1.25rem, 4vw, 3.5rem);
+  margin-bottom: clamp(2rem, 5vw, 4rem);
+  color: #102b22;
+}
+.curie-feature img { width: 100%; height: auto; border-radius: 14px; }
+.curie-feature .mono { color: #345c49; font-size: .8rem; }
+.competition-history .curie-feature h2 { margin: .7rem 0; font-size: clamp(1.85rem, 3.6vw, 3.6rem); line-height: 1.04; }
+.curie-feature p { margin: 0 0 1rem; line-height: 1.55; }
+.curie-feature a { display: inline-block; background: #f3c554; color: #102b22; padding: .75rem 1rem; border-radius: 8px; font-weight: 700; }
+.curie-feature a:hover { text-decoration: underline; }
+@media (max-width: 800px) {
+  .competition-history .curie-feature { grid-template-columns: 1fr; }
+}
 .competition-history {
   position: relative;
   background: #f6f3e7;

@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FTC Data Logger | Evergreen Dynamics</title>
+<link rel="stylesheet" href="assets/evergreen-ui.css">
+<link rel="stylesheet" href="assets/evergreen-nav.css">
+<link rel="stylesheet" href="assets/evergreen-footer.css">
+<script defer src="assets/evergreen-nav.js"></script>
+<script type="module" src="assets/evergreen-footer.js"></script>
+<style>
+body{margin:0;background:#f1e6d3;color:#123829;font:16px/1.6 system-ui,sans-serif}
+#logger{max-width:920px;margin:auto;padding:36px 5% 70px;overflow-wrap:anywhere}
+#logger a{color:#12563c;font-weight:650}
+#logger section{background:#fffdf8;border-radius:16px;padding:clamp(16px,4vw,36px);margin-top:20px}
+#logger h1,#logger h2{line-height:1.1;letter-spacing:-.04em;margin:12px 0}
+#logger h1{font-size:clamp(38px,6vw,64px)}
+#logger h2{font-size:clamp(24px,4vw,32px)}
+#logger small{color:#206548;font:bold 13px monospace;letter-spacing:.08em}
+.intro,.codebar,#settings{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.intro div{flex:1 1 320px}
+.intro svg{width:26%;min-width:150px}
+#logger label{flex:1 1 150px;font-weight:650}
+#logger input{display:block;width:100%;box-sizing:border-box;margin-top:6px;padding:10px;border:1px solid #849f91;border-radius:6px;font:inherit}
+#estimate{padding:12px;background:#e4f3ee;border-left:4px solid #216647}
+.codebar{background:#092e23;color:white;border-radius:9px 9px 0 0;padding:12px;margin-top:18px}
+.codebar strong{margin-right:auto;font:600 15px monospace}
+.codebar button{font:600 14px system-ui;padding:10px;background:white;color:#092e23;border:0;border-radius:5px;cursor:pointer}
+.codebar button[data-file]{background:#f3c554}
+.codebar button:disabled{opacity:.55;cursor:default}
+#logger summary{cursor:pointer;background:#e4f3ee;padding:10px;margin-top:3px}
+#logger pre{margin:0;overflow:auto;background:#102c24;color:#e1f8ea;padding:16px;font:14px/1.6 monospace;max-height:440px;overflow-wrap:normal}
+#logger code{color:#16583c;background:#edf3eb}
+#logger li{margin-bottom:10px}
+@media(max-width:580px){.intro svg{display:none}.codebar strong{width:100%}}
+</style>
+</head>
+<body class="evergreen-ui">
+<evergreen-navbar class="evergreen-header" role="banner"></evergreen-navbar>
+<main id="logger">
+<a href="tools.html">← Team Toolbox</a>
+<div class="intro"><div><h1>FTC Data Logger</h1>
+<p>Capture a flywheel speed dip without writing to disk during the control loop. Set up a Java test, save a CSV on the Control Hub and measure recovery after a shot.</p></div><svg viewBox="0 0 240 128" aria-hidden="true">
+          <rect x="19" y="13" width="202" height="102" rx="9" fill="#092e23"/>
+          <path d="M34 36H206M34 63H206M34 90H206M60 25V103M120 25V103M180 25V103" stroke="#315b49"/>
+          <path d="M34 36H206" stroke="#f3c554" stroke-dasharray="5 4" stroke-width="2"/>
+          <path d="M34 40L66 38L76 92Q86 99 94 66T119 37L145 39L155 86Q166 95 174 60T206 37" fill="none" stroke="#82e6bf" stroke-width="3"/>
+          <g fill="#f3c554"><circle cx="76" cy="92" r="4"/><circle cx="155" cy="86" r="4"/></g>
+        </svg></div>
+<section>
+<small>01 / JAVA SETUP</small>
+<h2>Configure your test</h2>
+<p>The demo reads the encoder without powering the motor. Enter its exact name from the robot configuration. Peak loop rate estimates storage only. It doesn’t change the sampling rate.</p>
+<form id="settings">
+<label>Motor name<input id="motor" value="shooter" required maxlength="80"></label>
+<label>Duration (s)<input id="seconds" type="number" min="1" max="120" value="10" required></label>
+<label>Peak rate (Hz)<input id="rate" type="number" min="1" max="5000" value="200" required></label>
+<label>Buffer (rows)<input id="rows" type="number" min="1" max="1000000" value="10000" required></label>
+</form>
+<p id="estimate" role="status"></p>
+<p>Put both files in <code>TeamCode/src/main/java/org/firstinspires/ftc/teamcode/</code> and build your robot app. Preview or download the current settings below.</p>
+<div class="codebar"><strong>RAMDataLogger.java</strong><button type="button" data-copy="loggerCode">Copy</button><button type="button" data-file="loggerCode" download="RAMDataLogger.java">Download</button></div>
+<details ><summary>View RAMDataLogger.java</summary><pre id="loggerCode">package org.firstinspires.ftc.teamcode;
+
+import java.io.BufferedWriter;
+import java.io.File;
+import java.io.FileWriter;
+import java.io.IOException;
+
+public final class RAMDataLogger {
+    private final long[] timeNs;
+    private final double[] target, actual;
+    private final int[] marker;
+    private long startNs;
+    private int count, dropped;
+
+    public RAMDataLogger(int capacity) {
+        if (capacity &lt;= 0) throw new IllegalArgumentException("capacity");
+        timeNs = new long[capacity];
+        target = new double[capacity];
+        actual = new double[capacity];
+        marker = new int[capacity];
+    }
+
+    public void start() {
+        count = dropped = 0;
+        startNs = System.nanoTime();
+    }
+
+    public void record(double targetTps, double actualTps, boolean marked) {
+        if (count == timeNs.length) {
+            dropped++;
+            return;
+        }
+        timeNs[count] = System.nanoTime() - startNs;
+        target[count] = targetTps;
+        actual[count] = actualTps;
+        marker[count] = marked ? 1 : 0;
+        count++;
+    }
+
+    public int size() { return count; }
+    public int dropped() { return dropped; }
+
+    public File save(File dir) throws IOException {
+        if (!dir.isDirectory() &amp;&amp; !dir.mkdirs()) {
+            throw new IOException("Cannot create " + dir);
+        }
+        File file = File.createTempFile("flywheel_", ".csv", dir);
+        try (BufferedWriter out = new BufferedWriter(new FileWriter(file))) {
+            out.write("time_ms,target_tps,actual_tps,sample_gap_ms,marker");
+            out.newLine();
+            for (int i = 0; i &lt; count; i++) {
+                double gap = i == 0 ? 0 : (timeNs[i] - timeNs[i-1]) / 1e6;
+                out.write(timeNs[i] / 1e6 + "," + target[i] + "," +
+                          actual[i] + "," + gap + "," + marker[i]);
+                out.newLine();
+            }
+        }
+        return file;
+    }
+}</pre></details>
+<div class="codebar"><strong>FlywheelLog.java</strong><button type="button" data-copy="demo">Copy</button><button type="button" data-file="demo" download="FlywheelLog.java">Download</button></div>
+<details ><summary>View FlywheelLog.java</summary><pre id="demo">package org.firstinspires.ftc.teamcode;
+
+import android.os.Environment;
+import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
+import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
+import com.qualcomm.robotcore.hardware.DcMotorEx;
+import java.io.File;
+import java.io.IOException;
+
+@TeleOp(name = "Flywheel Log", group = "Tests")
+public class FlywheelLog extends LinearOpMode {
+    @Override public void runOpMode() {
+        DcMotorEx shooter = hardwareMap.get(DcMotorEx.class, "shooter");
+        RAMDataLogger log = new RAMDataLogger(10000);
+        waitForStart();
+        if (isStopRequested()) return;
+
+        log.start();
+        resetRuntime();
+        while (opModeIsActive() &amp;&amp; getRuntime() &lt; 10.0) {
+            double velocity = shooter.getVelocity();
+            log.record(0.0, velocity, gamepad1.a);
+            sleep(10); // Pace this standalone demo only.
+        }
+        if (isStopRequested()) return;
+
+        // In a powered test, stop all mechanisms before exporting.
+        try {
+            File dir = new File(Environment.getExternalStorageDirectory(),
+                                "FIRST/datalogs");
+            File saved = log.save(dir);
+            telemetry.addData("Saved", saved.getName());
+            telemetry.addData("Rows", log.size());
+            telemetry.addData("Dropped", log.dropped());
+        } catch (IOException | SecurityException e) {
+            telemetry.addData("Save failed", e.getMessage());
+        }
+        telemetry.update();
+        while (opModeIsActive()) sleep(100);
+    }
+}</pre></details>
+<details><summary>Add logging to your existing OpMode</summary>
+<p>Use the same package and copy the Environment, File and IOException imports from FlywheelLog. Run only one OpMode at a time.</p>
+<ol>
+<li>Before <code>waitForStart()</code>, allocate <code id="allocation"></code> This single-threaded logger stores numbers in fixed arrays. Once full it keeps the earliest rows and counts dropped samples.</li>
+<li>After START and the stop check, call <code>log.start();</code> once. In your loop, call <code>log.record(targetTps, velocity, feederActive);</code> with your live setpoint, existing encoder reading and boolean marker. Omit the demo’s sleep. Note whether the marker records a feeder command or a sensor event. A command can precede contact.</li>
+<li>End the test while the OpMode is active. Stop all mechanisms, then reuse the save and telemetry block from the demo. Formatting rows and writing storage can delay the loop enough to miss the lowest speed. A crash or power loss before saving loses the run.</li>
+</ol></details>
+</section>
+<section><small>02 / DRIVER STATION</small><h2>Verify one recording</h2>
+<p>Select <strong>Flywheel Log</strong>, press INIT, then START. Hold gamepad 1 A briefly and release it. Allow time for samples before and after the press.</p>
+<p>Wait for <strong>Saved</strong> before pressing STOP. Stopping early cancels the recording. Note the filename and check that Dropped is zero.</p></section>
+<section><small>03 / WIRELESS ADB</small><h2>Bring the CSV to your laptop</h2>
+<p>Install <a href="https://developer.android.com/tools/releases/platform-tools">Android SDK Platform-Tools</a> while online. Check <code>adb version</code>. If needed, add platform-tools to PATH or use <code>.\adb.exe</code> in PowerShell or <code>./adb</code> on macOS/Linux from that folder.</p>
+<p>Join the Control Hub Wi-Fi and open a terminal in your destination folder. Run each line in order. Check for <code>192.168.43.1:5555 device</code> after the second command. Substitute your Hub address if different.</p>
+<div class="codebar"><strong>Transfer all runs</strong><button type="button" data-copy="adb">Copy</button></div>
+<details open><summary>View Transfer all runs</summary><pre id="adb">adb connect 192.168.43.1:5555
+adb devices
+adb -s 192.168.43.1:5555 shell ls -lt /sdcard/FIRST/datalogs/
+adb -s 192.168.43.1:5555 pull /sdcard/FIRST/datalogs/. ./robot-logs/</pre></details>
+<p>This copies the logs into robot-logs and keeps the originals on the Hub. For one run, replace the last command with the example below using your Saved filename. Disconnect when finished.</p>
+<pre>adb -s 192.168.43.1:5555 pull /sdcard/FIRST/datalogs/flywheel_123.csv .
+adb disconnect 192.168.43.1:5555</pre></section>
+<section><small>04 / ANALYSIS</small><h2>Measure flywheel recovery</h2>
+<p>First check that the marker goes 0 → 1 → 0 and stationary speed is near zero. For a powered run with your existing controls, plot an XY scatter chart with lines in Sheets or Excel. Use <code>time_ms</code> on X and <code>actual_tps</code> and <code>target_tps</code> on Y. Samples can be unevenly spaced.</p>
+<p>For a target of 1,150 ticks/s, try a ±2% band (1,127–1,173 ticks/s). Measure from the speed minimum to the beginning of the first 50 ms spent continuously inside that band. Keep the definition consistent across runs.</p>
+<p>Inspect <code>sample_gap_ms</code> for long pauses. The first gap is zero by convention. Compare average and longest gaps with logging on and off using the same independent loop timer.</p>
+<h3>Troubleshooting</h3>
+<details><summary>Connection times out or shows offline</summary><p>Rejoin the Hub Wi-Fi, verify its address, disconnect ADB and reconnect.</p></details>
+<details><summary>Folder missing</summary><p>Check the active OpMode and Driver Station errors. The folder name is lowercase. FIRST's tutorial uses a different path.</p></details>
+<details><summary>Empty or incomplete file</summary><p>Wait for Saved. If Dropped exceeds zero, increase capacity or shorten the test. Discard partial files after a save error.</p></details>
+<details><summary>No velocity changes</summary><p>This example never powers the wheel. Check the marker first, then test with your existing shooter controls.</p></details>
+<p><a href="https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/Datalogging">FIRST sample and charts</a> · <a href="https://github.com/FIRST-Tech-Challenge/FtcRobotController/wiki/Datalogging-Part-3,-RC-File-Transfer">FIRST wireless file transfer</a> · <a href="https://developer.android.com/tools/adb">Android ADB reference</a></p>
+</section>
+</main>
+<footer class="evergreen-footer" data-evergreen-footer></footer>
+<script src="assets/data-logging.js"></script>
+</body></html>

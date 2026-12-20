@@ -219,3 +219,18 @@
   .season-cover:hover .cover-scene { transform: none; }
   .season-cover:hover .cover-robot-wrap { transform: translateY(-50%); }
 }
+
+.curie-photos {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(.5rem, 1vw, .9rem);
+  margin: 1.5rem 0;
+}
+.curie-photos figcaption { grid-column: 1 / -1; font-size: .9rem; color: #345c49; }
+.curie-photos a:nth-of-type(-n+2) { grid-column: span 2; }
+.curie-photos a { cursor: zoom-in; border-radius: 10px; }
+.curie-photos a:is(:hover,:focus-visible) { outline: 3px solid #155c42; outline-offset: 2px; }
+.curie-photos img { display: block; width: 100%; height: auto; border-radius: inherit; }
+@media (max-width: 640px) {
+  .curie-photos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

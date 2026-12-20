@@ -6,6 +6,8 @@
   margin-bottom: clamp(2rem, 5vw, 4rem);
   color: #102b22;
 }
+.curie-feature figure { margin: 0; min-width: 0; }
+.curie-feature figcaption { margin-top: .55rem; color: #345c49; font-size: .9rem; font-weight: 600; }
 .curie-feature img { width: 100%; height: auto; border-radius: 14px; }
 .curie-feature .mono { color: #345c49; font-size: .8rem; }
 .competition-history .curie-feature h2 { margin: .7rem 0; font-size: clamp(1.85rem, 3.6vw, 3.6rem); line-height: 1.04; }

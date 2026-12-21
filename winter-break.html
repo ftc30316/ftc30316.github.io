@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#092e23">
+  <title>Winter Break Checklist | Evergreen Dynamics</title>
+  <link rel="icon" href="assets/evergreen-favicon.png">
+  <link rel="stylesheet" href="assets/evergreen-ui.css">
+  <link rel="stylesheet" href="assets/evergreen-nav.css">
+  <link rel="stylesheet" href="assets/evergreen-footer.css">
+  <link rel="stylesheet" href="assets/winter-break.css">
+  <script defer src="assets/evergreen-nav.js"></script>
+  <script type="module" src="assets/evergreen-footer.js"></script>
+  <script defer src="assets/winter-break.js"></script>
+</head>
+<body class="evergreen-ui">
+  <evergreen-navbar class="evergreen-header" role="banner"></evergreen-navbar>
+  <main id="winter">
+    <a href="tools.html">← Team Toolbox</a>
+    <h1>Winter Break Checklist</h1>
+    <strong>December 20–30 | State Championship Preparation</strong>
+    <p>We updated the intake and both transition rollers to eliminate excessive friction. Before making more mechanical changes, measure how the robot performs now. We’ll use that baseline to decide which changes help us prepare for State.</p>
+    <aside>
+      <h2>Engineering hypothesis</h2>
+      <p>We think removing the bump between the transition and shooter ramps will reduce resistance as pollen enters the shooter. Will the flywheel recover faster after each shot? Use the data to find out how much recovery time changes.</p>
+    </aside>
+    <div class="progress-panel">
+      <label for="progress">Overall progress <output id="count"></output></label>
+      <progress id="progress" value="0" max="13"></progress>
+      <a id="next"></a>
+      <small id="storage" role="status">Checkmarks and notes stay in this browser on this device. They aren’t shared.</small>
+    </div>
+    <noscript>Enable JavaScript to track tasks and save notes.</noscript>
+    <section>
+      <h2>1. Baseline Testing <span>High priority</span></h2>
+      <p>Complete both baseline tests before starting mechanical upgrades. Tap a task to see instructions or add a note.</p>
+      <div class="task" id="teleop">
+        <input type="checkbox" aria-labelledby="teleop-title">
+        <details>
+          <summary id="teleop-title">TeleOp Performance Baseline</summary>
+          <ul><li>Run at least five two-minute TeleOp practice matches.</li><li>For each match, record hive tips and pollen scored in hives separately.</li><li>Calculate the average of each measure per match. Save the individual results and both averages.</li></ul>
+          <label>Practice note<textarea maxlength="280" rows="2" placeholder="Results, file location or next step"></textarea></label>
+        </details>
+      </div>
+      <div class="task" id="flywheel">
+        <input type="checkbox" aria-labelledby="flywheel-title">
+        <details>
+          <summary id="flywheel-title">Flywheel Performance Baseline</summary>
+          <ul><li>Log actual flywheel velocity, target velocity, motor power and shot events with timestamps. The <a href="data-logging.html">FTC Data Logger</a> is a starting point. Add a motor power column and use a shot marker.</li><li>Test single shots and consecutive shots. Collect enough samples to measure velocity drop, recovery time and shot timing.</li><li>Document the setup, battery conditions, target speed, shot sequence and recovery criteria so you can repeat the test.</li><li>Save the files as BEFORE. Reopen them and verify the data before changing the robot.</li></ul>
+          <label>Practice note<textarea maxlength="280" rows="2" placeholder="Results, file location or next step"></textarea></label>
+        </details>
+      </div>
+    </section>
+    <section>
+      <h2>2. Mechanical Upgrades</h2>
+      <div class="task" id="transition">
+        <input type="checkbox" aria-labelledby="transition-title" disabled>
+        <details>
+          <summary id="transition-title">Install the new transition ramp</summary>
+          <ul><li>With the robot powered off, fit the new transition ramp and check clearance at both rollers.</li></ul>
+          <label>Practice note<textarea maxlength="280" rows="2" placeholder="Results, file location or next step"></textarea></label>
+        </details>
+      </div>
+      <div class="task" id="shooter">
+        <input type="checkbox" aria-labelledby="shooter-title" disabled>
+        <details>
+          <summary id="shooter-title">Install the new fixed-angle shooter ramp</summary>
+          <ul><li>Fit the shooter ramp at its fixed angle. Check that the mounts are secure.</li></ul>
+          <label>Practice note<textarea maxlength="280" rows="2" placeholder="Results, file location or next step"></textarea></label>
+        </details>
+      </div>
+      <div class="task" id="smooth">
+        <input type="checkbox" aria-labelledby="smooth-title" disabled>
+        <details>
+          <summary id="smooth-title">Check for a smooth transition between ramps</summary>
+          <ul><li>With power off, roll pollen across the joint. Eliminate the existing bump and verify that pollen passes without catching.</li></ul>
+          <label>Practice note<textarea maxlength="280" rows="2" placeholder="Results, file location or next step"></textarea></label>
+        </details>
+      </div>
+      <div class="task" id="belt">
+        <input type="checkbox" aria-labelledby="belt-title" disabled>
+        <details>
+          <summary id="belt-title">Convert the flywheel to a single-belt drive</summary>
+          <ul><li>Replace the direct drive with the single-belt setup. Check pulley alignment, tension and clearance before powering up.</li></ul>
+          <label>Practice note<textarea maxlength="280" rows="2" placeholder="Results, file location or next step"></textarea></label>
+        </details>
+      </div>
+      <div class="task" id="resolve">
+        <input type="checkbox" aria-labelledby="resolve-title" disabled>
+        <details>
+          <summary id="resolve-title">Test and troubleshoot the upgraded shooter</summary>
+          <ul><li>Check for rubbing, belt slip and feeding issues. Verify that software velocity readings and targets account for the drive ratio. Resolve any issues and retest.</li></ul>
+          <label>Practice note<textarea maxlength="280" rows="2" placeholder="Results, file location or next step"></textarea></label>
+        </details>
+      </div>
+    </section>
+    <section>
+      <h2>3. Post-Upgrade Testing</h2>
+      <div class="task" id="repeat">
+        <input type="checkbox" aria-labelledby="repeat-title">
+        <details>
+          <summary id="repeat-title">Repeat the flywheel performance test</summary>
+          <ul><li>Reproduce the original test conditions as closely as possible. Record any differences.</li><li>Repeat the single and consecutive shot tests with the same measurements and timing criteria.</li><li>Keep BEFORE and AFTER files separate. Verify that both datasets open and contain the same columns.</li></ul>
+          <label>Practice note<textarea maxlength="280" rows="2" placeholder="Results, file location or next step"></textarea></label>
+        </details>
+      </div>
+    </section>
+    <section>
+      <h2>4. Analyze Results</h2>
+      <div class="task" id="drop">
+        <input type="checkbox" aria-labelledby="drop-title">
+        <details>
+          <summary id="drop-title">Compare flywheel velocity drop</summary>
+          <ul><li>For each shot, subtract the lowest velocity after the shot from the velocity just before it. Compare BEFORE and AFTER for each test type.</li></ul>
+          <label>Practice note<textarea maxlength="280" rows="2" placeholder="Results, file location or next step"></textarea></label>
+        </details>
+      </div>
+      <div class="task" id="recovery">
+        <input type="checkbox" aria-labelledby="recovery-title">
+        <details>
+          <summary id="recovery-title">Compare flywheel recovery time</summary>
+          <ul><li>Use the same tolerance and hold time in both runs. Measure from the velocity minimum to the start of stable recovery.</li></ul>
+          <label>Practice note<textarea maxlength="280" rows="2" placeholder="Results, file location or next step"></textarea></label>
+        </details>
+      </div>
+      <div class="task" id="timing">
+        <input type="checkbox" aria-labelledby="timing-title">
+        <details>
+          <summary id="timing-title">Compare shot timing</summary>
+          <ul><li>Use the same event marker to compare intervals between consecutive shots. Check for changes in consistency.</li></ul>
+          <label>Practice note<textarea maxlength="280" rows="2" placeholder="Results, file location or next step"></textarea></label>
+        </details>
+      </div>
+      <div class="task" id="graphs">
+        <input type="checkbox" aria-labelledby="graphs-title">
+        <details>
+          <summary id="graphs-title">Graph the differences</summary>
+          <ul><li>Overlay BEFORE and AFTER velocity traces aligned to the shot event. Label axes and units, then graph the differences in drop, recovery and shot timing.</li></ul>
+          <label>Practice note<textarea maxlength="280" rows="2" placeholder="Results, file location or next step"></textarea></label>
+        </details>
+      </div>
+      <div class="task" id="findings">
+        <input type="checkbox" aria-labelledby="findings-title">
+        <details>
+          <summary id="findings-title">Document findings and recommendations</summary>
+          <ul><li>How much did each measure change? Record whether the data supports the hypothesis, any limitations and what to try next. The belt drive also changed, so the test measures the combined upgrade.</li></ul>
+          <label>Practice note<textarea maxlength="280" rows="2" placeholder="Results, file location or next step"></textarea></label>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer class="evergreen-footer" data-evergreen-footer></footer>
+</body>
+</html>
